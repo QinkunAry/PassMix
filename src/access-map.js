@@ -63,7 +63,7 @@ export function connectMap(canvas, onPick) {
   let bounds;
   let entries;
   let selected;
-  let hitAreas = [];
+  let hitAreas;
 
   function paint() {
     const { clientWidth: width, clientHeight: height } = canvas;
@@ -112,21 +112,53 @@ export function connectMap(canvas, onPick) {
     }
     context.textAlign = 'center';
     context.textBaseline = 'middle';
-    context.font = `600 ${width < 420 ? 11 : 14}px system-ui, sans-serif`;
+    const fontSize = width < 420 ? 11 : 14;
+    const labelHeight = fontSize + 6;
+    context.font = `600 ${fontSize}px system-ui, sans-serif`;
+    const labels = [];
     for (const { code, label, category } of shapes) {
       if (!category) continue;
+      const text = `${code} · ${MAP_STYLES[category].symbol}`;
+      const labelWidth = context.measureText(text).width + 8;
+      const [anchorX, anchorY] = project(label);
+      const left = Math.max(0, Math.min(anchorX - labelWidth / 2, width - labelWidth));
+      const anchorTop = Math.max(0, Math.min(anchorY - labelHeight / 2, height - labelHeight));
+      const top = [0, 1, -1, 2, -2].map((offset) => anchorTop + offset * labelHeight).find((candidate) => (
+        candidate >= 0 && candidate + labelHeight <= height && labels.every((other) => (
+          candidate >= other.top + labelHeight || candidate + labelHeight <= other.top ||
+          left >= other.left + other.width || left + labelWidth <= other.left
+        ))
+      ));
+      if (top === undefined) continue;
+      const centerX = left + labelWidth / 2;
+      const centerY = top + labelHeight / 2;
+      if (top !== anchorTop) {
+        context.strokeStyle = '#547067';
+        context.lineWidth = 1;
+        context.beginPath();
+        context.moveTo(anchorX, anchorY);
+        context.lineTo(centerX, centerY);
+        context.stroke();
+        context.fillStyle = '#eef6f3';
+        context.fillRect(left, top, labelWidth, labelHeight);
+      }
       context.fillStyle = '#183d32';
-      context.fillText(`${code} · ${MAP_STYLES[category].symbol}`, ...project(label));
+      context.fillText(text, centerX, centerY);
+      labels.push({ code, left, top, width: labelWidth });
     }
-    hitAreas = shapes.filter(({ category }) => category);
+    hitAreas = { labels, paths: shapes.filter(({ category }) => category), width, height, labelHeight };
   }
 
   function hit(event) {
-    if (hitAreas.length === 0) return undefined;
+    if (!hitAreas) return undefined;
     const rect = canvas.getBoundingClientRect();
-    const x = (event.clientX - rect.left - canvas.clientLeft) * canvas.width / canvas.clientWidth;
-    const y = (event.clientY - rect.top - canvas.clientTop) * canvas.height / canvas.clientHeight;
-    return hitAreas.find(({ path }) => context.isPointInPath(path, x, y, 'evenodd'));
+    const x = event.clientX - rect.left - canvas.clientLeft;
+    const y = event.clientY - rect.top - canvas.clientTop;
+    const label = hitAreas.labels.find(({ left, top, width }) => (
+      x >= left && x < left + width && y >= top && y < top + hitAreas.labelHeight
+    ));
+    return label ?? hitAreas.paths.find(({ path }) => context.isPointInPath(path,
+      x * canvas.width / hitAreas.width, y * canvas.height / hitAreas.height, 'evenodd'));
   }
 
   canvas.addEventListener('pointermove', (event) => { canvas.style.cursor = hit(event) ? 'pointer' : 'default'; });
@@ -141,7 +173,7 @@ export function connectMap(canvas, onPick) {
     if (features !== nextFeatures) {
       features = nextFeatures;
       bounds = getBounds(features);
-      hitAreas = [];
+      hitAreas = undefined;
     }
     entries = nextEntries;
     selected = nextSelection;

@@ -202,6 +202,17 @@ node scripts/build-site.js
 
 亚洲与欧洲扩围配置合并前两版的 119 条入境关系与本次 88 条新增关系，并校验九个目的地的 27 项指标。政府公告日期和规则变更会影响签证分类。复核后应更新入境表和核验日期，再发布带新版本号的快照。
 
+### 香港特别行政区与奥地利扩围核验
+
+2026-12-27 核验后，覆盖范围增加到 **28 个护照签发地、11 个旅行目的地、297 条跨境入境关系**。目的地新增香港特别行政区和奥地利，签发地新增香港特别行政区、丹麦、挪威和瑞士。新增 90 条入境关系及 6 项指标。比较口径仍为 18–64 岁旅客持一本普通护照搭乘民航作短期个人旅游。
+
+| 核验项目 | 口径与再利用约定 | 官方来源 |
+| --- | --- | --- |
+| 香港特别行政区入境 | 从入境事务处开放 CSV 提取停留期限，并核对公开入境指引。印度普通护照须成功完成网上预办入境登记，停留期可至 14 天，榜单归为电子旅行授权。菲律宾普通护照免签 14 天，泰国普通护照免签 30 天，英国公民护照免签 180 天。根据 DATA.GOV.HK 1.2 版条款标注数据出处及香港特别行政区政府对源数据的权利。 | [入境开放 CSV](https://data.gov.hk/en-data/dataset/hk-immd-set4-visit-visa-entry-permit-requirements-hksar) · [印度护照预办入境登记](https://www.immd.gov.hk/eng/services/visas/pre-arrival_registration_for_indian_nationals.html) · [开放数据使用条款](https://data.gov.hk/en/terms-and-conditions) |
+| 奥地利入境 | 欧盟、欧洲经济区及瑞士护照按自由流动条款归类。其他护照按欧盟签证条例及奥地利官方指引分类。奥地利和德国各自是榜单目的地，适用申根短停限额的旅客须合并计算 180 天内 90 天的停留额度。核验日 ETIAS 仍未启用。EUR-Lex 法规按其再使用条款署名。 | [奥地利外交部签证规则](https://www.bmeia.gv.at/en/travel-stay/entrance-and-residence-in-austria/visa) · [欧盟签证条例](https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng) · [EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en) · [eu-LISA 的 ETIAS 进度](https://www.eulisa.europa.eu/news-and-events/news/eu-lisa-briefs-eu-home-affairs-ministers-it-systems-and-upcoming-operational) |
+| 新增签发地赴原有九个目的地 | 分别核对目的地官方名单。香港特别行政区护照赴澳大利亚使用 ETA，赴美国短期旅游须事先办签，赴新西兰按在香港居住的持照人路径记录。韩国官方临时 K-ETA 豁免延续至 2027-12-31，四个新增签发地均已核对。 | [澳大利亚 ETA](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601) · [美国签证豁免名单](https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html) · [新西兰签证豁免](https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/) · [韩国豁免延期公告](https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN) · [驻瑞士韩国使馆](https://down.mofa.go.kr/ch-ko/brd/m_8037/view.do?seq=1346957) |
+| 指标和地图 | 11 个目的地均列有世界银行 WDI 2025 年名义 GDP 和人口，以及 WHR 2026 的 2023–2025 年生活评价。奥地利与香港特别行政区幸福评分分别为 6.845 和 5.569。世界银行数据按 CC BY 4.0 及其附加条款、WHR 数据按 CC BY 4.0 署名。地图取自 Natural Earth v5.1.2 的公共领域几何，香港特别行政区使用 1:50m Map Units 图层以保留边界。 | [GDP](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD) · [人口](https://data.worldbank.org/indicator/SP.POP.TOTL) · [世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 数据与许可](https://www.worldhappiness.report/data-sharing/) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/) |
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |
