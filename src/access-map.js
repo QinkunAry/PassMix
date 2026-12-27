@@ -116,35 +116,45 @@ export function connectMap(canvas, onPick) {
     const labelHeight = fontSize + 6;
     context.font = `600 ${fontSize}px system-ui, sans-serif`;
     const labels = [];
+    const offsets = [[0, 0], [0, 1], [0, -1], [-1, 0], [1, 0], [-1, 1], [1, 1], [-1, -1], [1, -1],
+      [0, 2], [0, -2], [-2, 0], [2, 0], [0, 3], [0, -3]];
     for (const { code, label, category } of shapes) {
       if (!category) continue;
       const text = `${code} · ${MAP_STYLES[category].symbol}`;
       const labelWidth = context.measureText(text).width + 8;
       const [anchorX, anchorY] = project(label);
-      const left = Math.max(0, Math.min(anchorX - labelWidth / 2, width - labelWidth));
+      const anchorLeft = Math.max(0, Math.min(anchorX - labelWidth / 2, width - labelWidth));
       const anchorTop = Math.max(0, Math.min(anchorY - labelHeight / 2, height - labelHeight));
-      const top = [0, 1, -1, 2, -2].map((offset) => anchorTop + offset * labelHeight).find((candidate) => (
-        candidate >= 0 && candidate + labelHeight <= height && labels.every((other) => (
-          candidate >= other.top + labelHeight || candidate + labelHeight <= other.top ||
+      const position = offsets.map(([dx, dy]) => ({
+        left: anchorLeft + dx * labelWidth / 2,
+        top: anchorTop + dy * labelHeight,
+      })).find(({ left, top }) => (
+        left >= 0 && left + labelWidth <= width && top >= 0 && top + labelHeight <= height && labels.every((other) => (
+          top >= other.top + labelHeight || top + labelHeight <= other.top ||
           left >= other.left + other.width || left + labelWidth <= other.left
         ))
       ));
-      if (top === undefined) continue;
-      const centerX = left + labelWidth / 2;
-      const centerY = top + labelHeight / 2;
-      if (top !== anchorTop) {
-        context.strokeStyle = '#547067';
-        context.lineWidth = 1;
-        context.beginPath();
-        context.moveTo(anchorX, anchorY);
-        context.lineTo(centerX, centerY);
-        context.stroke();
+      if (!position) continue;
+      const { left, top } = position;
+      labels.push({ code, left, top, width: labelWidth, text, anchorX, anchorY,
+        displaced: left !== anchorLeft || top !== anchorTop });
+    }
+    context.strokeStyle = '#547067';
+    context.lineWidth = 1;
+    for (const { left, top, width, anchorX, anchorY, displaced } of labels) {
+      if (!displaced) continue;
+      context.beginPath();
+      context.moveTo(anchorX, anchorY);
+      context.lineTo(left + width / 2, top + labelHeight / 2);
+      context.stroke();
+    }
+    for (const { left, top, width, text, displaced } of labels) {
+      if (displaced) {
         context.fillStyle = '#eef6f3';
-        context.fillRect(left, top, labelWidth, labelHeight);
+        context.fillRect(left, top, width, labelHeight);
       }
       context.fillStyle = '#183d32';
-      context.fillText(text, centerX, centerY);
-      labels.push({ code, left, top, width: labelWidth });
+      context.fillText(text, left + width / 2, top + labelHeight / 2);
     }
     hitAreas = { labels, paths: shapes.filter(({ category }) => category), width, height, labelHeight };
   }

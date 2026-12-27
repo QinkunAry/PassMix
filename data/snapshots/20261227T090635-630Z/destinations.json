@@ -1,0 +1,642 @@
+[
+  {
+    "code": "AUS",
+    "region": "oceania",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "AUS",
+    "names": {
+      "en": "Australia",
+      "zh-Hans": "澳大利亚",
+      "zh-Hant": "澳洲",
+      "ja": "オーストラリア",
+      "ko": "호주",
+      "es": "Australia",
+      "fr": "Australie",
+      "de": "Australien",
+      "it": "Australia"
+    }
+  },
+  {
+    "code": "AUT",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "AUT",
+    "names": {
+      "en": "Austria",
+      "zh-Hans": "奥地利",
+      "zh-Hant": "奧地利",
+      "ja": "オーストリア",
+      "ko": "오스트리아",
+      "es": "Austria",
+      "fr": "Autriche",
+      "de": "Österreich",
+      "it": "Austria"
+    }
+  },
+  {
+    "code": "BEL",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "BEL",
+    "names": {
+      "en": "Belgium",
+      "zh-Hans": "比利时",
+      "zh-Hant": "比利時",
+      "ja": "ベルギー",
+      "ko": "벨기에",
+      "es": "Bélgica",
+      "fr": "Belgique",
+      "de": "Belgien",
+      "it": "Belgio"
+    }
+  },
+  {
+    "code": "BRN",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "BRN",
+    "names": {
+      "en": "Brunei",
+      "zh-Hans": "文莱",
+      "zh-Hant": "汶萊",
+      "ja": "ブルネイ",
+      "ko": "브루나이",
+      "es": "Brunéi",
+      "fr": "Brunei",
+      "de": "Brunei",
+      "it": "Brunei"
+    },
+    "aliases": [
+      "Brunei Darussalam"
+    ]
+  },
+  {
+    "code": "CAN",
+    "region": "north-america",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "CAN",
+    "names": {
+      "en": "Canada",
+      "zh-Hans": "加拿大",
+      "zh-Hant": "加拿大",
+      "ja": "カナダ",
+      "ko": "캐나다",
+      "es": "Canadá",
+      "fr": "Canada",
+      "de": "Kanada",
+      "it": "Canada"
+    }
+  },
+  {
+    "code": "CHE",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "CHE",
+    "names": {
+      "en": "Switzerland",
+      "zh-Hans": "瑞士",
+      "zh-Hant": "瑞士",
+      "ja": "スイス",
+      "ko": "스위스",
+      "es": "Suiza",
+      "fr": "Suisse",
+      "de": "Schweiz",
+      "it": "Svizzera"
+    },
+    "aliases": [
+      "Swiss Confederation"
+    ]
+  },
+  {
+    "code": "CZE",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "CZE",
+    "names": {
+      "en": "Czechia",
+      "zh-Hans": "捷克",
+      "zh-Hant": "捷克",
+      "ja": "チェコ",
+      "ko": "체코",
+      "es": "Chequia",
+      "fr": "Tchéquie",
+      "de": "Tschechien",
+      "it": "Cechia"
+    },
+    "aliases": [
+      "Czech Republic"
+    ]
+  },
+  {
+    "code": "DEU",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "DEU",
+    "names": {
+      "en": "Germany",
+      "zh-Hans": "德国",
+      "zh-Hant": "德國",
+      "ja": "ドイツ",
+      "ko": "독일",
+      "es": "Alemania",
+      "fr": "Allemagne",
+      "de": "Deutschland",
+      "it": "Germania"
+    }
+  },
+  {
+    "code": "DNK",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "DNK",
+    "names": {
+      "en": "Denmark",
+      "zh-Hans": "丹麦",
+      "zh-Hant": "丹麥",
+      "ja": "デンマーク",
+      "ko": "덴마크",
+      "es": "Dinamarca",
+      "fr": "Danemark",
+      "de": "Dänemark",
+      "it": "Danimarca"
+    }
+  },
+  {
+    "code": "ESP",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "ESP",
+    "names": {
+      "en": "Spain",
+      "zh-Hans": "西班牙",
+      "zh-Hant": "西班牙",
+      "ja": "スペイン",
+      "ko": "스페인",
+      "es": "España",
+      "fr": "Espagne",
+      "de": "Spanien",
+      "it": "Spagna"
+    }
+  },
+  {
+    "code": "FIN",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "FIN",
+    "names": {
+      "en": "Finland",
+      "zh-Hans": "芬兰",
+      "zh-Hant": "芬蘭",
+      "ja": "フィンランド",
+      "ko": "핀란드",
+      "es": "Finlandia",
+      "fr": "Finlande",
+      "de": "Finnland",
+      "it": "Finlandia"
+    }
+  },
+  {
+    "code": "FRA",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "FRA",
+    "names": {
+      "en": "France",
+      "zh-Hans": "法国",
+      "zh-Hant": "法國",
+      "ja": "フランス",
+      "ko": "프랑스",
+      "es": "Francia",
+      "fr": "France",
+      "de": "Frankreich",
+      "it": "Francia"
+    }
+  },
+  {
+    "code": "GBR",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "GBR",
+    "names": {
+      "en": "United Kingdom",
+      "zh-Hans": "英国",
+      "zh-Hant": "英國",
+      "ja": "イギリス",
+      "ko": "영국",
+      "es": "Reino Unido",
+      "fr": "Royaume-Uni",
+      "de": "Vereinigtes Königreich",
+      "it": "Regno Unito"
+    },
+    "aliases": [
+      "UK",
+      "British citizen"
+    ]
+  },
+  {
+    "code": "HKG",
+    "region": "asia",
+    "kind": "territory",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "HKG",
+    "names": {
+      "en": "Hong Kong SAR",
+      "zh-Hans": "香港特别行政区",
+      "zh-Hant": "香港特別行政區",
+      "ja": "香港特別行政区",
+      "ko": "홍콩 특별행정구",
+      "es": "Hong Kong (RAE)",
+      "fr": "Hong Kong (RAS)",
+      "de": "Hongkong (SVR)",
+      "it": "Hong Kong (RAS)"
+    },
+    "aliases": [
+      "Hong Kong",
+      "Hong Kong SAR, China",
+      "HKSAR",
+      "香港"
+    ]
+  },
+  {
+    "code": "IDN",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "IDN",
+    "names": {
+      "en": "Indonesia",
+      "zh-Hans": "印度尼西亚",
+      "zh-Hant": "印度尼西亞",
+      "ja": "インドネシア",
+      "ko": "인도네시아",
+      "es": "Indonesia",
+      "fr": "Indonésie",
+      "de": "Indonesien",
+      "it": "Indonesia"
+    },
+    "aliases": [
+      "印尼"
+    ]
+  },
+  {
+    "code": "IND",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "IND",
+    "names": {
+      "en": "India",
+      "zh-Hans": "印度",
+      "zh-Hant": "印度",
+      "ja": "インド",
+      "ko": "인도",
+      "es": "India",
+      "fr": "Inde",
+      "de": "Indien",
+      "it": "India"
+    }
+  },
+  {
+    "code": "IRL",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "IRL",
+    "names": {
+      "en": "Ireland",
+      "zh-Hans": "爱尔兰",
+      "zh-Hant": "愛爾蘭",
+      "ja": "アイルランド",
+      "ko": "아일랜드",
+      "es": "Irlanda",
+      "fr": "Irlande",
+      "de": "Irland",
+      "it": "Irlanda"
+    }
+  },
+  {
+    "code": "ITA",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "ITA",
+    "names": {
+      "en": "Italy",
+      "zh-Hans": "意大利",
+      "zh-Hant": "義大利",
+      "ja": "イタリア",
+      "ko": "이탈리아",
+      "es": "Italia",
+      "fr": "Italie",
+      "de": "Italien",
+      "it": "Italia"
+    }
+  },
+  {
+    "code": "JPN",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "JPN",
+    "names": {
+      "en": "Japan",
+      "zh-Hans": "日本",
+      "zh-Hant": "日本",
+      "ja": "日本",
+      "ko": "일본",
+      "es": "Japón",
+      "fr": "Japon",
+      "de": "Japan",
+      "it": "Giappone"
+    }
+  },
+  {
+    "code": "KOR",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "KOR",
+    "names": {
+      "en": "South Korea",
+      "zh-Hans": "韩国",
+      "zh-Hant": "韓國",
+      "ja": "韓国",
+      "ko": "대한민국",
+      "es": "Corea del Sur",
+      "fr": "Corée du Sud",
+      "de": "Südkorea",
+      "it": "Corea del Sud"
+    },
+    "aliases": [
+      "Republic of Korea"
+    ]
+  },
+  {
+    "code": "MEX",
+    "region": "north-america",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "MEX",
+    "names": {
+      "en": "Mexico",
+      "zh-Hans": "墨西哥",
+      "zh-Hant": "墨西哥",
+      "ja": "メキシコ",
+      "ko": "멕시코",
+      "es": "México",
+      "fr": "Mexique",
+      "de": "Mexiko",
+      "it": "Messico"
+    }
+  },
+  {
+    "code": "MYS",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "MYS",
+    "names": {
+      "en": "Malaysia",
+      "zh-Hans": "马来西亚",
+      "zh-Hant": "馬來西亞",
+      "ja": "マレーシア",
+      "ko": "말레이시아",
+      "es": "Malasia",
+      "fr": "Malaisie",
+      "de": "Malaysia",
+      "it": "Malaysia"
+    }
+  },
+  {
+    "code": "NLD",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "NLD",
+    "names": {
+      "en": "Netherlands",
+      "zh-Hans": "荷兰",
+      "zh-Hant": "荷蘭",
+      "ja": "オランダ",
+      "ko": "네덜란드",
+      "es": "Países Bajos",
+      "fr": "Pays-Bas",
+      "de": "Niederlande",
+      "it": "Paesi Bassi"
+    },
+    "aliases": [
+      "The Netherlands"
+    ]
+  },
+  {
+    "code": "NOR",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "NOR",
+    "names": {
+      "en": "Norway",
+      "zh-Hans": "挪威",
+      "zh-Hant": "挪威",
+      "ja": "ノルウェー",
+      "ko": "노르웨이",
+      "es": "Noruega",
+      "fr": "Norvège",
+      "de": "Norwegen",
+      "it": "Norvegia"
+    }
+  },
+  {
+    "code": "NZL",
+    "region": "oceania",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "NZL",
+    "names": {
+      "en": "New Zealand",
+      "zh-Hans": "新西兰",
+      "zh-Hant": "紐西蘭",
+      "ja": "ニュージーランド",
+      "ko": "뉴질랜드",
+      "es": "Nueva Zelanda",
+      "fr": "Nouvelle-Zélande",
+      "de": "Neuseeland",
+      "it": "Nuova Zelanda"
+    }
+  },
+  {
+    "code": "PHL",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "PHL",
+    "names": {
+      "en": "Philippines",
+      "zh-Hans": "菲律宾",
+      "zh-Hant": "菲律賓",
+      "ja": "フィリピン",
+      "ko": "필리핀",
+      "es": "Filipinas",
+      "fr": "Philippines",
+      "de": "Philippinen",
+      "it": "Filippine"
+    }
+  },
+  {
+    "code": "POL",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "POL",
+    "names": {
+      "en": "Poland",
+      "zh-Hans": "波兰",
+      "zh-Hant": "波蘭",
+      "ja": "ポーランド",
+      "ko": "폴란드",
+      "es": "Polonia",
+      "fr": "Pologne",
+      "de": "Polen",
+      "it": "Polonia"
+    }
+  },
+  {
+    "code": "PRT",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "PRT",
+    "names": {
+      "en": "Portugal",
+      "zh-Hans": "葡萄牙",
+      "zh-Hant": "葡萄牙",
+      "ja": "ポルトガル",
+      "ko": "포르투갈",
+      "es": "Portugal",
+      "fr": "Portugal",
+      "de": "Portugal",
+      "it": "Portogallo"
+    }
+  },
+  {
+    "code": "SGP",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "SGP",
+    "names": {
+      "en": "Singapore",
+      "zh-Hans": "新加坡",
+      "zh-Hant": "新加坡",
+      "ja": "シンガポール",
+      "ko": "싱가포르",
+      "es": "Singapur",
+      "fr": "Singapour",
+      "de": "Singapur",
+      "it": "Singapore"
+    }
+  },
+  {
+    "code": "SWE",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "SWE",
+    "names": {
+      "en": "Sweden",
+      "zh-Hans": "瑞典",
+      "zh-Hant": "瑞典",
+      "ja": "スウェーデン",
+      "ko": "스웨덴",
+      "es": "Suecia",
+      "fr": "Suède",
+      "de": "Schweden",
+      "it": "Svezia"
+    }
+  },
+  {
+    "code": "THA",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "THA",
+    "names": {
+      "en": "Thailand",
+      "zh-Hans": "泰国",
+      "zh-Hant": "泰國",
+      "ja": "タイ",
+      "ko": "태국",
+      "es": "Tailandia",
+      "fr": "Thaïlande",
+      "de": "Thailand",
+      "it": "Thailandia"
+    }
+  },
+  {
+    "code": "USA",
+    "region": "north-america",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "USA",
+    "names": {
+      "en": "United States",
+      "zh-Hans": "美国",
+      "zh-Hant": "美國",
+      "ja": "アメリカ合衆国",
+      "ko": "미국",
+      "es": "Estados Unidos",
+      "fr": "États-Unis",
+      "de": "Vereinigte Staaten",
+      "it": "Stati Uniti"
+    },
+    "aliases": [
+      "US",
+      "United States of America"
+    ]
+  }
+]
