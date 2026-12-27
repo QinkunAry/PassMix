@@ -250,6 +250,26 @@ node scripts/build-site.js
 | 新加坡和马来西亚 | 新加坡外交部的签证查询页注明名单来自 ICA，未查到允许再发布完整普通护照名单的许可或开放数据。马来西亚开放目录仍以入境流量、护照签发等统计为主，移民局的签证要求页及民航资料未找到覆盖本项目用途的再发布许可。两地继续作为护照签发地。 | [新加坡外交部来源说明](https://www.mfa.gov.sg/visiting-singapore/check-if-you-need-a-singapore-visa/) · [ICA 条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放目录](https://data.gov.sg/datasets?agencies=Immigration+and+Checkpoints+Authority+%28ICA%29) · [马来西亚移民局名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据许可](https://developer.data.gov.my/faq) |
 | 指标和地图 | 意大利及越南使用 WDI 2025 年名义 GDP 与人口。台湾 GDP 为主计总处表 1-1 的 2025 年修订值 924,172 百万美元，换算为美元；人口为户政司 2025 年 12 月底登记人口 23,299,132，站点注明统计口径。18 个目的地均使用 WHR 2026 的 2023–2025 年生活评价。台湾、意大利和越南的幸福评分分别为 6.714、6.574、6.428。地图采用 Natural Earth v5.1.2 公共领域几何。 | [台湾国民账户](https://eng.stat.gov.tw/News_Content.aspx?n=2336&s=236902) · [国民账户再用条款](https://www.stat.gov.tw/cp.aspx?n=3164) · [台湾户籍人口](https://www.ris.gov.tw/info-liferay/app/channel/newsDetail/26007114?p=2) · [户籍资料再用条款](https://www.ris.gov.tw/app/en/133) · [世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 数据与许可](https://www.worldhappiness.report/data-sharing/) · [地图使用条款](https://www.naturalearthdata.com/about/terms-of-use/) |
 
+### 柬埔寨、老挝、葡萄牙扩围与新加坡、马来西亚复核
+
+2026-12-27 核验后，覆盖 **44 个护照签发地、21 个旅行目的地、903 条跨境入境关系**。新增目的地为柬埔寨、老挝及葡萄牙，新增护照签发地为蒙古、哈萨克斯坦、卢森堡和斯洛文尼亚。增加 201 条入境关系和 9 个指标值。统计按国家及地区，继续采用 18–64 岁旅客持一本普通护照搭乘民航作短期独立旅游的口径。
+
+| 范围 | 核对结果 |
+| --- | --- |
+| 柬埔寨 | 以柬埔寨驻英国使馆发布的普通护照免签表核对双边规则。菲律宾、越南等适用 30 天免签，文莱和泰国适用 14 天。使馆 2025 年免签表将香港特别行政区和匈牙利的相关豁免列在外交和公务护照栏。对适用签发地记录 30 天旅游落地签，并注明可选择提前办理电子签、乘飞机须填电子入境表。按柬埔寨《著作权及邻接权法》第 10 条发布独立归类的政策事实。 |
+| 老挝 | 普通护照免签类别根据老挝外交部的双边及单方面豁免清单记录。日本、蒙古等适用 30 天，瑞士及卢森堡适用 15 天。其余适用签发地采用指定国际机场的 30 天旅游落地签。香港特别行政区、台湾的落地签路径分别与其主管机关公布的旅行指引交叉核对。按老挝《知识产权法》第 93 条整理官方措施。 |
+| 葡萄牙 | 覆盖葡萄牙本土、亚速尔群岛和马德拉群岛。适用申根短停限额的类别与奥地利、德国、法国欧洲领土、意大利、西班牙共用滚动 180 天内累计 90 天的限额。依 EUR-Lex 再用条款署名。 |
+| 新加坡和马来西亚 | 重新核对主管机关签证名单、立法和开放数据目录，仍未找到符合本项目发布范围的明确再发布许可。两地继续列为护照签发地，待获得可再发布的普通护照名单再列为旅行目的地。 |
+| 指标和地图 | 三地 GDP 和人口取自世界银行 WDI 的 2025 年数据，采用 CC BY 4.0 及世界银行补充条款。幸福评分为 WHR 2026 的 2023–2025 年平均生活评价，按 CC BY 4.0 署名。三地依次为 4.462、5.515、6.029。地图采用 Natural Earth v5.1.2 公共领域几何，葡萄牙合并本土和两个群岛。 |
+
+- 柬埔寨的政策和再用依据见[使馆免签表](https://www.cambodiaembassyuk.org/visa-exemption/)、[使馆旅游签证说明](https://www.cambodiaembassycbr.org/all-visa-services)、[英国政府落地签核对页](https://www.gov.uk/foreign-travel-advice/cambodia/entry-requirements)、[柬埔寨电子入境表](https://www.arrival.gov.kh/)和[柬埔寨著作权法](https://www.cdc.gov.kh/wp-content/uploads/2022/05/LAW-ON-THE-COPYRIGHT-AND-RELATED-RIGHTS_030213-.pdf#page=6)。
+- 老挝的政策和再用依据见[外交部免签清单](https://www.mofa.gov.la/gweb/gweb/backend/web/index.php?file=_J372876QbPE3GhiLGXCOH%2F46f49ea89aaddb9e6ad50303373070a4.pdf&r=site%2Fdownloadfile)、[移民部门签证说明](https://www.immigration.gov.la/en/visas)、[老挝电子签问答](https://laoevisa.gov.la/faq)、[香港入境处旅行说明](https://www.immd.gov.hk/eng/service/travel_document/visa_free_access.html?s=100128805)、[台湾领事事务局落地签清单](https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html#page=7)和[老挝知识产权法](https://www.wipo.int/wipolex/en/legislation/details/22624)。
+- 葡萄牙依据[葡萄牙政府短期申根签证说明](https://www.gov.pt/servicos/pedir-um-visto-schengen-de-curta-duracao)、[申根免签条例](https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng)和[EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en)。
+- 新加坡、马来西亚的复核记录见[ICA 使用条款](https://www.ica.gov.sg/terms-of-use)、[ICA 开放数据目录](https://data.gov.sg/datasets?agencies=Immigration+and+Checkpoints+Authority+%28ICA%29)、[马来西亚移民局名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/)和[马来西亚开放数据许可](https://developer.data.gov.my/faq)。
+- 新增签发地的个别规则包括蒙古居民可通过指定代理申请日本旅游电子签、哈萨克斯坦普通护照赴印度尼西亚免签 30 天，以及卢森堡和斯洛文尼亚普通护照赴越南适用 45 天旅游免签。[日本电子签指引](https://www.mofa.go.jp/j_info/visit/visa/visaonline.html) · [印度尼西亚 2026 年免签修订](https://peraturan.bpk.go.id/Details/352503/permen-imipas-no-10-tahun-2026) · [越南第 229 号决议](https://vanban.chinhphu.vn/default.aspx?docid=214878&pageid=27160)
+- 柬埔寨普通护照赴台湾继续归为事先办签，更新说明以反映 2026-08-01 起暂停适用网络入境许可和指定团体旅游便利。旧快照保留当时的数据。[台湾主管机关公告](https://en.mofa.gov.tw/News_Content.aspx?n=1329&s=122694)
+- 指标与地图许可见[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use)、[WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)和[Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)。
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |

@@ -12,15 +12,18 @@ const hongKongAustriaConfig = fileURLToPath(new URL('../sources/hong-kong-austri
 const thailandFranceConfig = fileURLToPath(new URL('../sources/thailand-france/config.json', import.meta.url));
 const indonesiaSpainConfig = fileURLToPath(new URL('../sources/indonesia-spain/config.json', import.meta.url));
 const vietnamTaiwanItalyConfig = fileURLToPath(new URL('../sources/vietnam-taiwan-italy/config.json', import.meta.url));
+const cambodiaLaosPortugalConfig = fileURLToPath(new URL('../sources/cambodia-laos-portugal/config.json', import.meta.url));
 const now = new Date('2026-12-27T12:00:00Z');
 const worldBankValues = {
   'NY.GDP.MKTP.CD': { AUS: 1804898443663.63, AUT: 585552838971.49, CAN: 2321181506741.59, DEU: 5118495916654.89,
     ESP: 1909685061758.43, FRA: 3379842729586.78, GBR: 4008819486936.78, HKG: 427062659202.166,
     IDN: 1445642584144.51, IRL: 680748080792.328, ITA: 2559414630840.19,
-    JPN: 4435162999976.94, KOR: 1881747723984.24, NZL: 264057413739.965, THA: 576949980155.284, USA: 30769700000000,
+    JPN: 4435162999976.94, KHM: 51267065842.9641, KOR: 1881747723984.24, LAO: 18302970218.2848,
+    NZL: 264057413739.965, PRT: 348643001618.407, THA: 576949980155.284, USA: 30769700000000,
     VNM: 514697215171.937 },
   'SP.POP.TOTL': { AUS: 27611026, AUT: 9206585, CAN: 41651653, DEU: 83522129, ESP: 49359198, FRA: 68997455,
-    GBR: 69502000, HKG: 7498900, IDN: 285721236, IRL: 5475422, ITA: 58943146, JPN: 123366734, KOR: 51684564, NZL: 5324700,
+    GBR: 69502000, HKG: 7498900, IDN: 285721236, IRL: 5475422, ITA: 58943146, JPN: 123366734, KHM: 17847982,
+    KOR: 51684564, LAO: 7873046, NZL: 5324700, PRT: 11405627,
     THA: 71619863, USA: 341784857, VNM: 101598527 },
 };
 
@@ -194,6 +197,49 @@ test('combines the Vietnamese, Taiwanese and Italian rules and the non-WDI Taiwa
   assert.equal(entry('KHM', 'ITA').category, 'prior-visa');
   assert.ok(ranking.rows.every(({ unknownCount, score }) => unknownCount === 0 && Number.isFinite(score)));
   assert.ok(Object.values(ranking.coverage).every(({ available }) => available === codes.length));
+});
+
+test('adds Cambodia, Laos and Portugal with independent entry rules, full metrics and Portuguese islands', async () => {
+  const previous = await createSnapshot(vietnamTaiwanItalyConfig, { now, request: worldBank() });
+  const expanded = await createSnapshot(cambodiaLaosPortugalConfig, { now, request: worldBank() });
+  const snapshot = prepareSnapshot(expanded);
+  assert.equal(snapshot.issuers.length, 44);
+  assert.equal(snapshot.destinations.length, 21);
+  assert.equal(expanded.access.length, 903);
+  assert.equal(expanded.indicators.length, 63);
+  assert.equal(expanded.manifest.attributions.length, 24);
+  const issuerCodes = new Set(snapshot.issuers.map(({ code }) => code));
+  const destinationCodes = snapshot.destinations.map(({ code }) => code);
+  assert.deepEqual(expanded.map.features.map(({ properties }) => properties.code), destinationCodes);
+  for (const code of ['KAZ', 'LUX', 'MNG', 'SVN']) assert.ok(issuerCodes.has(code) && !destinationCodes.includes(code));
+  for (const code of ['MYS', 'SGP']) assert.ok(issuerCodes.has(code) && !destinationCodes.includes(code));
+  for (const row of previous.access) assert.deepEqual(snapshot.accessByIssuer.get(row.issuer).get(row.destination), row);
+
+  const portugal = expanded.map.features.find(({ properties }) => properties.code === 'PRT').geometry;
+  assert.equal(portugal.type, 'MultiPolygon');
+  const longitudes = portugal.coordinates.flat(2).map(([longitude]) => longitude);
+  assert.ok(longitudes.some((longitude) => longitude < -25), 'includes the Azores');
+  assert.ok(longitudes.some((longitude) => longitude > -18 && longitude < -16), 'includes Madeira');
+  assert.ok(longitudes.some((longitude) => longitude > -10), 'includes mainland Portugal');
+
+  const ranking = rankPassports(snapshot, { weights: { gdp: 1, population: 1, happiness: 1 } });
+  const entry = (issuer, destination) => ranking.rows.find((row) => row.issuer.code === issuer).entries.get(destination);
+  for (const code of ['KHM', 'LAO', 'PRT']) assert.equal(entry(code, code).category, 'local');
+  assert.equal(entry('AUS', 'KHM').category, 'visa-on-arrival');
+  assert.equal(entry('BRN', 'KHM').original.stay.amount, 14);
+  assert.equal(entry('PHL', 'KHM').original.stay.amount, 30);
+  assert.equal(entry('HKG', 'LAO').category, 'visa-on-arrival');
+  assert.equal(entry('LUX', 'LAO').original.stay.amount, 15);
+  assert.equal(entry('MNG', 'LAO').category, 'visa-free');
+  assert.equal(entry('AUS', 'PRT').original.stay.amount, 90);
+  assert.equal(entry('KAZ', 'PRT').category, 'prior-visa');
+  assert.equal(entry('KAZ', 'IDN').category, 'visa-free');
+  assert.equal(entry('KAZ', 'TWN').category, 'prior-visa');
+  assert.equal(entry('MNG', 'JPN').category, 'evisa');
+  assert.equal(entry('SVN', 'VNM').original.stay.amount, 45);
+  assert.equal(entry('KHM', 'TWN').original.effectiveFrom, '2026-08-01');
+  assert.ok(ranking.rows.every(({ unknownCount, score }) => unknownCount === 0 && Number.isFinite(score)));
+  assert.ok(Object.values(ranking.coverage).every(({ available }) => available === destinationCodes.length));
 });
 
 test('adds complete Indonesian and Spanish policies while retaining separate arrival and visa-waiver categories', async () => {
