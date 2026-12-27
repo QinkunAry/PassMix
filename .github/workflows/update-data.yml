@@ -1,0 +1,54 @@
+name: Update PassMix data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 1 * *'
+
+concurrency:
+  group: passmix-data-update
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - run: node --test
+      - name: Collect, validate and prepare the snapshot
+        env:
+          PASSMIX_SOURCE_CONFIG: ${{ vars.PASSMIX_SOURCE_CONFIG || 'sources/launch/config.json' }}
+          PASSMIX_API_TOKEN: ${{ secrets.PASSMIX_API_TOKEN }}
+        run: node scripts/update-data.js "$PASSMIX_SOURCE_CONFIG"
+      - name: Verify the updated site artifact
+        run: node scripts/build-site.js "$RUNNER_TEMP/passmix-data-check"
+      - name: Commit and push the validated data
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git add -- data/latest.json data/snapshots
+          if git diff --cached --quiet; then
+            echo 'No data changes to commit.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update PassMix data snapshots'
+          git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
+      - name: Request Pages deployment
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref "$DEFAULT_BRANCH"

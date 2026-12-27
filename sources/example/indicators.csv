@@ -1,0 +1,13 @@
+destination,indicator,value,unit,period,source,reason
+A,happiness,3,score,2025,https://example.invalid/indicators,
+B,happiness,3,score,2025,https://example.invalid/indicators,
+C,happiness,6,score,2025,https://example.invalid/indicators,
+D,happiness,8,score,2025,https://example.invalid/indicators,
+A,gdp,5,fictional-currency,2025,https://example.invalid/indicators,
+B,gdp,5,fictional-currency,2025,https://example.invalid/indicators,
+C,gdp,20,fictional-currency,2025,https://example.invalid/indicators,
+D,gdp,70,fictional-currency,2025,https://example.invalid/indicators,
+A,population,10,people,2025,https://example.invalid/indicators,
+B,population,10,people,2025,https://example.invalid/indicators,
+C,population,30,people,2025,https://example.invalid/indicators,
+D,population,50,people,2025,https://example.invalid/indicators,

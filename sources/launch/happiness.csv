@@ -1,0 +1,6 @@
+destination,indicator,value,unit,period,source,reason
+CAN,happiness,6.741,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,
+GBR,happiness,6.694,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,
+JPN,happiness,6.13,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,
+NZL,happiness,6.995,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,
+USA,happiness,6.816,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,

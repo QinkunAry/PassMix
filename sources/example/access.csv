@@ -1,0 +1,9 @@
+issuer,destination,category,stayAmount,stayUnit,conditions,source,effectiveFrom,effectiveUntil,verifiedOn,reason
+ALPHA,A,visa-free,90,days,,https://example.invalid/policy/a,,,2026-01-01,
+ALPHA,B,visa-free,30,days,,https://example.invalid/policy/b,,,2026-01-01,
+ALPHA,C,visa-free,30,days,,https://example.invalid/policy/c,,,2026-01-01,
+ALPHA,D,prior-visa,,,,https://example.invalid/policy/d,,,2026-01-01,
+BETA,A,eta,30,days,,https://example.invalid/policy/a,,,2026-01-01,
+BETA,B,visa-on-arrival,30,days,,https://example.invalid/policy/b,,,2026-01-01,
+BETA,C,visa-free,30,days,,https://example.invalid/policy/c,,,2026-01-01,
+BETA,D,visa-free,90,days,,https://example.invalid/policy/d,,,2026-01-01,

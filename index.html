@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#143c35">
+    <title>Passport rankings · PassMix</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./src/site.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell header-content">
+        <a class="brand" href="./" aria-label="PassMix"><span class="brand-mark" aria-hidden="true"></span>PassMix</a>
+        <div class="language-picker">
+          <label for="language" data-i18n="language">Language</label>
+          <select id="language"><option value="en">English</option></select>
+        </div>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="intro">
+          <p id="dataset-label" class="dataset-label" data-i18n="demo">Fictional data</p>
+          <h1 id="page-title" data-i18n="headline">Passport rankings</h1>
+          <p class="intro-copy" data-i18n="intro">Compare visa-free access for short tourist stays with an ordinary passport.</p>
+          <a id="pilot-summary" class="pilot-summary" href="#release-info" hidden></a>
+        </div>
+
+        <section id="summary" class="passport-summary" aria-labelledby="passport-label" hidden>
+          <div class="passport-picker">
+            <label id="passport-label" for="passport-search" data-i18n="passport">Selected passport</label>
+            <input id="passport-search" type="search" role="combobox" autocomplete="off"
+              aria-autocomplete="list" aria-controls="passport-options" aria-expanded="false">
+            <ul id="passport-options" role="listbox" aria-labelledby="passport-label" hidden></ul>
+            <p id="search-empty" class="search-empty" role="status" data-i18n="noMatches" hidden>No matching passports.</p>
+          </div>
+          <dl class="passport-stats" aria-live="polite">
+            <div><dt data-i18n="rank">Rank</dt><dd id="summary-rank">—</dd></div>
+            <div><dt data-i18n="visaFree">Visa-free</dt><dd id="summary-visa-free">—</dd></div>
+            <div><dt data-i18n="unverified">Unverified</dt><dd id="summary-unverified">—</dd></div>
+          </dl>
+          <p id="summary-note" class="summary-note" hidden></p>
+          <p class="snapshot-date"><span data-i18n="dataAsOf">Data as of</span> <time id="snapshot-date"></time></p>
+        </section>
+      </section>
+
+      <div id="load-state" class="load-state" role="status">
+        <p id="load-message" data-i18n="loading">Loading ranking…</p>
+        <button id="retry" class="button" type="button" data-i18n="retry" hidden>Retry</button>
+        <button id="load-latest" class="button" type="button" data-i18n="useLatest" hidden>Recalculate with latest data</button>
+      </div>
+      <noscript><p class="load-state">Enable JavaScript to view the passport rankings.</p></noscript>
+
+      <div id="workspace" class="workspace" hidden>
+        <details id="controls-panel" class="controls" open>
+          <summary class="controls-toggle" data-i18n="filters">Customize the ranking</summary>
+          <div class="scope-controls">
+            <div class="field">
+              <label for="destination-scope" data-i18n="destinationScope">Travel destinations</label>
+              <select id="destination-scope"></select>
+            </div>
+            <div class="field">
+              <label for="issuer-scope" data-i18n="issuerScope">Passport issuers</label>
+              <select id="issuer-scope"></select>
+            </div>
+          </div>
+
+          <section class="weight-section" aria-labelledby="weights-heading">
+            <div class="section-heading">
+              <h3 id="weights-heading" data-i18n="weights">Weights</h3>
+              <button id="reset-weights" class="text-button" type="button" data-i18n="reset">Reset</button>
+            </div>
+            <p class="base-weight"><span data-i18n="base">Destination count</span><strong id="base-weight">100%</strong></p>
+            <div id="weight-controls"></div>
+            <div class="field preset-field">
+              <label for="preset" data-i18n="presets">Preset</label>
+              <select id="preset"></select>
+            </div>
+          </section>
+
+          <details class="entry-categories">
+            <summary data-i18n="extra">Additional entry types</summary>
+            <div id="entry-types"></div>
+          </details>
+        </details>
+
+        <div class="results">
+          <div class="results-toolbar">
+            <nav class="view-switch" aria-label="Views" data-i18n-label="views">
+              <button type="button" data-view="ranking" aria-pressed="true" aria-controls="ranking-panel" data-i18n="ranking">Ranking</button>
+              <button type="button" data-view="map" aria-pressed="false" aria-controls="map-panel" data-i18n="map">Map</button>
+              <button type="button" data-view="compare" aria-pressed="false" aria-controls="compare-panel" data-i18n="compare">Compare</button>
+            </nav>
+            <details id="share-panel" class="share-panel">
+              <summary class="button" data-i18n="share">Share</summary>
+              <div class="share-content">
+                <label for="share-url" data-i18n="shareLink">Share link</label>
+                <input id="share-url" type="url" readonly spellcheck="false">
+                <div class="share-buttons">
+                  <button id="copy-share" class="button" type="button" data-i18n="copyShare">Copy link</button>
+                  <button id="copy-simulation" class="button" type="button" data-i18n="copySimulation" hidden>Copy simulation link</button>
+                </div>
+                <p id="share-status" class="quiet" role="status"></p>
+              </div>
+            </details>
+          </div>
+
+          <div id="simulation-banner" class="simulation-banner" hidden>
+            <div>
+              <strong data-i18n="simulation">Simulation</strong>
+              <p id="simulation-description" role="status"></p>
+              <p id="simulation-change" class="quiet" hidden></p>
+            </div>
+            <button id="exit-simulation" class="button" type="button" data-i18n="exitSimulation">Exit simulation</button>
+          </div>
+
+        <section id="ranking-panel" class="ranking-panel" aria-labelledby="ranking-heading">
+          <div class="ranking-heading">
+            <div>
+              <p id="destination-total" class="destination-total" aria-live="polite"></p>
+              <h2 id="ranking-heading">Visa-free ranking</h2>
+            </div>
+            <div class="field ranking-picker">
+              <label for="ranking-view" data-i18n="ranking">Ranking</label>
+              <select id="ranking-view"></select>
+            </div>
+          </div>
+          <p id="active-types" class="active-types" hidden></p>
+
+          <div class="table-scroll" tabindex="0" role="region" aria-labelledby="ranking-heading">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col"><button type="button" data-sort="rank"><span data-i18n="rank">Rank</span><span aria-hidden="true" class="sort-icon"></span></button></th>
+                  <th scope="col"><button type="button" data-sort="name"><span data-i18n="passportColumn">Passport</span><span aria-hidden="true" class="sort-icon"></span></button></th>
+                  <th scope="col"><button type="button" data-sort="strictCount"><span data-i18n="visaFree">Visa-free</span><span aria-hidden="true" class="sort-icon"></span></button></th>
+                  <th scope="col" data-reachable hidden><button type="button" data-sort="reachableCount"><span data-i18n="reachable">Reachable</span><span aria-hidden="true" class="sort-icon"></span></button></th>
+                  <th scope="col"><button type="button" data-sort="score"><span data-i18n="score">Score</span><span aria-hidden="true" class="sort-icon"></span></button></th>
+                  <th scope="col"><button type="button" data-sort="happiness"><span data-i18n="happiness">Happiness</span><span aria-hidden="true" class="sort-icon"></span></button></th>
+                  <th scope="col"><button type="button" data-sort="gdp"><span data-i18n="gdp">GDP</span><span aria-hidden="true" class="sort-icon"></span></button></th>
+                  <th scope="col"><button type="button" data-sort="population"><span data-i18n="population">Population</span><span aria-hidden="true" class="sort-icon"></span></button></th>
+                </tr>
+              </thead>
+              <tbody id="ranking-rows"></tbody>
+            </table>
+          </div>
+          <p id="table-message" class="table-message" role="status" hidden></p>
+          <p class="scope-note" data-i18n="scopeNote">Each destination with independently applicable entry rules is counted once.</p>
+        </section>
+
+        <section id="map-panel" class="ranking-panel" aria-labelledby="map-heading" hidden>
+          <div class="ranking-heading">
+            <div>
+              <p id="map-passport" class="destination-total"></p>
+              <h2 id="map-heading" data-i18n="map">Map</h2>
+            </div>
+            <div class="field ranking-picker">
+              <label for="map-destination" data-i18n="mapDestination">Destination</label>
+              <select id="map-destination"></select>
+            </div>
+          </div>
+          <canvas id="access-map" role="img" aria-label="Entry rules by destination" data-i18n-label="mapLabel" hidden></canvas>
+          <p id="no-map" class="scope-note" data-i18n="noMap" hidden>Map geometry is unavailable for this snapshot. Choose a destination to see its entry rules.</p>
+          <ul id="map-legend" class="map-legend" aria-label="Entry types" data-i18n-label="entryTypes"></ul>
+          <div id="entry-detail" class="entry-detail" hidden>
+            <div>
+              <h3 id="entry-name"></h3>
+              <p id="entry-category"></p>
+              <p id="entry-original" class="quiet" hidden></p>
+              <p id="entry-stay" class="quiet" hidden></p>
+              <p id="entry-conditions" class="quiet" hidden></p>
+              <p id="entry-verified" class="quiet" hidden></p>
+              <a id="entry-source" class="entry-source" target="_blank" rel="noopener noreferrer" data-i18n="source" hidden>Check source</a>
+            </div>
+            <button id="simulate-entry" class="button" type="button" data-i18n="simulateEntry" hidden>Simulate visa-free access</button>
+          </div>
+          <p id="map-message" class="scope-note" hidden></p>
+        </section>
+
+        <section id="compare-panel" class="ranking-panel" aria-labelledby="compare-heading" hidden>
+          <div class="ranking-heading">
+            <div>
+              <p id="compare-basis" class="destination-total"></p>
+              <h2 id="compare-heading" data-i18n="compare">Compare</h2>
+            </div>
+            <div class="field ranking-picker">
+              <label for="comparison-passport" data-i18n="compareWith">Compare with</label>
+              <select id="comparison-passport"></select>
+            </div>
+          </div>
+          <p id="compare-message" class="scope-note" hidden></p>
+          <div id="comparison" hidden>
+            <div id="compare-passports" class="compare-passports"></div>
+            <p id="score-difference" class="score-difference" aria-live="polite"></p>
+            <p id="score-basis" class="quiet"></p>
+            <dl id="metric-differences" class="metric-differences"></dl>
+            <div id="comparison-groups" class="comparison-groups"></div>
+          </div>
+        </section>
+        </div>
+      </div>
+
+      <details id="release-info" class="release-info" hidden>
+        <summary data-i18n="releaseInfo">Coverage and data sources</summary>
+        <p id="release-basis" class="release-basis"></p>
+        <dl class="release-scope">
+          <div><dt data-i18n="issuerScope">Passport issuers</dt><dd id="release-issuers"></dd></div>
+          <div><dt data-i18n="destinationScope">Travel destinations</dt><dd id="release-destinations"></dd></div>
+        </dl>
+        <ul id="release-attributions" class="release-attributions"></ul>
+      </details>
+    </main>
+
+    <div id="selection-strip" class="selection-strip" hidden>
+      <div class="shell selection-strip-inner">
+        <button id="selection-jump" type="button" class="text-button"></button>
+        <p><span data-i18n="rank">Rank</span> <strong id="selection-rank">—</strong></p>
+        <p><span data-i18n="visaFree">Visa-free</span> <strong id="selection-visa-free">—</strong></p>
+        <p id="strip-simulation" class="strip-simulation" data-i18n="simulation" hidden>Simulation</p>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "asOf": "2026-01-01",
+  "fictional": true,
+  "scope": "Two fictional passport issuers and four fictional travel destinations.",
+  "usage": "Fictional development data. Do not use it for travel decisions.",
+  "sources": {
+    "destinations": { "type": "csv", "path": "destinations.csv" },
+    "access": { "type": "csv", "path": "access.csv" },
+    "indicators": { "type": "csv", "path": "indicators.csv" },
+    "map": { "type": "json", "path": "map.json" }
+  }
+}

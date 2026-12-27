@@ -1,0 +1,779 @@
+[
+  {
+    "issuer": "AUS",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUS",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUS",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUS",
+    "destination": "NZL",
+    "category": "visa-on-arrival",
+    "stay": null,
+    "conditions": "An Australian Resident Visa is normally granted on arrival to eligible Australian citizens. No advance visa or NZeTA is required.",
+    "source": "https://www.immigration.govt.nz/visas/australian-resident-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUS",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CAN",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CAN",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CAN",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CAN",
+    "destination": "USA",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "Canadian citizens visiting for tourism are generally visa-exempt. Admission and length of stay are decided at entry.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/citizens-of-canada-and-bermuda.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "DEU",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "DEU",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "DEU",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Initial admission is normally up to 90 days. Longer stays under this exemption require applying for an extension in Japan.",
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "DEU",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "DEU",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FRA",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FRA",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FRA",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FRA",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FRA",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "GBR",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "GBR",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Initial admission is normally up to 90 days. Longer stays under this exemption require applying for an extension in Japan.",
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "GBR",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted. The six-month result applies to British citizens under the UK waiver.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "GBR",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules. The British citizen route requires an unrestricted right of abode.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IND",
+    "destination": "CAN",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Obtain a temporary resident visitor visa before travel.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IND",
+    "destination": "GBR",
+    "category": "prior-visa",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Apply for a Standard Visitor visa before travel. Admission is subject to the permission granted.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IND",
+    "destination": "JPN",
+    "category": "evisa",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Single-entry tourism route for residents of India through the designated visa application centre. Check the stay authorised on the visa.",
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IND",
+    "destination": "NZL",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Apply for a Visitor Visa before travel under the ordinary passport-only comparison.",
+    "source": "https://www.immigration.govt.nz/visas/visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IND",
+    "destination": "USA",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Obtain a visitor visa before travel. The permitted stay is decided at entry.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IRL",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IRL",
+    "destination": "GBR",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "Irish citizens qualify under the Common Travel Area.",
+    "source": "https://www.gov.uk/government/publications/common-travel-area-guidance/common-travel-area-guidance",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IRL",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Initial admission is normally up to 90 days. Longer stays under this exemption require applying for an extension in Japan.",
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IRL",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IRL",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "JPN",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "JPN",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "JPN",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "JPN",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "KOR",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "KOR",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "KOR",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "KOR",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "KOR",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NZL",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NZL",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NZL",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NZL",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SGP",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SGP",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SGP",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SGP",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SGP",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "USA",
+    "destination": "CAN",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "U.S. citizens travelling on a valid U.S. passport.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "USA",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "USA",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "USA",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  }
+]

@@ -1,0 +1,7 @@
+code,region,kind,issuer,destination,localDestination,name_en,name_zh-Hans,name_zh-Hant,name_ja,name_ko,name_es,name_fr,name_de,name_it,aliases
+ALPHA,north,country,true,false,ALPHA,Alpha,甲,甲,アルファ,알파,Alfa,Alpha,Alpha,Alfa,
+BETA,south,territory,true,false,BETA,Beta,乙,乙,ベータ,베타,Beta,Bêta,Beta,Beta,
+A,north,country,false,true,,A,A,A,A,A,A,A,A,A,"[""Area A""]"
+B,north,territory,false,true,,B,B,B,B,B,B,B,B,B,
+C,south,country,false,true,,C,C,C,C,C,C,C,C,C,
+D,south,territory,false,true,,D,D,D,D,D,D,D,D,D,
