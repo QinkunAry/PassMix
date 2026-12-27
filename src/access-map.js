@@ -9,6 +9,9 @@ export const MAP_STYLES = {
   local: { fill: '#d6e8e4', symbol: '–' },
 };
 
+const LABEL_SHIFTS = [0, 1, -1, 2, -2, 3, -3];
+const LABEL_OFFSETS = LABEL_SHIFTS.flatMap((dx) => LABEL_SHIFTS.map((dy) => [dx, dy]));
+
 function validPoint(point) {
   return Array.isArray(point) && Number.isFinite(point[0]) && Number.isFinite(point[1]) &&
     Math.abs(point[0]) <= 180 && Math.abs(point[1]) <= 90;
@@ -116,8 +119,6 @@ export function connectMap(canvas, onPick) {
     const labelHeight = fontSize + 6;
     context.font = `600 ${fontSize}px system-ui, sans-serif`;
     const labels = [];
-    const offsets = [[0, 0], [0, 1], [0, -1], [-1, 0], [1, 0], [-1, 1], [1, 1], [-1, -1], [1, -1],
-      [0, 2], [0, -2], [-2, 0], [2, 0], [0, 3], [0, -3]];
     for (const { code, label, category } of shapes) {
       if (!category) continue;
       const text = `${code} · ${MAP_STYLES[category].symbol}`;
@@ -125,10 +126,13 @@ export function connectMap(canvas, onPick) {
       const [anchorX, anchorY] = project(label);
       const anchorLeft = Math.max(0, Math.min(anchorX - labelWidth / 2, width - labelWidth));
       const anchorTop = Math.max(0, Math.min(anchorY - labelHeight / 2, height - labelHeight));
-      const position = offsets.map(([dx, dy]) => ({
-        left: anchorLeft + dx * labelWidth / 2,
+      const horizontalStep = labelWidth / 2;
+      const candidates = LABEL_OFFSETS.map(([dx, dy]) => ({
+        left: anchorLeft + dx * horizontalStep,
         top: anchorTop + dy * labelHeight,
-      })).find(({ left, top }) => (
+        distance: (dx * horizontalStep) ** 2 + (dy * labelHeight) ** 2,
+      })).sort((a, b) => a.distance - b.distance);
+      const position = candidates.find(({ left, top }) => (
         left >= 0 && left + labelWidth <= width && top >= 0 && top + labelHeight <= height && labels.every((other) => (
           top >= other.top + labelHeight || top + labelHeight <= other.top ||
           left >= other.left + other.width || left + labelWidth <= other.left

@@ -10,13 +10,16 @@ const expandedConfig = fileURLToPath(new URL('../sources/expanded/config.json', 
 const asiaEuropeConfig = fileURLToPath(new URL('../sources/asia-europe/config.json', import.meta.url));
 const hongKongAustriaConfig = fileURLToPath(new URL('../sources/hong-kong-austria/config.json', import.meta.url));
 const thailandFranceConfig = fileURLToPath(new URL('../sources/thailand-france/config.json', import.meta.url));
+const indonesiaSpainConfig = fileURLToPath(new URL('../sources/indonesia-spain/config.json', import.meta.url));
 const now = new Date('2026-12-27T12:00:00Z');
 const worldBankValues = {
   'NY.GDP.MKTP.CD': { AUS: 1804898443663.63, AUT: 585552838971.49, CAN: 2321181506741.59, DEU: 5118495916654.89,
-    FRA: 3379842729586.78, GBR: 4008819486936.78, HKG: 427062659202.166, IRL: 680748080792.328,
+    ESP: 1909685061758.43, FRA: 3379842729586.78, GBR: 4008819486936.78, HKG: 427062659202.166,
+    IDN: 1445642584144.51, IRL: 680748080792.328,
     JPN: 4435162999976.94, KOR: 1881747723984.24, NZL: 264057413739.965, THA: 576949980155.284, USA: 30769700000000 },
-  'SP.POP.TOTL': { AUS: 27611026, AUT: 9206585, CAN: 41651653, DEU: 83522129, FRA: 68997455, GBR: 69502000,
-    HKG: 7498900, IRL: 5475422, JPN: 123366734, KOR: 51684564, NZL: 5324700, THA: 71619863, USA: 341784857 },
+  'SP.POP.TOTL': { AUS: 27611026, AUT: 9206585, CAN: 41651653, DEU: 83522129, ESP: 49359198, FRA: 68997455,
+    GBR: 69502000, HKG: 7498900, IDN: 285721236, IRL: 5475422, JPN: 123366734, KOR: 51684564, NZL: 5324700,
+    THA: 71619863, USA: 341784857 },
 };
 
 function worldBank(omit) {
@@ -153,6 +156,41 @@ test('adds the Hong Kong SAR and Austrian destination rules with complete indica
   assert.equal(entry('HKG', 'AUT').category, 'visa-free');
   assert.equal(entry('HKG', 'USA').category, 'prior-visa');
   assert.equal(entry('CHE', 'KOR').original.effectiveUntil, '2027-12-31');
+  assert.ok(ranking.rows.every(({ unknownCount, score }) => unknownCount === 0 && Number.isFinite(score)));
+  assert.ok(Object.values(ranking.coverage).every(({ available }) => available === destinationCodes.length));
+});
+
+test('adds complete Indonesian and Spanish policies while retaining separate arrival and visa-waiver categories', async () => {
+  const previous = await createSnapshot(thailandFranceConfig, { now, request: worldBank() });
+  const expanded = await createSnapshot(indonesiaSpainConfig, { now, request: worldBank() });
+  const snapshot = prepareSnapshot(expanded);
+  const destinationCodes = ['AUS', 'AUT', 'CAN', 'DEU', 'ESP', 'FRA', 'GBR', 'HKG', 'IDN', 'IRL', 'JPN', 'KOR', 'NZL', 'THA', 'USA'];
+  assert.equal(snapshot.issuers.length, 36);
+  assert.equal(snapshot.issuers.find(({ code }) => code === 'TWN').kind, 'territory');
+  assert.deepEqual(snapshot.destinations.map(({ code }) => code), destinationCodes);
+  assert.deepEqual(expanded.map.features.map(({ properties }) => properties.code), destinationCodes);
+  assert.equal(expanded.access.length, 525);
+  assert.equal(expanded.indicators.length, 45);
+  assert.equal(expanded.manifest.attributions.length, 17);
+  assert.equal(snapshot.indicatorsByName.get('happiness').get('IDN').value, 5.617);
+  assert.equal(snapshot.indicatorsByName.get('happiness').get('ESP').value, 6.54);
+  for (const row of previous.access) assert.deepEqual(snapshot.accessByIssuer.get(row.issuer).get(row.destination), row);
+
+  const spain = expanded.map.features.find(({ properties }) => properties.code === 'ESP');
+  assert.ok(spain.geometry.coordinates.flat(2).some(([lon, lat]) => lon < -13 && lat < 30));
+  const ranking = rankPassports(snapshot, { weights: { gdp: 1, population: 1, happiness: 1 } });
+  const entry = (issuer, destination) => ranking.rows.find((row) => row.issuer.code === issuer).entries.get(destination);
+  assert.equal(entry('ESP', 'ESP').category, 'local');
+  assert.equal(entry('IDN', 'IDN').category, 'local');
+  assert.equal(entry('IDN', 'ESP').category, 'prior-visa');
+  assert.equal(entry('ISL', 'ESP').category, 'visa-free');
+  assert.match(entry('TWN', 'ESP').original.conditions, /identity card number/);
+  assert.equal(entry('AUS', 'IDN').category, 'visa-on-arrival');
+  assert.equal(entry('AUS', 'IDN').original.stay.amount, 30);
+  assert.match(entry('AUS', 'IDN').original.conditions, /optional/);
+  for (const issuer of ['HKG', 'MYS', 'SGP', 'VNM']) assert.equal(entry(issuer, 'IDN').category, 'visa-free');
+  assert.equal(entry('TWN', 'HKG').category, 'eta');
+  assert.equal(entry('VNM', 'JPN').category, 'prior-visa');
   assert.ok(ranking.rows.every(({ unknownCount, score }) => unknownCount === 0 && Number.isFinite(score)));
   assert.ok(Object.values(ranking.coverage).every(({ available }) => available === destinationCodes.length));
 });

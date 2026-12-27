@@ -1,0 +1,37 @@
+code,region,kind,issuer,destination,localDestination,name_en,name_zh-Hans,name_zh-Hant,name_ja,name_ko,name_es,name_fr,name_de,name_it,aliases
+AUS,oceania,country,true,true,AUS,Australia,澳大利亚,澳洲,オーストラリア,호주,Australia,Australie,Australien,Australia,
+AUT,europe,country,true,true,AUT,Austria,奥地利,奧地利,オーストリア,오스트리아,Austria,Autriche,Österreich,Austria,
+BEL,europe,country,true,false,BEL,Belgium,比利时,比利時,ベルギー,벨기에,Bélgica,Belgique,Belgien,Belgio,
+BRN,asia,country,true,false,BRN,Brunei,文莱,汶萊,ブルネイ,브루나이,Brunéi,Brunei,Brunei,Brunei,"[""Brunei Darussalam""]"
+CAN,north-america,country,true,true,CAN,Canada,加拿大,加拿大,カナダ,캐나다,Canadá,Canada,Kanada,Canada,
+CHE,europe,country,true,false,CHE,Switzerland,瑞士,瑞士,スイス,스위스,Suiza,Suisse,Schweiz,Svizzera,"[""Swiss Confederation""]"
+CZE,europe,country,true,false,CZE,Czechia,捷克,捷克,チェコ,체코,Chequia,Tchéquie,Tschechien,Cechia,"[""Czech Republic""]"
+DEU,europe,country,true,true,DEU,Germany,德国,德國,ドイツ,독일,Alemania,Allemagne,Deutschland,Germania,
+DNK,europe,country,true,false,DNK,Denmark,丹麦,丹麥,デンマーク,덴마크,Dinamarca,Danemark,Dänemark,Danimarca,
+ESP,europe,country,true,true,ESP,Spain,西班牙,西班牙,スペイン,스페인,España,Espagne,Spanien,Spagna,
+FIN,europe,country,true,false,FIN,Finland,芬兰,芬蘭,フィンランド,핀란드,Finlandia,Finlande,Finnland,Finlandia,
+FRA,europe,country,true,true,FRA,France,法国,法國,フランス,프랑스,Francia,France,Frankreich,Francia,
+GBR,europe,country,true,true,GBR,United Kingdom,英国,英國,イギリス,영국,Reino Unido,Royaume-Uni,Vereinigtes Königreich,Regno Unito,"[""UK"",""British citizen""]"
+GRC,europe,country,true,false,GRC,Greece,希腊,希臘,ギリシャ,그리스,Grecia,Grèce,Griechenland,Grecia,"[""Hellenic Republic""]"
+HKG,asia,territory,true,true,HKG,Hong Kong SAR,香港特别行政区,香港特別行政區,香港特別行政区,홍콩 특별행정구,Hong Kong (RAE),Hong Kong (RAS),Hongkong (SVR),Hong Kong (RAS),"[""Hong Kong"", ""Hong Kong SAR, China"", ""HKSAR"", ""香港""]"
+IDN,asia,country,true,true,IDN,Indonesia,印度尼西亚,印度尼西亞,インドネシア,인도네시아,Indonesia,Indonésie,Indonesien,Indonesia,"[""印尼""]"
+IND,asia,country,true,false,IND,India,印度,印度,インド,인도,India,Inde,Indien,India,
+IRL,europe,country,true,true,IRL,Ireland,爱尔兰,愛爾蘭,アイルランド,아일랜드,Irlanda,Irlande,Irland,Irlanda,
+ISL,europe,country,true,false,ISL,Iceland,冰岛,冰島,アイスランド,아이슬란드,Islandia,Islande,Island,Islanda,
+ITA,europe,country,true,false,ITA,Italy,意大利,義大利,イタリア,이탈리아,Italia,Italie,Italien,Italia,
+JPN,asia,country,true,true,JPN,Japan,日本,日本,日本,일본,Japón,Japon,Japan,Giappone,
+KOR,asia,country,true,true,KOR,South Korea,韩国,韓國,韓国,대한민국,Corea del Sur,Corée du Sud,Südkorea,Corea del Sud,"[""Republic of Korea""]"
+MEX,north-america,country,true,false,MEX,Mexico,墨西哥,墨西哥,メキシコ,멕시코,México,Mexique,Mexiko,Messico,
+MYS,asia,country,true,false,MYS,Malaysia,马来西亚,馬來西亞,マレーシア,말레이시아,Malasia,Malaisie,Malaysia,Malaysia,
+NLD,europe,country,true,false,NLD,Netherlands,荷兰,荷蘭,オランダ,네덜란드,Países Bajos,Pays-Bas,Niederlande,Paesi Bassi,"[""The Netherlands""]"
+NOR,europe,country,true,false,NOR,Norway,挪威,挪威,ノルウェー,노르웨이,Noruega,Norvège,Norwegen,Norvegia,
+NZL,oceania,country,true,true,NZL,New Zealand,新西兰,紐西蘭,ニュージーランド,뉴질랜드,Nueva Zelanda,Nouvelle-Zélande,Neuseeland,Nuova Zelanda,
+PHL,asia,country,true,false,PHL,Philippines,菲律宾,菲律賓,フィリピン,필리핀,Filipinas,Philippines,Philippinen,Filippine,
+POL,europe,country,true,false,POL,Poland,波兰,波蘭,ポーランド,폴란드,Polonia,Pologne,Polen,Polonia,
+PRT,europe,country,true,false,PRT,Portugal,葡萄牙,葡萄牙,ポルトガル,포르투갈,Portugal,Portugal,Portugal,Portogallo,
+SGP,asia,country,true,false,SGP,Singapore,新加坡,新加坡,シンガポール,싱가포르,Singapur,Singapour,Singapur,Singapore,
+SWE,europe,country,true,false,SWE,Sweden,瑞典,瑞典,スウェーデン,스웨덴,Suecia,Suède,Schweden,Svezia,
+THA,asia,country,true,true,THA,Thailand,泰国,泰國,タイ,태국,Tailandia,Thaïlande,Thailand,Thailandia,
+TWN,asia,territory,true,false,TWN,Taiwan,台湾,臺灣,台湾,대만,Taiwán,Taïwan,Taiwan,Taiwan,"[""台灣""]"
+USA,north-america,country,true,true,USA,United States,美国,美國,アメリカ合衆国,미국,Estados Unidos,États-Unis,Vereinigte Staaten,Stati Uniti,"[""US"",""United States of America""]"
+VNM,asia,country,true,false,VNM,Vietnam,越南,越南,ベトナム,베트남,Vietnam,Viêt Nam,Vietnam,Vietnam,"[""Viet Nam"", ""Việt Nam""]"
