@@ -9,9 +9,6 @@ export const MAP_STYLES = {
   local: { fill: '#d6e8e4', symbol: '–' },
 };
 
-const LABEL_SHIFTS = [0, 1, -1, 2, -2, 3, -3];
-const LABEL_OFFSETS = LABEL_SHIFTS.flatMap((dx) => LABEL_SHIFTS.map((dy) => [dx, dy]));
-
 function validPoint(point) {
   return Array.isArray(point) && Number.isFinite(point[0]) && Number.isFinite(point[1]) &&
     Math.abs(point[0]) <= 180 && Math.abs(point[1]) <= 90;
@@ -58,6 +55,33 @@ function getBounds(features) {
     }
   }
   return bounds;
+}
+
+function placeLabel(anchor, size, viewport, labels) {
+  const { width, height } = size;
+  const maxLeft = viewport.width - width;
+  const maxTop = viewport.height - height;
+  const left = Math.max(0, Math.min(anchor[0] - width / 2, maxLeft));
+  const top = Math.max(0, Math.min(anchor[1] - height / 2, maxTop));
+  const rows = new Set([top, ...labels.flatMap((label) => [label.top - height, label.top + height])]);
+  let closest;
+  let bestDistance = Infinity;
+
+  // A closest free rectangle can sit on the anchor or along the edge of an existing label.
+  for (const y of rows) {
+    const verticalDistance = (y - top) ** 2;
+    if (y < 0 || y > maxTop || verticalDistance >= bestDistance) continue;
+    const obstacles = labels.filter((label) => y < label.top + height && y + height > label.top);
+    const columns = new Set([left, ...obstacles.flatMap((label) => [label.left - width, label.left + label.width])]);
+    for (const x of columns) {
+      const distance = verticalDistance + (x - left) ** 2;
+      if (x < 0 || x > maxLeft || distance >= bestDistance ||
+        obstacles.some((label) => x < label.left + label.width && x + width > label.left)) continue;
+      closest = { left: x, top: y, displaced: x !== left || y !== top };
+      bestDistance = distance;
+    }
+  }
+  return closest;
 }
 
 export function connectMap(canvas, onPick) {
@@ -123,25 +147,11 @@ export function connectMap(canvas, onPick) {
       if (!category) continue;
       const text = `${code} · ${MAP_STYLES[category].symbol}`;
       const labelWidth = context.measureText(text).width + 8;
-      const [anchorX, anchorY] = project(label);
-      const anchorLeft = Math.max(0, Math.min(anchorX - labelWidth / 2, width - labelWidth));
-      const anchorTop = Math.max(0, Math.min(anchorY - labelHeight / 2, height - labelHeight));
-      const horizontalStep = labelWidth / 2;
-      const candidates = LABEL_OFFSETS.map(([dx, dy]) => ({
-        left: anchorLeft + dx * horizontalStep,
-        top: anchorTop + dy * labelHeight,
-        distance: (dx * horizontalStep) ** 2 + (dy * labelHeight) ** 2,
-      })).sort((a, b) => a.distance - b.distance);
-      const position = candidates.find(({ left, top }) => (
-        left >= 0 && left + labelWidth <= width && top >= 0 && top + labelHeight <= height && labels.every((other) => (
-          top >= other.top + labelHeight || top + labelHeight <= other.top ||
-          left >= other.left + other.width || left + labelWidth <= other.left
-        ))
-      ));
+      const anchor = project(label);
+      const position = placeLabel(anchor, { width: labelWidth, height: labelHeight }, { width, height }, labels);
       if (!position) continue;
-      const { left, top } = position;
-      labels.push({ code, left, top, width: labelWidth, text, anchorX, anchorY,
-        displaced: left !== anchorLeft || top !== anchorTop });
+      const [anchorX, anchorY] = anchor;
+      labels.push({ code, ...position, width: labelWidth, text, anchorX, anchorY });
     }
     context.strokeStyle = '#547067';
     context.lineWidth = 1;

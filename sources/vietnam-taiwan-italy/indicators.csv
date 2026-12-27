@@ -1,0 +1,6 @@
+destination,indicator,value,unit,period,source,reason
+ITA,happiness,6.574,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,
+TWN,happiness,6.714,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,
+VNM,happiness,6.428,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,
+TWN,gdp,924172000000,USD,2025,https://eng.stat.gov.tw/News_Content.aspx?n=2336&s=236902,
+TWN,population,23299132,people,2025,https://www.ris.gov.tw/info-liferay/app/channel/newsDetail/26007114?p=2,

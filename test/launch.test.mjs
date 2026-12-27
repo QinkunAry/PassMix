@@ -11,15 +11,17 @@ const asiaEuropeConfig = fileURLToPath(new URL('../sources/asia-europe/config.js
 const hongKongAustriaConfig = fileURLToPath(new URL('../sources/hong-kong-austria/config.json', import.meta.url));
 const thailandFranceConfig = fileURLToPath(new URL('../sources/thailand-france/config.json', import.meta.url));
 const indonesiaSpainConfig = fileURLToPath(new URL('../sources/indonesia-spain/config.json', import.meta.url));
+const vietnamTaiwanItalyConfig = fileURLToPath(new URL('../sources/vietnam-taiwan-italy/config.json', import.meta.url));
 const now = new Date('2026-12-27T12:00:00Z');
 const worldBankValues = {
   'NY.GDP.MKTP.CD': { AUS: 1804898443663.63, AUT: 585552838971.49, CAN: 2321181506741.59, DEU: 5118495916654.89,
     ESP: 1909685061758.43, FRA: 3379842729586.78, GBR: 4008819486936.78, HKG: 427062659202.166,
-    IDN: 1445642584144.51, IRL: 680748080792.328,
-    JPN: 4435162999976.94, KOR: 1881747723984.24, NZL: 264057413739.965, THA: 576949980155.284, USA: 30769700000000 },
+    IDN: 1445642584144.51, IRL: 680748080792.328, ITA: 2559414630840.19,
+    JPN: 4435162999976.94, KOR: 1881747723984.24, NZL: 264057413739.965, THA: 576949980155.284, USA: 30769700000000,
+    VNM: 514697215171.937 },
   'SP.POP.TOTL': { AUS: 27611026, AUT: 9206585, CAN: 41651653, DEU: 83522129, ESP: 49359198, FRA: 68997455,
-    GBR: 69502000, HKG: 7498900, IDN: 285721236, IRL: 5475422, JPN: 123366734, KOR: 51684564, NZL: 5324700,
-    THA: 71619863, USA: 341784857 },
+    GBR: 69502000, HKG: 7498900, IDN: 285721236, IRL: 5475422, ITA: 58943146, JPN: 123366734, KOR: 51684564, NZL: 5324700,
+    THA: 71619863, USA: 341784857, VNM: 101598527 },
 };
 
 function worldBank(omit) {
@@ -158,6 +160,40 @@ test('adds the Hong Kong SAR and Austrian destination rules with complete indica
   assert.equal(entry('CHE', 'KOR').original.effectiveUntil, '2027-12-31');
   assert.ok(ranking.rows.every(({ unknownCount, score }) => unknownCount === 0 && Number.isFinite(score)));
   assert.ok(Object.values(ranking.coverage).every(({ available }) => available === destinationCodes.length));
+});
+
+test('combines the Vietnamese, Taiwanese and Italian rules and the non-WDI Taiwan series', async () => {
+  const previous = await createSnapshot(indonesiaSpainConfig, { now, request: worldBank() });
+  const expanded = await createSnapshot(vietnamTaiwanItalyConfig, { now, request: worldBank() });
+  const snapshot = prepareSnapshot(expanded);
+  const codes = ['AUS', 'AUT', 'CAN', 'DEU', 'ESP', 'FRA', 'GBR', 'HKG', 'IDN', 'IRL', 'ITA', 'JPN', 'KOR', 'NZL', 'THA', 'TWN', 'USA', 'VNM'];
+  assert.equal(snapshot.issuers.length, 40);
+  assert.equal(snapshot.destinations.find(({ code }) => code === 'TWN').kind, 'territory');
+  assert.deepEqual(snapshot.destinations.map(({ code }) => code), codes);
+  assert.deepEqual(expanded.map.features.map(({ properties }) => properties.code), codes);
+  assert.equal(expanded.access.length, 702);
+  assert.equal(expanded.indicators.length, 54);
+  assert.equal(expanded.manifest.attributions.length, 22);
+  assert.equal(snapshot.indicatorsByName.get('gdp').get('TWN').value, 924172000000);
+  assert.equal(snapshot.indicatorsByName.get('population').get('TWN').value, 23299132);
+  assert.equal(snapshot.indicatorsByName.get('happiness').get('TWN').value, 6.714);
+  for (const row of previous.access) assert.deepEqual(snapshot.accessByIssuer.get(row.issuer).get(row.destination), row);
+
+  const ranking = rankPassports(snapshot, { weights: { gdp: 1, population: 1, happiness: 1 } });
+  const entry = (issuer, destination) => ranking.rows.find((row) => row.issuer.code === issuer).entries.get(destination);
+  for (const code of ['VNM', 'TWN', 'ITA']) assert.equal(entry(code, code).category, 'local');
+  assert.equal(entry('IDN', 'VNM').original.stay.amount, 14);
+  assert.equal(entry('IDN', 'VNM').original.effectiveFrom, '2026-07-15');
+  assert.equal(entry('KHM', 'VNM').original.stay.amount, 30);
+  assert.equal(entry('HRV', 'VNM').original.effectiveUntil, '2028-08-14');
+  assert.equal(entry('AUS', 'VNM').category, 'evisa');
+  assert.equal(entry('HKG', 'TWN').category, 'visa-on-arrival');
+  assert.equal(entry('THA', 'TWN').original.effectiveUntil, '2027-07-31');
+  assert.equal(entry('VNM', 'TWN').category, 'prior-visa');
+  assert.equal(entry('HUN', 'ITA').category, 'visa-free');
+  assert.equal(entry('KHM', 'ITA').category, 'prior-visa');
+  assert.ok(ranking.rows.every(({ unknownCount, score }) => unknownCount === 0 && Number.isFinite(score)));
+  assert.ok(Object.values(ranking.coverage).every(({ available }) => available === codes.length));
 });
 
 test('adds complete Indonesian and Spanish policies while retaining separate arrival and visa-waiver categories', async () => {
