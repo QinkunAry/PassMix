@@ -101,7 +101,11 @@ function renderReleaseInfo() {
   panel.hidden = !pilot && !manifest.attributions?.length;
   if (panel.hidden) return;
   const list = new Intl.ListFormat(state.locale);
-  byId('release-basis').textContent = pilot ? t('airBasis') : manifest.usage;
+  const comparison = pilot ? t('airBasis') : manifest.usage;
+  const ageBasis = manifest.ageRange ? t('ageBasis', {
+    min: integer.format(manifest.ageRange[0]), max: integer.format(manifest.ageRange[1]),
+  }) : '';
+  byId('release-basis').textContent = [comparison, ageBasis].filter(Boolean).join(' ');
   byId('release-issuers').textContent = list.format(ordered(issuers, localizedName).map(localizedName));
   byId('release-destinations').textContent = list.format(ordered(destinations, localizedName).map(localizedName));
   const entries = (manifest.attributions ?? []).map(({ name, url, license, licenseUrl, credit }) => {

@@ -1,0 +1,25 @@
+code,region,kind,issuer,destination,localDestination,name_en,name_zh-Hans,name_zh-Hant,name_ja,name_ko,name_es,name_fr,name_de,name_it,aliases
+AUS,oceania,country,true,true,AUS,Australia,澳大利亚,澳洲,オーストラリア,호주,Australia,Australie,Australien,Australia,
+AUT,europe,country,true,false,AUT,Austria,奥地利,奧地利,オーストリア,오스트리아,Austria,Autriche,Österreich,Austria,
+CAN,north-america,country,true,true,CAN,Canada,加拿大,加拿大,カナダ,캐나다,Canadá,Canada,Kanada,Canada,
+CZE,europe,country,true,false,CZE,Czechia,捷克,捷克,チェコ,체코,Chequia,Tchéquie,Tschechien,Cechia,"[""Czech Republic""]"
+DEU,europe,country,true,true,DEU,Germany,德国,德國,ドイツ,독일,Alemania,Allemagne,Deutschland,Germania,
+ESP,europe,country,true,false,ESP,Spain,西班牙,西班牙,スペイン,스페인,España,Espagne,Spanien,Spagna,
+FIN,europe,country,true,false,FIN,Finland,芬兰,芬蘭,フィンランド,핀란드,Finlandia,Finlande,Finnland,Finlandia,
+FRA,europe,country,true,false,FRA,France,法国,法國,フランス,프랑스,Francia,France,Frankreich,Francia,
+GBR,europe,country,true,true,GBR,United Kingdom,英国,英國,イギリス,영국,Reino Unido,Royaume-Uni,Vereinigtes Königreich,Regno Unito,"[""UK"",""British citizen""]"
+IND,asia,country,true,false,IND,India,印度,印度,インド,인도,India,Inde,Indien,India,
+IRL,europe,country,true,true,IRL,Ireland,爱尔兰,愛爾蘭,アイルランド,아일랜드,Irlanda,Irlande,Irland,Irlanda,
+ITA,europe,country,true,false,ITA,Italy,意大利,義大利,イタリア,이탈리아,Italia,Italie,Italien,Italia,
+JPN,asia,country,true,true,JPN,Japan,日本,日本,日本,일본,Japón,Japon,Japan,Giappone,
+KOR,asia,country,true,true,KOR,South Korea,韩国,韓國,韓国,대한민국,Corea del Sur,Corée du Sud,Südkorea,Corea del Sud,"[""Republic of Korea""]"
+MEX,north-america,country,true,false,MEX,Mexico,墨西哥,墨西哥,メキシコ,멕시코,México,Mexique,Mexiko,Messico,
+MYS,asia,country,true,false,MYS,Malaysia,马来西亚,馬來西亞,マレーシア,말레이시아,Malasia,Malaisie,Malaysia,Malaysia,
+NLD,europe,country,true,false,NLD,Netherlands,荷兰,荷蘭,オランダ,네덜란드,Países Bajos,Pays-Bas,Niederlande,Paesi Bassi,"[""The Netherlands""]"
+NZL,oceania,country,true,true,NZL,New Zealand,新西兰,紐西蘭,ニュージーランド,뉴질랜드,Nueva Zelanda,Nouvelle-Zélande,Neuseeland,Nuova Zelanda,
+PHL,asia,country,true,false,PHL,Philippines,菲律宾,菲律賓,フィリピン,필리핀,Filipinas,Philippines,Philippinen,Filippine,
+PRT,europe,country,true,false,PRT,Portugal,葡萄牙,葡萄牙,ポルトガル,포르투갈,Portugal,Portugal,Portugal,Portogallo,
+SGP,asia,country,true,false,SGP,Singapore,新加坡,新加坡,シンガポール,싱가포르,Singapur,Singapour,Singapur,Singapore,
+SWE,europe,country,true,false,SWE,Sweden,瑞典,瑞典,スウェーデン,스웨덴,Suecia,Suède,Schweden,Svezia,
+THA,asia,country,true,false,THA,Thailand,泰国,泰國,タイ,태국,Tailandia,Thaïlande,Thailand,Thailandia,
+USA,north-america,country,true,true,USA,United States,美国,美國,アメリカ合衆国,미국,Estados Unidos,États-Unis,Vereinigte Staaten,Stati Uniti,"[""US"",""United States of America""]"

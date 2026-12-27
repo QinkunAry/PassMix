@@ -48,6 +48,9 @@ export function prepareSnapshot({ manifest, destinations, access, indicators }, 
     'invalid snapshot dates');
   requireField(isText(manifest.scope) && isText(manifest.usage), 'missing scope or usage information');
   requireField(manifest.comparison === undefined || manifest.comparison === 'air-tourism', 'unknown comparison basis');
+  const ages = manifest.ageRange;
+  requireField(ages === undefined || (Array.isArray(ages) && ages.length === 2 &&
+    ages.every((age) => Number.isInteger(age) && age >= 0) && ages[0] <= ages[1]), 'invalid traveller age range');
   requireField(manifest.attributions === undefined || (Array.isArray(manifest.attributions) && manifest.attributions.every((entry) => (
     ['access', 'map', ...INDICATORS].includes(entry?.kind) && isText(entry.name) && isText(entry.license) &&
     isText(entry.credit) && isSource(entry.url) && isSource(entry.licenseUrl)

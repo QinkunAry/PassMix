@@ -195,7 +195,8 @@ export async function collectSources(configPath, { request = fetch, env = proces
   }));
   if (config.sources?.map) data.push(['map', await read('map', config.sources.map)]);
   const asOf = typeof config.asOf === 'object' && config.asOf !== null ? await readApi(config.asOf, request, env) : config.asOf;
-  const { scope, usage, fictional, comparison, attributions, requireComplete } = config;
+  const { scope, usage, fictional, comparison, ageRange, attributions, requireComplete } = config;
   return { ...Object.fromEntries(data), requireComplete, metadata: { asOf, scope, usage, fictional,
-    ...(comparison !== undefined ? { comparison } : {}), ...(attributions !== undefined ? { attributions } : {}) } };
+    ...(comparison !== undefined ? { comparison } : {}), ...(ageRange !== undefined ? { ageRange } : {}),
+    ...(attributions !== undefined ? { attributions } : {}) } };
 }

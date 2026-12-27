@@ -154,7 +154,7 @@ node scripts/build-site.js
 
 `update-data.yml` 在每月 1 日 UTC 04:17 或手动运行时采集并校验数据。只有候选快照和网站产物均通过检查后才向默认分支提交数据，再显式触发 Pages 工作流。用于提交的工作流令牌需要默认分支的写入权限。采集或校验失败时不提交更新，已上线的站点与快照继续可用。 [GitHub Actions 工作流触发文档](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow)
 
-默认使用 [扩围真实数据配置](sources/expanded/config.json)。仓库变量 `PASSMIX_SOURCE_CONFIG` 可指向其他审定配置。需要 API 身份验证时，在仓库的 Actions secrets 中设置 `PASSMIX_API_TOKEN`。采集配置、原始输入和密钥均不进入 Pages 产物。
+默认使用 [亚洲与欧洲扩围配置](sources/asia-europe/config.json)。仓库变量 `PASSMIX_SOURCE_CONFIG` 可指向其他审定配置。需要 API 身份验证时，在仓库的 Actions secrets 中设置 `PASSMIX_API_TOKEN`。采集配置、原始输入和密钥均不进入 Pages 产物。
 
 ### 首发数据核验
 
@@ -188,6 +188,19 @@ node scripts/build-site.js
 | 两个新目的地的指标与地图 | 七个目的地均有 WDI 2025 年名义 GDP 和人口，以及 WHR 2026 的 2023–2025 年生活评价。新增幸福评分澳大利亚为 6.916，爱尔兰为 6.928。地图使用同版 Natural Earth 的公开领域几何。 | [世界银行 GDP](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD) · [世界银行人口](https://data.worldbank.org/indicator/SP.POP.TOTL) · [世界银行再使用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 数据与许可](https://www.worldhappiness.report/data-sharing/) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/) |
 
 扩围配置读取首发已核验的 55 条关系，再合并 64 条新增关系。候选校验要求七个目的地的三项指标齐全，覆盖范围内的任何缺失都会使候选不发布。首发分享链接在历史保留期内继续使用原来的 12 个签发地和 5 个目的地计算。
+
+### 亚洲与欧洲扩围核验
+
+2026-12-27 核验后，试点扩大到 **24 个签发地、9 个目的地、207 条跨境入境关系**。签发地新增奥地利、捷克、葡萄牙、马来西亚、菲律宾和泰国。目的地新增德国和韩国。德国是本版唯一计入的申根目的地。新版统一比较 18–64 岁旅客持一本普通护照搭乘民航作短期个人旅游的规则，第三方签证或居留许可、特定跟团项目以及特殊区域入境例外不纳入基准。前两版继续按其各自快照计算。
+
+| 核验项目 | 口径与再利用约定 | 官方来源 |
+| --- | --- | --- |
+| 德国入境 | 欧盟护照适用自由流动入境规则。非欧盟护照按欧盟签证条例附件 I、II 分类，短停通常按申根区域滚动 180 天内累计 90 天核算。核验日欧盟官网显示 ETIAS 尚未运行。归类使用 EUR-Lex 的 CC BY 4.0 合并法规文本，德国联邦外交部名单和欧盟 ETIAS 公告用于交叉核对。 | [欧盟签证条例](https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng) · [欧盟自由流动指令](https://eur-lex.europa.eu/eli/dir/2004/38/2004-04-30/eng) · [德国签证名单](https://www.auswaertiges-amt.de/de/service/visa-und-aufenthalt/staatenliste-zur-visumpflicht/207820) · [ETIAS 状态](https://travel-europe.europa.eu/en/etias/faq) · [EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en) |
+| 韩国入境 | 按韩国外交部的免签及停留资料分类。捷克、爱尔兰和葡萄牙分别通过驻外使领馆核对 K-ETA 临时豁免，适用豁免延续至 2027-12-31。墨西哥、马来西亚和泰国的本版基准路径需要 K-ETA，印度和菲律宾按常规旅游入境需事先办签。韩国外交部拥有权利的资料按 KOGL 第 1 型署名，K-ETA 官方公告用于核验期限。 | [免签期限](https://overseas.mofa.go.kr/at-en/wpge/m_8372/contents.do) · [豁免延期公告](https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN) · [捷克使馆说明](https://mzv.gov.cz/seoul/cz/viza_a_konzularni_informace/konzularni_informace/prodlouzeni_vyjimky_z_povinnosti_ziskat.html) · [韩国驻爱尔兰使馆](https://www.mofa.go.kr/ie-en/brd/m_23773/view.do?seq=761699) · [韩国驻葡萄牙使馆](https://overseas.mofa.go.kr/pt-pt/brd/m_24371/view.do?page=1&seq=7) · [外交部再用政策](https://www.mofa.go.kr/www/wpge/m_4190/contents.do) |
+| 新增签发地赴原有七个目的地 | 复核各目的地现行名单。马来西亚、菲律宾和泰国赴加拿大的 eTA 例外取决于符合条件的加拿大签证历史或有效美国非移民签证，基准为事先办签。泰国赴日本的电子护照免签期为 15 天。菲律宾赴日本按独立旅游记录为事先办签，指定跟团 eVISA 路径另属特定情形。 | [加拿大 eTA 例外](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility/eta-x.html) · [日本免签规则](https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html) · [日本 eVISA 范围](https://www.mofa.go.jp/j_info/visit/visa/visaonline.html) |
+| 两个新目的地的指标与地图 | 九个目的地均有 WDI 2025 年名义 GDP 和人口，以及 WHR 2026 公布的 2023–2025 年生活评价。德国、韩国幸福评分分别为 6.882 和 6.040。GDP 与人口使用世界银行 CC BY 4.0 及附加条款，幸福评分使用报告 CC BY 4.0。地图仍来自同版 Natural Earth 的公共领域几何。 | [世界银行 GDP](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD) · [世界银行人口](https://data.worldbank.org/indicator/SP.POP.TOTL) · [再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 数据与许可](https://www.worldhappiness.report/data-sharing/) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/) |
+
+亚洲与欧洲扩围配置合并前两版的 119 条入境关系与本次 88 条新增关系，并校验九个目的地的 27 项指标。政府公告日期和规则变更会影响签证分类。复核后应更新入境表和核验日期，再发布带新版本号的快照。
 
 ## 6. 开发步骤与验收
 

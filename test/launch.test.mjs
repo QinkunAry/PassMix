@@ -7,11 +7,13 @@ import { prepareSnapshot } from '../src/snapshot.js';
 
 const config = fileURLToPath(new URL('../sources/launch/config.json', import.meta.url));
 const expandedConfig = fileURLToPath(new URL('../sources/expanded/config.json', import.meta.url));
+const asiaEuropeConfig = fileURLToPath(new URL('../sources/asia-europe/config.json', import.meta.url));
 const now = new Date('2026-12-27T12:00:00Z');
 const worldBankValues = {
-  'NY.GDP.MKTP.CD': { AUS: 1804898443663.63, CAN: 2321181506741.59, GBR: 4008819486936.78, IRL: 680748080792.328,
-    JPN: 4435162999976.94, NZL: 264057413739.965, USA: 30769700000000 },
-  'SP.POP.TOTL': { AUS: 27611026, CAN: 41651653, GBR: 69502000, IRL: 5475422, JPN: 123366734, NZL: 5324700, USA: 341784857 },
+  'NY.GDP.MKTP.CD': { AUS: 1804898443663.63, CAN: 2321181506741.59, DEU: 5118495916654.89, GBR: 4008819486936.78, IRL: 680748080792.328,
+    JPN: 4435162999976.94, KOR: 1881747723984.24, NZL: 264057413739.965, USA: 30769700000000 },
+  'SP.POP.TOTL': { AUS: 27611026, CAN: 41651653, DEU: 83522129, GBR: 69502000, IRL: 5475422, JPN: 123366734,
+    KOR: 51684564, NZL: 5324700, USA: 341784857 },
 };
 
 function worldBank(omit) {
@@ -83,4 +85,38 @@ test('expands the reviewed launch sources to 119 entry policies and seven comple
   assert.equal(entry('AUS', 'AUS'), 'local');
   assert.ok(ranking.rows.every(({ unknownCount }) => unknownCount === 0));
   assert.ok(Object.values(ranking.coverage).every(({ available }) => available === 7));
+});
+
+test('expands the Asian and European coverage without changing previously verified pairs', async () => {
+  const previous = await createSnapshot(expandedConfig, { now, request: worldBank() });
+  const expanded = await createSnapshot(asiaEuropeConfig, { now, request: worldBank() });
+  const snapshot = prepareSnapshot(expanded);
+
+  assert.equal(snapshot.issuers.length, 24);
+  assert.deepEqual(snapshot.destinations.map(({ code }) => code), ['AUS', 'CAN', 'DEU', 'GBR', 'IRL', 'JPN', 'KOR', 'NZL', 'USA']);
+  assert.equal(expanded.access.length, 207);
+  assert.equal(expanded.indicators.length, 27);
+  assert.equal(expanded.map.features.length, 9);
+  assert.equal(expanded.manifest.attributions.length, 14);
+  assert.deepEqual(expanded.manifest.ageRange, [18, 64]);
+  assert.equal(snapshot.indicatorsByName.get('happiness').get('DEU').value, 6.882);
+  assert.equal(snapshot.indicatorsByName.get('happiness').get('KOR').value, 6.04);
+  for (const row of previous.access) assert.deepEqual(snapshot.accessByIssuer.get(row.issuer).get(row.destination), row);
+
+  const entry = (issuer, destination) => snapshot.accessByIssuer.get(issuer).get(destination);
+  for (const issuer of ['CZE', 'IRL', 'PRT']) {
+    assert.equal(entry(issuer, 'KOR').category, 'visa-free');
+    assert.equal(entry(issuer, 'KOR').effectiveUntil, '2027-12-31');
+  }
+  assert.equal(entry('PRT', 'KOR').stay.amount, 60);
+  for (const issuer of ['MEX', 'MYS', 'THA']) assert.equal(entry(issuer, 'KOR').category, 'eta');
+  assert.equal(entry('PHL', 'KOR').category, 'prior-visa');
+  assert.equal(entry('AUT', 'DEU').stay, null);
+  assert.equal(entry('MYS', 'DEU').category, 'visa-free');
+  assert.equal(entry('PHL', 'DEU').category, 'prior-visa');
+  assert.equal(entry('THA', 'JPN').stay.amount, 15);
+  assert.equal(entry('PHL', 'JPN').category, 'prior-visa');
+  const ranking = rankPassports(snapshot);
+  assert.ok(ranking.rows.every(({ unknownCount }) => unknownCount === 0));
+  assert.ok(Object.values(ranking.coverage).every(({ available }) => available === 9));
 });

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "rulesVersion": 1,
+  "version": "20261227T053356-834Z",
+  "publishedOn": "2026-12-27",
+  "asOf": "2026-12-27",
+  "scope": "Asia and Europe pilot for 24 ordinary passports and nine destinations. The benchmark is travellers aged 18–64 visiting for short independent tourism by commercial air, using one ordinary passport (electronic where required), without prior-visa-history qualification or third-country permits. Where residence affects the route, assume residence in the passport-issuing country or territory. Excludes special regional admission, transit and organised-tour schemes.",
+  "usage": "PassMix classifies and abridges the cited official rules. The snapshot is an independent comparison. Check the authority for the rules that apply to a particular trip.",
+  "fictional": false,
+  "comparison": "air-tourism",
+  "ageRange": [
+    18,
+    64
+  ],
+  "attributions": [
+    {
+      "kind": "access",
+      "name": "Justice Laws Website · Canada",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/FullText.html",
+      "license": "Reproduction of Federal Law Order",
+      "licenseUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SI-97-5/FullText.html",
+      "credit": "Government of Canada, Immigration and Refugee Protection Regulations, sections 7, 7.01, 7.1, 183 and 190 and Schedule 1.1. PassMix supplies the classification and summary. IRCC operational guidance corroborates the entry requirements."
+    },
+    {
+      "kind": "access",
+      "name": "Ministry of Foreign Affairs of Japan",
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+      "license": "Public Data License 1.0",
+      "licenseUrl": "https://www.mofa.go.jp/about/legalmatters.html",
+      "credit": "Ministry of Foreign Affairs of Japan, short-term visa exemptions and JAPAN eVISA. Adapted into PassMix entry categories."
+    },
+    {
+      "kind": "access",
+      "name": "Immigration New Zealand",
+      "url": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+      "license": "CC BY 3.0 NZ",
+      "licenseUrl": "https://www.immigration.govt.nz/about-us/about-this-site/copyright/",
+      "credit": "New Zealand Crown and Ministry of Business, Innovation and Employment, Immigration New Zealand. Adapted from visa waiver and visitor visa guidance."
+    },
+    {
+      "kind": "access",
+      "name": "GOV.UK · Home Office",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+      "license": "Open Government Licence v3.0",
+      "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "credit": "Contains public sector information licensed under the Open Government Licence v3.0. UK Crown copyright, Home Office. Adapted from the Immigration Rules and Common Travel Area guidance."
+    },
+    {
+      "kind": "access",
+      "name": "U.S. Department of State · Bureau of Consular Affairs",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+      "license": "U.S. public-domain information",
+      "licenseUrl": "https://travel.state.gov/content/travel/en/copyright-disclaimer.html",
+      "credit": "U.S. Department of State, Bureau of Consular Affairs. Adapted from the Visa Waiver Program, visitor visa and Canadian citizen guidance."
+    },
+    {
+      "kind": "access",
+      "name": "Australian Government · Department of Home Affairs",
+      "url": "https://immi.homeaffairs.gov.au/entering-and-leaving-australia/entering-australia/can-i-go-to-australia",
+      "license": "CC BY 3.0 Australia",
+      "licenseUrl": "https://www.homeaffairs.gov.au/access-and-accountability/using-our-website/copyright-and-disclaimer",
+      "credit": "Commonwealth of Australia, Department of Home Affairs. PassMix classified the published eVisitor, Electronic Travel Authority, Visitor visa and Special Category visa routes."
+    },
+    {
+      "kind": "access",
+      "name": "Ireland · electronic Irish Statute Book",
+      "url": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+      "license": "Oireachtas Open Data PSI Licence · CC BY 4.0",
+      "licenseUrl": "https://www.irishstatutebook.ie/eli/open-data.html",
+      "credit": "Office of the Attorney General, electronic Irish Statute Book. PassMix adapted Schedule 1 of the Immigration Act 2004 (Visas) Order as amended. Immigration Service Delivery guidance corroborates the visitor category and stay period."
+    },
+    {
+      "kind": "access",
+      "name": "Ireland · Immigration Service Delivery",
+      "url": "https://www.irishimmigration.ie/extension-of-visitor-permission/",
+      "license": "Public-sector information reuse terms",
+      "licenseUrl": "https://www.irishimmigration.ie/immigration-service-delivery-isd-online-terms-and-conditions/",
+      "credit": "Copyright Department of Justice, Home Affairs and Migration, Immigration Service Delivery. PassMix summarises the short-stay visitor permission period."
+    },
+    {
+      "kind": "access",
+      "name": "European Union · EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+      "license": "CC BY 4.0 · EUR-Lex consolidated texts",
+      "licenseUrl": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en",
+      "credit": "European Union, consolidated Regulation (EU) 2018/1806 and Directive 2004/38/EC. PassMix classifies the annexes and free-movement provisions for Germany; German Federal Foreign Office and official EU ETIAS guidance were used for verification."
+    },
+    {
+      "kind": "access",
+      "name": "Republic of Korea · Ministry of Foreign Affairs",
+      "url": "https://overseas.mofa.go.kr/at-en/wpge/m_8372/contents.do",
+      "license": "Korea Open Government Licence · Type 1",
+      "licenseUrl": "https://www.mofa.go.kr/www/wpge/m_4190/contents.do",
+      "credit": "Ministry of Foreign Affairs of the Republic of Korea, Visa-Free Entry and diplomatic mission entry notices. PassMix summarises visa-waiver terms and confirms temporary K-ETA exemptions with official Korean and consular announcements."
+    },
+    {
+      "kind": "gdp",
+      "name": "World Bank · GDP (current US$)",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "license": "CC BY 4.0 · World Bank additional terms",
+      "licenseUrl": "https://data.worldbank.org/summary-terms-of-use",
+      "credit": "The World Bank: World Development Indicators: national official statistics, OECD national accounts and World Bank staff estimates. Selected 2025 values are expressed in current US dollars."
+    },
+    {
+      "kind": "population",
+      "name": "World Bank · Population, total",
+      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "license": "CC BY 4.0 · World Bank additional terms",
+      "licenseUrl": "https://data.worldbank.org/summary-terms-of-use",
+      "credit": "The World Bank: World Development Indicators: United Nations Population Division and Statistics Division, national statistical offices and Eurostat. Selected 2025 totals."
+    },
+    {
+      "kind": "happiness",
+      "name": "World Happiness Report 2026 · Figure 2.1",
+      "url": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://www.worldhappiness.report/data-sharing/",
+      "credit": "Helliwell, Layard, Sachs, De Neve, Aknin and Wang (eds.), World Happiness Report 2026, Wellbeing Research Centre, University of Oxford. Gallup World Poll life evaluations, 2023–2025 average. Nine published scores selected without rescaling."
+    },
+    {
+      "kind": "map",
+      "name": "Natural Earth · 1:110m Admin 0 Countries",
+      "url": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "credit": "Made with Natural Earth v5.1.2. Geometry filtered to the nine destination units, with coordinates rounded to five decimal places."
+    }
+  ],
+  "files": {
+    "destinations": "destinations.json",
+    "access": "access.json",
+    "indicators": "indicators.json",
+    "map": "map.json"
+  }
+}

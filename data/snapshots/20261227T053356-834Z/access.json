@@ -1,0 +1,2918 @@
+[
+  {
+    "issuer": "AUS",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUS",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The Schengen total is 90 days in any 180-day period. EU authorities reported ETIAS not operational on the verification date.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUS",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUS",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "An immigration officer determines the permitted stay at the border.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUS",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUS",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://www.mofa.go.kr/us-hagatna-en/brd/m_5521/view.do?seq=761718",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUS",
+    "destination": "NZL",
+    "category": "visa-on-arrival",
+    "stay": null,
+    "conditions": "An Australian Resident Visa is normally granted on arrival to eligible Australian citizens. No advance visa or NZeTA is required.",
+    "source": "https://www.immigration.govt.nz/visas/australian-resident-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUS",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUT",
+    "destination": "AUS",
+    "category": "evisa",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Apply for an eVisitor visa (subclass 651) before travel. This is the eVisitor route.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUT",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUT",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU free-movement entry for short visits with a valid travel document.",
+    "source": "https://eur-lex.europa.eu/eli/dir/2004/38/2004-04-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUT",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUT",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU citizens can enter under free-movement rules for this short visit.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUT",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Initial admission is normally up to 90 days. Longer stays under this exemption require applying for an extension in Japan.",
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUT",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://www.mofa.go.kr/us-hagatna-en/brd/m_5521/view.do?seq=761718",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUT",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "AUT",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CAN",
+    "destination": "AUS",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an Electronic Travel Authority before travelling. Australia issues this authority as a subclass 601 visa.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CAN",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The Schengen total is 90 days in any 180-day period. EU authorities reported ETIAS not operational on the verification date.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CAN",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CAN",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "An immigration officer determines the permitted stay at the border.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CAN",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CAN",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 180,
+      "unit": "days"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://www.mofa.go.kr/ca-en/wpge/m_5236/contents.do",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CAN",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CAN",
+    "destination": "USA",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "Canadian citizens visiting for tourism are generally visa-exempt. Admission and length of stay are decided at entry.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/citizens-of-canada-and-bermuda.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CZE",
+    "destination": "AUS",
+    "category": "evisa",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Apply for an eVisitor visa (subclass 651) before travel. This is the eVisitor route.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CZE",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CZE",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU free-movement entry for short visits with a valid travel document.",
+    "source": "https://eur-lex.europa.eu/eli/dir/2004/38/2004-04-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CZE",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CZE",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU citizens can enter under free-movement rules for this short visit.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CZE",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CZE",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://mzv.gov.cz/seoul/cz/viza_a_konzularni_informace/konzularni_informace/prodlouzeni_vyjimky_z_povinnosti_ziskat.html",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CZE",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "CZE",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "DEU",
+    "destination": "AUS",
+    "category": "evisa",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Apply for an eVisitor visa (subclass 651) before travel. This is the eVisitor route.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "DEU",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "DEU",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "DEU",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU citizens can enter under free-movement rules for this short visit.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "DEU",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Initial admission is normally up to 90 days. Longer stays under this exemption require applying for an extension in Japan.",
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "DEU",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://www.mofa.go.kr/us-hagatna-en/brd/m_5521/view.do?seq=761718",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "DEU",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "DEU",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ESP",
+    "destination": "AUS",
+    "category": "evisa",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Apply for an eVisitor visa (subclass 651) before travel. This is the eVisitor route.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ESP",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ESP",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU free-movement entry for short visits with a valid travel document.",
+    "source": "https://eur-lex.europa.eu/eli/dir/2004/38/2004-04-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ESP",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ESP",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU citizens can enter under free-movement rules for this short visit.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ESP",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ESP",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://www.mofa.go.kr/us-hagatna-en/brd/m_5521/view.do?seq=761718",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ESP",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ESP",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FIN",
+    "destination": "AUS",
+    "category": "evisa",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Apply for an eVisitor visa (subclass 651) before travel. This is the eVisitor route.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FIN",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FIN",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU free-movement entry for short visits with a valid travel document.",
+    "source": "https://eur-lex.europa.eu/eli/dir/2004/38/2004-04-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FIN",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FIN",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU citizens can enter under free-movement rules for this short visit.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FIN",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FIN",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://www.mofa.go.kr/us-hagatna-en/brd/m_5521/view.do?seq=761718",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FIN",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FIN",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FRA",
+    "destination": "AUS",
+    "category": "evisa",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Apply for an eVisitor visa (subclass 651) before travel. This is the eVisitor route.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FRA",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FRA",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU free-movement entry for short visits with a valid travel document.",
+    "source": "https://eur-lex.europa.eu/eli/dir/2004/38/2004-04-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FRA",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FRA",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU citizens can enter under free-movement rules for this short visit.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FRA",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FRA",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://www.mofa.go.kr/us-hagatna-en/brd/m_5521/view.do?seq=761718",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FRA",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "FRA",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "GBR",
+    "destination": "AUS",
+    "category": "evisa",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Apply for an eVisitor visa (subclass 651) before travel. This is the eVisitor route. The listed route is for ordinary British citizen passports.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "GBR",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "GBR",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The Schengen total is 90 days in any 180-day period. EU authorities reported ETIAS not operational on the verification date.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "GBR",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "British citizens can travel under the Common Travel Area arrangements.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "GBR",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Initial admission is normally up to 90 days. Longer stays under this exemption require applying for an extension in Japan.",
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "GBR",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://www.mofa.go.kr/us-hagatna-en/brd/m_5521/view.do?seq=761718",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "GBR",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted. The six-month result applies to British citizens under the UK waiver.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "GBR",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules. The British citizen route requires an unrestricted right of abode.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IND",
+    "destination": "AUS",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Apply for a Visitor visa (subclass 600, Tourist stream) outside Australia. The stay period depends on the visa granted.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IND",
+    "destination": "CAN",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Obtain a temporary resident visitor visa before travel.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IND",
+    "destination": "DEU",
+    "category": "prior-visa",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain a Schengen short-stay visa before travel. The overall Schengen limit is 90 days in any 180-day period.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IND",
+    "destination": "GBR",
+    "category": "prior-visa",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Apply for a Standard Visitor visa before travel. Admission is subject to the permission granted.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IND",
+    "destination": "IRL",
+    "category": "prior-visa",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Apply for an Irish short-stay tourist visa. UK-visa-based arrangements require additional eligibility and are outside this ordinary-passport comparison.",
+    "source": "https://www.irishimmigration.ie/coming-to-visit-ireland/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IND",
+    "destination": "JPN",
+    "category": "evisa",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Single-entry tourism route for residents of India through the designated visa application centre. Check the stay authorised on the visa.",
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IND",
+    "destination": "KOR",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Obtain the short-stay tourist visa for regular entry. Special regional admission and transit exceptions are outside this result.",
+    "source": "https://overseas.mofa.go.kr/at-en/wpge/m_8372/contents.do",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IND",
+    "destination": "NZL",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Apply for a Visitor Visa before travel under the ordinary passport-only comparison.",
+    "source": "https://www.immigration.govt.nz/visas/visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IND",
+    "destination": "USA",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Obtain a visitor visa before travel. The permitted stay is decided at entry.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IRL",
+    "destination": "AUS",
+    "category": "evisa",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Apply for an eVisitor visa (subclass 651) before travel. This is the eVisitor route.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IRL",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IRL",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU free-movement entry for short visits with a valid travel document.",
+    "source": "https://eur-lex.europa.eu/eli/dir/2004/38/2004-04-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IRL",
+    "destination": "GBR",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "Irish citizens qualify under the Common Travel Area.",
+    "source": "https://www.gov.uk/government/publications/common-travel-area-guidance/common-travel-area-guidance",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IRL",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Initial admission is normally up to 90 days. Longer stays under this exemption require applying for an extension in Japan.",
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IRL",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://www.mofa.go.kr/ie-en/brd/m_23773/view.do?seq=761699",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IRL",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "IRL",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ITA",
+    "destination": "AUS",
+    "category": "evisa",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Apply for an eVisitor visa (subclass 651) before travel. This is the eVisitor route.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ITA",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ITA",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU free-movement entry for short visits with a valid travel document.",
+    "source": "https://eur-lex.europa.eu/eli/dir/2004/38/2004-04-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ITA",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ITA",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU citizens can enter under free-movement rules for this short visit.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ITA",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ITA",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://www.mofa.go.kr/us-hagatna-en/brd/m_5521/view.do?seq=761718",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ITA",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "ITA",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "JPN",
+    "destination": "AUS",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an Electronic Travel Authority before travelling. Australia issues this authority as a subclass 601 visa.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "JPN",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "JPN",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The Schengen total is 90 days in any 180-day period. EU authorities reported ETIAS not operational on the verification date.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "JPN",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "JPN",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "An immigration officer determines the permitted stay at the border.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "JPN",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://www.mofa.go.kr/jp-ja/brd/m_1106/view.do?page=1&seq=758592",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "JPN",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "JPN",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "KOR",
+    "destination": "AUS",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an Electronic Travel Authority before travelling. Australia issues this authority as a subclass 601 visa.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "KOR",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "KOR",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The Schengen total is 90 days in any 180-day period. EU authorities reported ETIAS not operational on the verification date.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "KOR",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "KOR",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "An immigration officer determines the permitted stay at the border.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "KOR",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "KOR",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "KOR",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MEX",
+    "destination": "AUS",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Apply for a Visitor visa (subclass 600, Tourist stream) outside Australia. The stay period depends on the visa granted.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MEX",
+    "destination": "CAN",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "A Canadian visitor visa is required for this baseline. Eligible air travellers with qualifying Canadian visa history or a current U.S. nonimmigrant visa can separately apply for an eTA.",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility/eta-x.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MEX",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The Schengen total is 90 days in any 180-day period. EU authorities reported ETIAS not operational on the verification date.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MEX",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MEX",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "An immigration officer determines the permitted stay at the border.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MEX",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Initial admission is normally up to 90 days. Longer stays under this exemption require applying for an extension in Japan.",
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MEX",
+    "destination": "KOR",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "K-ETA is required before travel in the 18–64-year-old baseline. Age-based exemptions are outside this result.",
+    "source": "https://www.mofa.go.kr/mx-ko/brd/m_5936/view.do?seq=1347202",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MEX",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MEX",
+    "destination": "USA",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Obtain a U.S. visitor visa before travel. Check U.S. consular guidance if using a Border Crossing Card.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/border-crossing-card.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MYS",
+    "destination": "AUS",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an Electronic Travel Authority before travelling. Australia issues this authority as a subclass 601 visa.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MYS",
+    "destination": "CAN",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "The ordinary-passport baseline requires a visitor visa. Qualifying air travellers may use an eTA if they meet Canadian visa-history or U.S. visa conditions.",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility/eta-x.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MYS",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The Schengen total is 90 days in any 180-day period. EU authorities reported ETIAS not operational on the verification date.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MYS",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MYS",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "An immigration officer determines the permitted stay at the border.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MYS",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The exemption requires an ordinary ICAO-compliant electronic passport.",
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MYS",
+    "destination": "KOR",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "K-ETA is required before travel in the 18–64-year-old baseline. Age-based exemptions are outside this result.",
+    "source": "https://www.mofa.go.kr/my-en/brd/m_21504/view.do?page=1&seq=46",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MYS",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "MYS",
+    "destination": "USA",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Obtain a visitor visa before travel. The permitted stay is decided at entry.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NLD",
+    "destination": "AUS",
+    "category": "evisa",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Apply for an eVisitor visa (subclass 651) before travel. This is the eVisitor route.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NLD",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NLD",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU free-movement entry for short visits with a valid travel document.",
+    "source": "https://eur-lex.europa.eu/eli/dir/2004/38/2004-04-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NLD",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NLD",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU citizens can enter under free-movement rules for this short visit.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NLD",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NLD",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://www.mofa.go.kr/us-hagatna-en/brd/m_5521/view.do?seq=761718",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NLD",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NLD",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NZL",
+    "destination": "AUS",
+    "category": "visa-on-arrival",
+    "stay": null,
+    "conditions": "Eligible New Zealand citizens are normally granted a Special Category visa (subclass 444) on arrival with a valid New Zealand passport.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/special-category-visa-subclass-444",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NZL",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NZL",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The Schengen total is 90 days in any 180-day period. EU authorities reported ETIAS not operational on the verification date.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NZL",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NZL",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "An immigration officer determines the permitted stay at the border.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NZL",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NZL",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://www.mofa.go.kr/us-hagatna-en/brd/m_5521/view.do?seq=761718",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "NZL",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PHL",
+    "destination": "AUS",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Apply for a Visitor visa (subclass 600, Tourist stream) outside Australia. The stay period depends on the visa granted.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PHL",
+    "destination": "CAN",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "The ordinary-passport baseline requires a visitor visa. Qualifying air travellers may use an eTA if they meet Canadian visa-history or U.S. visa conditions.",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility/eta-x.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PHL",
+    "destination": "DEU",
+    "category": "prior-visa",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain a Schengen short-stay visa before travel. The overall Schengen limit is 90 days in any 180-day period.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PHL",
+    "destination": "GBR",
+    "category": "prior-visa",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Apply for a Standard Visitor visa before travel. Admission is subject to the permission granted.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PHL",
+    "destination": "IRL",
+    "category": "prior-visa",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Apply for an Irish short-stay tourist visa. UK-visa-based arrangements require additional eligibility and are outside this ordinary-passport comparison.",
+    "source": "https://www.irishimmigration.ie/coming-to-visit-ireland/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PHL",
+    "destination": "JPN",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Apply before travel for independent tourism. The separate eVISA option is limited to qualifying designated package tours in this comparison.",
+    "source": "https://www.ph.emb-japan.go.jp/itpr_en/00_000035.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PHL",
+    "destination": "KOR",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Obtain the short-stay tourist visa for regular entry. Special regional admission and transit exceptions are outside this result.",
+    "source": "https://www.mofa.go.kr/ph-en/brd/m_3277/view.do?page=1&seq=738708",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PHL",
+    "destination": "NZL",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Apply for a Visitor Visa before travel under the ordinary passport-only comparison.",
+    "source": "https://www.immigration.govt.nz/visas/visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PHL",
+    "destination": "USA",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Obtain a visitor visa before travel. The permitted stay is decided at entry.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PRT",
+    "destination": "AUS",
+    "category": "evisa",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Apply for an eVisitor visa (subclass 651) before travel. This is the eVisitor route.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PRT",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PRT",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU free-movement entry for short visits with a valid travel document.",
+    "source": "https://eur-lex.europa.eu/eli/dir/2004/38/2004-04-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PRT",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PRT",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU citizens can enter under free-movement rules for this short visit.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PRT",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PRT",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 60,
+      "unit": "days"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://overseas.mofa.go.kr/pt-pt/brd/m_24371/view.do?page=1&seq=7",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PRT",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted. Portuguese passport holders need the right to reside permanently in Portugal.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "PRT",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SGP",
+    "destination": "AUS",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an Electronic Travel Authority before travelling. Australia issues this authority as a subclass 601 visa.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SGP",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SGP",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The Schengen total is 90 days in any 180-day period. EU authorities reported ETIAS not operational on the verification date.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SGP",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SGP",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "An immigration officer determines the permitted stay at the border.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SGP",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SGP",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://www.mofa.go.kr/sg-en/brd/m_2435/view.do?seq=761395",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SGP",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SGP",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SWE",
+    "destination": "AUS",
+    "category": "evisa",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Apply for an eVisitor visa (subclass 651) before travel. This is the eVisitor route.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SWE",
+    "destination": "CAN",
+    "category": "eta",
+    "stay": null,
+    "conditions": "Obtain a Canadian eTA before flying. The authorised stay is determined at entry.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SWE",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU free-movement entry for short visits with a valid travel document.",
+    "source": "https://eur-lex.europa.eu/eli/dir/2004/38/2004-04-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SWE",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SWE",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "EU citizens can enter under free-movement rules for this short visit.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SWE",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SWE",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://www.mofa.go.kr/us-hagatna-en/brd/m_5521/view.do?seq=761718",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SWE",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "SWE",
+    "destination": "USA",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain ESTA approval, use an electronic passport and meet the Visa Waiver Program eligibility and travel-history rules.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "THA",
+    "destination": "AUS",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Apply for a Visitor visa (subclass 600, Tourist stream) outside Australia. The stay period depends on the visa granted.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "THA",
+    "destination": "CAN",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "The ordinary-passport baseline requires a visitor visa. Qualifying air travellers may use an eTA if they meet Canadian visa-history or U.S. visa conditions.",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility/eta-x.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "THA",
+    "destination": "DEU",
+    "category": "prior-visa",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Obtain a Schengen short-stay visa before travel. The overall Schengen limit is 90 days in any 180-day period.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "THA",
+    "destination": "GBR",
+    "category": "prior-visa",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Apply for a Standard Visitor visa before travel. Admission is subject to the permission granted.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "THA",
+    "destination": "IRL",
+    "category": "prior-visa",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "Apply for an Irish short-stay tourist visa. UK-visa-based arrangements require additional eligibility and are outside this ordinary-passport comparison.",
+    "source": "https://www.irishimmigration.ie/coming-to-visit-ireland/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "THA",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 15,
+      "unit": "days"
+    },
+    "conditions": "The exemption requires an ordinary ICAO-compliant electronic passport.",
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "THA",
+    "destination": "KOR",
+    "category": "eta",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "K-ETA is required before travel in the 18–64-year-old baseline. Age-based exemptions are outside this result.",
+    "source": "https://www.mofa.go.kr/th-ko/brd/m_3179/view.do?seq=1319912",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "THA",
+    "destination": "NZL",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Apply for a Visitor Visa before travel under the ordinary passport-only comparison.",
+    "source": "https://www.immigration.govt.nz/visas/visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "THA",
+    "destination": "USA",
+    "category": "prior-visa",
+    "stay": null,
+    "conditions": "Obtain a visitor visa before travel. The permitted stay is decided at entry.",
+    "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "USA",
+    "destination": "AUS",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an Electronic Travel Authority before travelling. Australia issues this authority as a subclass 601 visa.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "USA",
+    "destination": "CAN",
+    "category": "visa-free",
+    "stay": null,
+    "conditions": "U.S. citizens travelling on a valid U.S. passport.",
+    "source": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-7.1.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "USA",
+    "destination": "DEU",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The Schengen total is 90 days in any 180-day period. EU authorities reported ETIAS not operational on the verification date.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "USA",
+    "destination": "GBR",
+    "category": "eta",
+    "stay": {
+      "amount": 6,
+      "unit": "months"
+    },
+    "conditions": "Obtain a UK ETA before travel. Admission as a visitor is determined at the border.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "USA",
+    "destination": "IRL",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "An immigration officer determines the permitted stay at the border.",
+    "source": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "USA",
+    "destination": "JPN",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": null,
+    "source": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "USA",
+    "destination": "KOR",
+    "category": "visa-free",
+    "stay": {
+      "amount": 90,
+      "unit": "days"
+    },
+    "conditions": "The temporary K-ETA exemption is in effect through 31 December 2027. Check current arrival declarations.",
+    "source": "https://www.mofa.go.kr/us-hagatna-en/brd/m_5521/view.do?seq=761718",
+    "effectiveFrom": null,
+    "effectiveUntil": "2027-12-31",
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  },
+  {
+    "issuer": "USA",
+    "destination": "NZL",
+    "category": "eta",
+    "stay": {
+      "amount": 3,
+      "unit": "months"
+    },
+    "conditions": "Obtain an NZeTA before travel. A Visa Waiver Visitor Visa is issued at entry if admitted.",
+    "source": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+    "effectiveFrom": null,
+    "effectiveUntil": null,
+    "verifiedOn": "2026-12-27",
+    "reason": null
+  }
+]
