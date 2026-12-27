@@ -6,10 +6,12 @@ import { rankPassports } from '../src/ranking.js';
 import { prepareSnapshot } from '../src/snapshot.js';
 
 const config = fileURLToPath(new URL('../sources/launch/config.json', import.meta.url));
+const expandedConfig = fileURLToPath(new URL('../sources/expanded/config.json', import.meta.url));
 const now = new Date('2026-12-27T12:00:00Z');
 const worldBankValues = {
-  'NY.GDP.MKTP.CD': { CAN: 2321181506741.59, GBR: 4008819486936.78, JPN: 4435162999976.94, NZL: 264057413739.965, USA: 30769700000000 },
-  'SP.POP.TOTL': { CAN: 41651653, GBR: 69502000, JPN: 123366734, NZL: 5324700, USA: 341784857 },
+  'NY.GDP.MKTP.CD': { AUS: 1804898443663.63, CAN: 2321181506741.59, GBR: 4008819486936.78, IRL: 680748080792.328,
+    JPN: 4435162999976.94, NZL: 264057413739.965, USA: 30769700000000 },
+  'SP.POP.TOTL': { AUS: 27611026, CAN: 41651653, GBR: 69502000, IRL: 5475422, JPN: 123366734, NZL: 5324700, USA: 341784857 },
 };
 
 function worldBank(omit) {
@@ -17,7 +19,8 @@ function worldBank(omit) {
     assert.equal(url.hostname, 'api.worldbank.org');
     assert.equal(url.searchParams.get('date'), '2025');
     const indicator = url.pathname.split('/').at(-1);
-    const rows = Object.entries(worldBankValues[indicator]).filter(([code]) => code !== omit).map(([countryiso3code, value]) => ({
+    const requested = new Set(url.pathname.split('/')[3].split(';'));
+    const rows = Object.entries(worldBankValues[indicator]).filter(([code]) => requested.has(code) && code !== omit).map(([countryiso3code, value]) => ({
       countryiso3code, date: '2025', value,
     }));
     return Response.json([{ sourceid: '2' }, rows]);
@@ -53,4 +56,31 @@ test('combines the reviewed launch CSVs, two WDI series, and the five destinatio
 
 test('rejects a partial World Bank response even when the source reports success', async () => {
   await assert.rejects(createSnapshot(config, { now, request: worldBank('NZL') }), /incomplete gdp coverage/);
+});
+
+test('expands the reviewed launch sources to 119 entry policies and seven complete destination profiles', async () => {
+  const launch = await createSnapshot(config, { now, request: worldBank() });
+  const expanded = await createSnapshot(expandedConfig, { now, request: worldBank() });
+  const snapshot = prepareSnapshot(expanded);
+  assert.equal(snapshot.issuers.length, 18);
+  assert.deepEqual(snapshot.destinations.map(({ code }) => code), ['AUS', 'CAN', 'GBR', 'IRL', 'JPN', 'NZL', 'USA']);
+  assert.equal(expanded.access.length, 119);
+  assert.equal(expanded.indicators.length, 21);
+  assert.equal(expanded.manifest.attributions.length, 12);
+  assert.equal(expanded.map.features.length, 7);
+  assert.equal(snapshot.indicatorsByName.get('happiness').get('AUS').value, 6.916);
+  assert.equal(snapshot.indicatorsByName.get('happiness').get('IRL').value, 6.928);
+  for (const row of launch.access) assert.deepEqual(snapshot.accessByIssuer.get(row.issuer).get(row.destination), row);
+
+  const ranking = rankPassports(snapshot);
+  const entry = (issuer, destination) => ranking.rows.find((row) => row.issuer.code === issuer).entries.get(destination).category;
+  assert.equal(entry('NZL', 'AUS'), 'visa-on-arrival');
+  assert.equal(entry('USA', 'AUS'), 'eta');
+  assert.equal(entry('ITA', 'AUS'), 'evisa');
+  assert.equal(entry('MEX', 'CAN'), 'prior-visa');
+  assert.equal(entry('MEX', 'IRL'), 'visa-free');
+  assert.equal(entry('IND', 'IRL'), 'prior-visa');
+  assert.equal(entry('AUS', 'AUS'), 'local');
+  assert.ok(ranking.rows.every(({ unknownCount }) => unknownCount === 0));
+  assert.ok(Object.values(ranking.coverage).every(({ available }) => available === 7));
 });

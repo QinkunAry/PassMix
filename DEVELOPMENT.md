@@ -154,7 +154,7 @@ node scripts/build-site.js
 
 `update-data.yml` 在每月 1 日 UTC 04:17 或手动运行时采集并校验数据。只有候选快照和网站产物均通过检查后才向默认分支提交数据，再显式触发 Pages 工作流。用于提交的工作流令牌需要默认分支的写入权限。采集或校验失败时不提交更新，已上线的站点与快照继续可用。 [GitHub Actions 工作流触发文档](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow)
 
-默认使用 [首发真实数据配置](sources/launch/config.json)。仓库变量 `PASSMIX_SOURCE_CONFIG` 可指向其他审定配置。需要 API 身份验证时，在仓库的 Actions secrets 中设置 `PASSMIX_API_TOKEN`。采集配置、原始输入和密钥均不进入 Pages 产物。
+默认使用 [扩围真实数据配置](sources/expanded/config.json)。仓库变量 `PASSMIX_SOURCE_CONFIG` 可指向其他审定配置。需要 API 身份验证时，在仓库的 Actions secrets 中设置 `PASSMIX_API_TOKEN`。采集配置、原始输入和密钥均不进入 Pages 产物。
 
 ### 首发数据核验
 
@@ -175,6 +175,19 @@ node scripts/build-site.js
 | 地图 | 从 Natural Earth v5.1.2 公开领域的 1:110m 数据筛选五个目的地，坐标保留五位小数。地理图形用于定位，入境类别来自政策表。 | [地图数据](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson) · [地图再用条款](https://www.naturalearthdata.com/about/terms-of-use/) |
 
 首发配置启用完整性校验。任一跨境入境记录或任一目的地指标缺失时，候选快照不发布。后续数据工作流可抓取同一统计年度的 WDI 修订值。入境政策和幸福评分来源更新后，须先复核相应 CSV 和核验日期，指标自动更新不会改变政策核验日期。发布版的覆盖说明和来源署名随快照一起提供。
+
+### 第一次扩围核验
+
+2026-12-27 核验后，覆盖扩大到 **18 个签发地、7 个目的地、119 条跨境入境关系**。签发地新增西班牙、芬兰、意大利、墨西哥、荷兰和瑞典。目的地新增澳大利亚和爱尔兰。仍采用普通护照乘民航短期旅游口径，护照本地入境不计入，单独依赖签证历史或第三方许可的路径不计入基准类别。
+
+| 核验项目 | 分类和再利用约定 | 官方来源 |
+| --- | --- | --- |
+| 澳大利亚入境 | 有 eVisitor 651 路径的本次欧洲签发地归入电子签。加拿大、日本、韩国、新加坡和美国采用 ETA 601 路径。新西兰公民的 SCV 444 通常在口岸获发，归入落地签。印度和墨西哥使用 Visitor 600 事先办签。按内政部 CC BY 3.0 Australia 条款署名。 | [澳大利亚入境总览](https://immi.homeaffairs.gov.au/entering-and-leaving-australia/entering-australia/can-i-go-to-australia) · [eVisitor 651](https://www.legislation.gov.au/F2023L01264/latest/details) · [ETA 601](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601) · [内政部使用条款](https://www.homeaffairs.gov.au/access-and-accountability/using-our-website/copyright-and-disclaimer) |
+| 爱尔兰入境 | 依签证令附表 1 及 2026 年修订交叉核对。本次范围内印度适用事先办签，其余非本地签发地均可免签前往。欧盟和英国适用相应入境权利，其余免签短期访问通常在口岸获批最长 90 天。法令按爱尔兰议会开放数据 PSI 许可署名，停留规则按移民部门再使用条款署名。 | [签证令附表](https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print) · [2026 年修订](https://www.irishstatutebook.ie/eli/2026/si/242/made/en/print) · [法令开放数据条款](https://www.irishstatutebook.ie/eli/open-data.html) · [访客停留说明](https://www.irishimmigration.ie/extension-of-visitor-permission/) · [移民部门再使用条款](https://www.irishimmigration.ie/immigration-service-delivery-isd-online-terms-and-conditions/) |
+| 新增签发地赴原有五个目的地 | 再核对原有目的地的官方名单。墨西哥赴加拿大的 eTA 例外依赖符合条件的加拿大签证历史或有效美国非移民签证，因此基准归为事先办签。墨西哥赴日本的初次免签停留按 90 天记录。 | [加拿大 eTA 例外](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility/eta-x.html) · [日本免签名单](https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html) · [新西兰名单](https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/) · [英国 ETA 名单](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list) · [美国免签计划](https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html) |
+| 两个新目的地的指标与地图 | 七个目的地均有 WDI 2025 年名义 GDP 和人口，以及 WHR 2026 的 2023–2025 年生活评价。新增幸福评分澳大利亚为 6.916，爱尔兰为 6.928。地图使用同版 Natural Earth 的公开领域几何。 | [世界银行 GDP](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD) · [世界银行人口](https://data.worldbank.org/indicator/SP.POP.TOTL) · [世界银行再使用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 数据与许可](https://www.worldhappiness.report/data-sharing/) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/) |
+
+扩围配置读取首发已核验的 55 条关系，再合并 64 条新增关系。候选校验要求七个目的地的三项指标齐全，覆盖范围内的任何缺失都会使候选不发布。首发分享链接在历史保留期内继续使用原来的 12 个签发地和 5 个目的地计算。
 
 ## 6. 开发步骤与验收
 

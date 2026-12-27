@@ -1,0 +1,358 @@
+[
+  {
+    "code": "AUS",
+    "region": "oceania",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "AUS",
+    "names": {
+      "en": "Australia",
+      "zh-Hans": "澳大利亚",
+      "zh-Hant": "澳洲",
+      "ja": "オーストラリア",
+      "ko": "호주",
+      "es": "Australia",
+      "fr": "Australie",
+      "de": "Australien",
+      "it": "Australia"
+    }
+  },
+  {
+    "code": "CAN",
+    "region": "north-america",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "CAN",
+    "names": {
+      "en": "Canada",
+      "zh-Hans": "加拿大",
+      "zh-Hant": "加拿大",
+      "ja": "カナダ",
+      "ko": "캐나다",
+      "es": "Canadá",
+      "fr": "Canada",
+      "de": "Kanada",
+      "it": "Canada"
+    }
+  },
+  {
+    "code": "DEU",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "DEU",
+    "names": {
+      "en": "Germany",
+      "zh-Hans": "德国",
+      "zh-Hant": "德國",
+      "ja": "ドイツ",
+      "ko": "독일",
+      "es": "Alemania",
+      "fr": "Allemagne",
+      "de": "Deutschland",
+      "it": "Germania"
+    }
+  },
+  {
+    "code": "ESP",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "ESP",
+    "names": {
+      "en": "Spain",
+      "zh-Hans": "西班牙",
+      "zh-Hant": "西班牙",
+      "ja": "スペイン",
+      "ko": "스페인",
+      "es": "España",
+      "fr": "Espagne",
+      "de": "Spanien",
+      "it": "Spagna"
+    }
+  },
+  {
+    "code": "FIN",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "FIN",
+    "names": {
+      "en": "Finland",
+      "zh-Hans": "芬兰",
+      "zh-Hant": "芬蘭",
+      "ja": "フィンランド",
+      "ko": "핀란드",
+      "es": "Finlandia",
+      "fr": "Finlande",
+      "de": "Finnland",
+      "it": "Finlandia"
+    }
+  },
+  {
+    "code": "FRA",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "FRA",
+    "names": {
+      "en": "France",
+      "zh-Hans": "法国",
+      "zh-Hant": "法國",
+      "ja": "フランス",
+      "ko": "프랑스",
+      "es": "Francia",
+      "fr": "France",
+      "de": "Frankreich",
+      "it": "Francia"
+    }
+  },
+  {
+    "code": "GBR",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "GBR",
+    "names": {
+      "en": "United Kingdom",
+      "zh-Hans": "英国",
+      "zh-Hant": "英國",
+      "ja": "イギリス",
+      "ko": "영국",
+      "es": "Reino Unido",
+      "fr": "Royaume-Uni",
+      "de": "Vereinigtes Königreich",
+      "it": "Regno Unito"
+    },
+    "aliases": [
+      "UK",
+      "British citizen"
+    ]
+  },
+  {
+    "code": "IND",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "IND",
+    "names": {
+      "en": "India",
+      "zh-Hans": "印度",
+      "zh-Hant": "印度",
+      "ja": "インド",
+      "ko": "인도",
+      "es": "India",
+      "fr": "Inde",
+      "de": "Indien",
+      "it": "India"
+    }
+  },
+  {
+    "code": "IRL",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "IRL",
+    "names": {
+      "en": "Ireland",
+      "zh-Hans": "爱尔兰",
+      "zh-Hant": "愛爾蘭",
+      "ja": "アイルランド",
+      "ko": "아일랜드",
+      "es": "Irlanda",
+      "fr": "Irlande",
+      "de": "Irland",
+      "it": "Irlanda"
+    }
+  },
+  {
+    "code": "ITA",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "ITA",
+    "names": {
+      "en": "Italy",
+      "zh-Hans": "意大利",
+      "zh-Hant": "義大利",
+      "ja": "イタリア",
+      "ko": "이탈리아",
+      "es": "Italia",
+      "fr": "Italie",
+      "de": "Italien",
+      "it": "Italia"
+    }
+  },
+  {
+    "code": "JPN",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "JPN",
+    "names": {
+      "en": "Japan",
+      "zh-Hans": "日本",
+      "zh-Hant": "日本",
+      "ja": "日本",
+      "ko": "일본",
+      "es": "Japón",
+      "fr": "Japon",
+      "de": "Japan",
+      "it": "Giappone"
+    }
+  },
+  {
+    "code": "KOR",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "KOR",
+    "names": {
+      "en": "South Korea",
+      "zh-Hans": "韩国",
+      "zh-Hant": "韓國",
+      "ja": "韓国",
+      "ko": "대한민국",
+      "es": "Corea del Sur",
+      "fr": "Corée du Sud",
+      "de": "Südkorea",
+      "it": "Corea del Sud"
+    },
+    "aliases": [
+      "Republic of Korea"
+    ]
+  },
+  {
+    "code": "MEX",
+    "region": "north-america",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "MEX",
+    "names": {
+      "en": "Mexico",
+      "zh-Hans": "墨西哥",
+      "zh-Hant": "墨西哥",
+      "ja": "メキシコ",
+      "ko": "멕시코",
+      "es": "México",
+      "fr": "Mexique",
+      "de": "Mexiko",
+      "it": "Messico"
+    }
+  },
+  {
+    "code": "NLD",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "NLD",
+    "names": {
+      "en": "Netherlands",
+      "zh-Hans": "荷兰",
+      "zh-Hant": "荷蘭",
+      "ja": "オランダ",
+      "ko": "네덜란드",
+      "es": "Países Bajos",
+      "fr": "Pays-Bas",
+      "de": "Niederlande",
+      "it": "Paesi Bassi"
+    },
+    "aliases": [
+      "The Netherlands"
+    ]
+  },
+  {
+    "code": "NZL",
+    "region": "oceania",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "NZL",
+    "names": {
+      "en": "New Zealand",
+      "zh-Hans": "新西兰",
+      "zh-Hant": "紐西蘭",
+      "ja": "ニュージーランド",
+      "ko": "뉴질랜드",
+      "es": "Nueva Zelanda",
+      "fr": "Nouvelle-Zélande",
+      "de": "Neuseeland",
+      "it": "Nuova Zelanda"
+    }
+  },
+  {
+    "code": "SGP",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "SGP",
+    "names": {
+      "en": "Singapore",
+      "zh-Hans": "新加坡",
+      "zh-Hant": "新加坡",
+      "ja": "シンガポール",
+      "ko": "싱가포르",
+      "es": "Singapur",
+      "fr": "Singapour",
+      "de": "Singapur",
+      "it": "Singapore"
+    }
+  },
+  {
+    "code": "SWE",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "SWE",
+    "names": {
+      "en": "Sweden",
+      "zh-Hans": "瑞典",
+      "zh-Hant": "瑞典",
+      "ja": "スウェーデン",
+      "ko": "스웨덴",
+      "es": "Suecia",
+      "fr": "Suède",
+      "de": "Schweden",
+      "it": "Svezia"
+    }
+  },
+  {
+    "code": "USA",
+    "region": "north-america",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "USA",
+    "names": {
+      "en": "United States",
+      "zh-Hans": "美国",
+      "zh-Hant": "美國",
+      "ja": "アメリカ合衆国",
+      "ko": "미국",
+      "es": "Estados Unidos",
+      "fr": "États-Unis",
+      "de": "Vereinigte Staaten",
+      "it": "Stati Uniti"
+    },
+    "aliases": [
+      "US",
+      "United States of America"
+    ]
+  }
+]
