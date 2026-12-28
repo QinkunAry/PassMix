@@ -1,0 +1,4 @@
+destination,indicator,value,unit,period,source,reason
+BGD,happiness,4.319,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,
+DNK,happiness,7.539,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,
+PAK,happiness,4.868,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,

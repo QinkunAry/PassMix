@@ -343,6 +343,23 @@ node scripts/build-site.js
 - 两个目的地使用世界银行 WDI 2025 年 GDP 和人口。WHR 2026 的 2023–2025 年平均生活评价分别为斯里兰卡 4.013、挪威 7.242。两套指标均按 CC BY 4.0 及各自适用条款署名，地图使用 Natural Earth v5.1.2 公共领域数据。[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 统计工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)
 - 新增签发地的入境事实来自各目的地主管机关。巴林和阿曼符合新西兰 NZeTA 路径，马耳他适用美国 ESTA，塞浦路斯按事先办签记录。韩国驻希腊使馆明确列出希腊与塞浦路斯的 K-ETA 临时豁免，有效至 2027-12-31。本版据此更新希腊记录，历史快照继续按各自版本提供。[新西兰移民局免签名单](https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/) · [美国 ESTA 名单](https://esta.cbp.dhs.gov/) · [韩国驻希腊使馆签证规则](https://www.mofa.go.kr/gr-en/wpge/m_6937/contents.do)
 
+### 孟加拉国、巴基斯坦、丹麦核验与亚洲及欧洲签发地扩围
+
+2026-12-28 核验后，覆盖 **63 个护照签发地、33 个旅行目的地、2,049 条跨境入境关系**。新增孟加拉国、巴基斯坦和欧洲丹麦三个目的地，以及科威特、列支敦士登和摩纳哥三个签发地。共新增 278 条入境关系和 9 个指标值。继续按国家及地区比较普通护照持有人乘民航短期独立旅游的入境路径。
+
+| 核验对象 | 结论 |
+| --- | --- |
+| 孟加拉国 | 依据《2026 年签证政策》第 12 条记录指定签发地和从没有当地常驻使团的地方启程的适用条件。指定旅客可在国际机场申请标准 30 天单次落地签。尼泊尔游客每年可申请一次免费落地签，马尔代夫游客可在达卡申请落地签。台湾普通护照须由入境机关按到访理由个案审查，归为有条件入境。孟加拉国普通护照的签发地覆盖暂缓，台湾对指定签发地的普通独立旅游签证另有受理限制。 |
+| 巴基斯坦 | 适用的海湾阿拉伯国家合作委员会普通护照按新版 90 天免签记录，尼泊尔和马尔代夫普通护照分别按双边一个月及三个月的免签记录。普通在线旅游签和旅游类 Visa Prior to Arrival 均须在出发前获批，归入电子签。印度普通护照的旅游签需要获认可的旅行服务方，台湾普通护照须通过领事渠道按访问目的审核，两者记录为有条件入境。巴基斯坦普通护照的签发地覆盖暂缓，台湾对指定签发地的普通独立旅游签证另有受理限制。 |
+| 欧洲丹麦 | 按申根法规及人员自由流动安排记录。适用申根短停的访客按每 180 天累计 90 天处理。地图覆盖欧洲丹麦，格陵兰和法罗群岛各有单独的入境安排。 |
+| 马尔代夫、不丹、文莱、新加坡、马来西亚 | 马尔代夫、不丹及文莱缺少 2023–2025 年同口径幸福评分。文莱外交部要求书面许可，未在开放目录找到完整名单。新加坡和马来西亚的官方签证名单仍缺少适用整份名单的明确再发布依据。五者继续作为护照签发地覆盖。 |
+
+- 孟加拉国及巴基斯坦的发布内容为独立编写的政策事实分类，依据两地著作权法核对保护范围，附主管机关出处。两地政府的政策原文和名单照录件未作为数据发布。[孟加拉国签证政策](https://immi.specialbranch.gov.bd/docs/visa_policy.pdf#page=36) · [孟加拉国著作权法](https://www.wipo.int/wipolex/en/legislation/details/23028) · [孟加拉国驻尼泊尔使馆](https://kathmandu.mofa.gov.bd/pages/static-pages/6952668735ce18e1c05a9d30) · [马尔代夫外交部赴孟说明](https://foreign.gov.mv/index.php/en/consular/for-maldivian/visa-information/visa/bangladesh) · [巴基斯坦移民及护照总局](https://dgip.gov.pk/visa/categories.php) · [巴基斯坦内政部 VPA 文件](https://tdap.gov.pk/wp-content/uploads/2024/10/VISA.pdf#page=2) · [巴基斯坦对海合会普通护照措施](https://mofa.gov.pk/press-releases/gcc-citizens-now-enjoy-visa-free-travel-to-pakistan-for-business-and-tourism?mission=Kuwait+Post) · [巴基斯坦著作权条例第 10 条](https://www.tipp.gov.pk/ur-pk/site/display/611) · [台湾方面对指定签发地的签证受理规则](https://www.boca.gov.tw/cp-159-249-4162c-2.html)
+- 欧洲丹麦政策按丹麦著作权法第 9 条核对官方文件再用范围，并遵循 EUR-Lex 再用条款。地图采用 Natural Earth v5.1.2 公共领域的 1:50m 地图单元。[丹麦移民局短期签证名单](https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Visum/Countries-with-a-visa-requirement-and-visa-free-countries) · [丹麦著作权法](https://www.retsinformation.dk/eli/lta/2023/1093/pdf#page=2) · [格陵兰和法罗群岛规则](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Visa-to-the-Faroe-Island-or-Greenland/) · [EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)
+- GDP 和人口采用世界银行 WDI 2025 年数据。WHR 2026 的 2023–2025 年平均生活评价为孟加拉国 4.319、巴基斯坦 4.868、丹麦 7.539。两套指标按 CC BY 4.0 及各自适用条款署名。[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 统计工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)
+- 新增签发地以目的地主管机关记录为准。科威特赴新西兰的免签资格暂停至 2027-02-11，暂停期间须事先办签。列支敦士登和摩纳哥赴澳大利亚可申请 eVisitor，赴英国须申请 ETA。[新西兰移民局暂停公告](https://www.immigration.govt.nz/about-us/news-centre/visa-waiver-travel-changes-for-kuwait-nationals/) · [澳大利亚 eVisitor 护照资格](https://www.legislation.gov.au/F2023L01264/latest/text) · [英国 ETA 资格](https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta)
+- 暂缓目的地的复核依据包括[马尔代夫旅游签证](https://www.immigration.gov.mv/visa/tourist-visa)、[不丹入境规则](https://www.doi.gov.bt/?lang=en&page_id=566)、[文莱外交部使用条款](https://www.mfa.gov.bn/Pages/Term-of-Use.aspx)、[文莱开放数据目录](https://www.data.gov.bn/)、[新加坡 ICA 使用条款](https://www.ica.gov.sg/terms-of-use)、[ICA 开放目录](https://data.gov.sg/datasets?agencies=Immigration+and+Checkpoints+Authority+%28ICA%29)、[马来西亚移民局名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/)及[马来西亚开放数据许可适用范围](https://developer.data.gov.my/faq)。
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |
