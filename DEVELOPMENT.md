@@ -288,6 +288,24 @@ node scripts/build-site.js
 - 新增签发地的规则按各目的地核对。阿联酋普通护照赴日本可免签 30 天，卡塔尔普通电子护照赴日使用 JAVES 提前注册。卡塔尔赴柬埔寨采用其外交部指定的电子签路径，赴老挝按可核验的旅游电子签记录。爱沙尼亚、卡塔尔和斯洛伐克的韩国短期免签路径包含 K-ETA 暂时豁免。斯洛伐克赴越南适用 45 天旅游免签。[日本对阿联酋的免签措施](https://www.mofa.go.jp/press/release/press3e_000476.html) · [日本驻卡塔尔使馆护照注册](https://www.qa.emb-japan.go.jp/itpr_ja/11_000001_00495.html) · [卡塔尔外交部赴柬说明](https://mofa.gov.qa/en/qatar-and-the-world?country=kh) · [老挝电子签资格](https://laoevisa.gov.la/article/Who%20can%20Apply%20for%20Lao%20eVisa) · [韩国驻卡塔尔使馆通知](https://overseas.mofa.go.kr/qa-en/brd/m_23226/view.do?seq=21) · [韩国 K-ETA 延期通知](https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761822) · [越南第 229 号决议](https://vanban.chinhphu.vn/default.aspx?docid=214878&pageid=27160)
 - 指标与地图许可见[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use)、[WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)和[Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)。
 
+### 印度、瑞士、荷兰核验与亚洲及欧洲签发地扩围
+
+2026-12-28 核验后，覆盖 **52 个护照签发地、26 个旅行目的地、1,326 条跨境入境关系**。新增目的地为印度、瑞士和欧洲荷兰，新增签发地为不丹、尼泊尔、拉脱维亚和立陶宛。新增 245 条入境关系和 9 个指标值。仍按国家及地区比较 18–64 岁旅客持一本普通护照乘民航短期独立旅游的入境路径。
+
+| 范围 | 核对结果 |
+| --- | --- |
+| 印度 | 适用签发地以标准 30 天旅游电子签为基准。一年及五年电子签的有效期与单次停留分开处理。日本和韩国普通护照在指定机场可办 60 天落地签。阿联酋落地签须有此前获发印度签证的记录，基准采用电子签。香港特别行政区普通护照须事先办理常规旅游签证。根据 2025 年政府公报，不丹和尼泊尔普通护照从本地直飞的行程享有免签，其他始发地有适用条件。表内依据官方措施独立整理。 |
+| 瑞士 | 对照瑞士联邦移民事务秘书处的普通护照说明、欧盟–瑞士自由流动协议和 EFTA 公约。适用申根短停限额的旅客在瑞士与其他申根目的地共用滚动 180 天内累计 90 天的限额。按《瑞士著作权法》第 5 条及 EUR-Lex 再用条款整理官方措施。 |
+| 欧洲荷兰 | 目的地采用欧洲荷兰申根入境口径，对应地图仅使用欧洲荷兰图形。荷兰王国加勒比地区适用独立的短期签证制度。来源为荷兰外交部 NetherlandsWorldwide，公开网页内容适用 CC0。 |
+| 文莱、新加坡和马来西亚 | 复核了主管机关名单、再发布条款和开放数据目录，三地的普通护照政策仍缺少符合本项目用途的明确再发布许可。文莱也缺少与本库一致的 WHR 幸福评分。三地继续列为护照签发地。 |
+| 指标和地图 | GDP 与人口为世界银行 WDI 2025 年数据，采用 CC BY 4.0 及补充条款。印度、瑞士、荷兰的幸福评分分别为 4.536、7.018 和 7.223，取自 WHR 2026 的 2023–2025 年平均生活评价，按 CC BY 4.0 署名。新增地图使用 Natural Earth v5.1.2 公共领域的 1:50m 地图单元。 |
+
+- 印度的政策和再用依据见[电子签门户](https://www.indianvisaonline.gov.in/evisa/)、[指定机场落地签](https://indianvisaonline.gov.in/visa/visa-on-arrival.html)、[2025 年公报免签令](https://mha.gov.in/files/notice_document/ImmigrationForeignersExemptionOrder2025_0.pdf#page=3)、[香港护照旅游签通告](https://cgiguangzhou.gov.in/public_files/assets/pdf/whatsnew_ADVISORY_TOURIST_VISA_160626.pdf)、[政府新闻局转载条款](https://www.pib.gov.in/content/102_2_Copyright-Policy.aspx)、[《印度著作权法》第 52(1)(q) 条](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35)及[印度最高法院关于事实与版权的判决](https://api.sci.gov.in/judgment/judis/30019.pdf#page=36)。
+- 瑞士和荷兰的政策及再用依据见[瑞士移民事务秘书处按护照签发地查询](https://www.sem.admin.ch/en/entry-requirements-by-nationality)、[《瑞士著作权法》第 5 条](https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en#art_5)、[荷兰外交部短期签证类型](https://www.netherlandsworldwide.nl/visa-the-netherlands/types-of-visa)、[加勒比短期签证](https://www.netherlandsworldwide.nl/caribbean-visa/short-stay)、[荷兰外交部 CC0 条款](https://www.netherlandsworldwide.nl/about-the-website)及[EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en)。
+- 新增签发地的具体规则包括不丹普通护照赴泰国可免签 30 天，尼泊尔普通护照从当地申请泰国旅游电子签。拉脱维亚赴韩国的 K-ETA 临时豁免延续至 2027-12-31，立陶宛赴韩国须办理 K-ETA。不丹和尼泊尔赴美国按事先办签记录，并注明适用旅游签证保证金要求。[不丹外交部泰国免签通知](https://www.mfa.gov.bt/notification-30/) · [泰国驻尼泊尔使馆电子签说明](https://kathmandu.thaiembassy.org/en/page/general-information?menu=611ccf7f83bccc5fac3c6982) · [拉脱维亚外交部赴韩指引](https://www.mfa.gov.lv/lv/dienvidkoreja-celojumu-bridinajumi) · [韩国驻立陶宛使馆通知](https://lt.mofa.go.kr/lt-en/brd/m_28409/view.do?seq=18) · [美国签证保证金规则](https://travel.state.gov/en/newsroom/visas/2026/countries-subject-to-visa-bonds.html)
+- 暂缓目的地的核对记录见[文莱外交部使用条款](https://www.mfa.gov.bn/Pages/Term-of-Use.aspx)、[文莱开放数据目录](https://www.data.gov.bn/)、[新加坡 ICA 条款](https://www.ica.gov.sg/terms-of-use)、[ICA 开放数据目录](https://data.gov.sg/datasets?agencies=Immigration+and+Checkpoints+Authority+%28ICA%29)、[马来西亚移民局名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/)及[马来西亚开放数据许可](https://developer.data.gov.my/faq)。
+- 指标与地图许可见[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use)、[WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)和[Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)。
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |
