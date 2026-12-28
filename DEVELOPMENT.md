@@ -326,6 +326,23 @@ node scripts/build-site.js
 - 文莱、新加坡、马来西亚复核资料见[文莱外交部使用条款](https://www.mfa.gov.bn/Pages/Term-of-Use.aspx)、[文莱开放数据目录](https://www.data.gov.bn/)、[新加坡 ICA 使用条款](https://www.ica.gov.sg/terms-of-use)、[ICA 开放目录](https://data.gov.sg/datasets?agencies=Immigration+and+Checkpoints+Authority+%28ICA%29)、[马来西亚移民局名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/)及[马来西亚开放数据许可](https://developer.data.gov.my/faq)。
 - 指标和地图许可见[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use)、[WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)和[Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)。
 
+### 斯里兰卡、马尔代夫、挪威核验与亚洲及欧洲签发地扩围
+
+2026-12-28 核验后，覆盖 **60 个护照签发地、30 个旅行目的地、1,771 条跨境入境关系**。新增斯里兰卡和挪威本土两个目的地，以及巴林、阿曼、塞浦路斯和马耳他四个签发地，共新增 231 条入境关系和 6 个指标值。继续按国家及地区比较普通护照持有人乘民航短期独立旅游的入境路径。
+
+| 核验对象 | 结论 |
+| --- | --- |
+| 斯里兰卡 | 2026-05-25 起，普通旅游通常须在出发前办理 ETA，标准停留 30 天。部分签发地免缴 ETA 费用。马尔代夫普通护照经 ETA 可获 90 天旅游签证。持台湾护照按有条件入境记录，目前需要当地担保及移民机关预先批准。本批纳入斯里兰卡目的地。台湾主管机关暂缓受理斯里兰卡普通护照的独立旅游签证，目前的入境分类无法准确表示该暂停状态，因此斯里兰卡签发地延后。 |
+| 挪威本土 | 分别按欧洲经济区及欧洲自由贸易联盟的人员流动安排、申根短期免签与事先办签规则记录。适用申根短停的访客按每 180 天累计 90 天处理。地图范围为挪威本土，涵盖其沿岸岛屿。斯瓦尔巴实行单独的入境规则，另与扬马延岛一起排除在本批地图范围外。 |
+| 马尔代夫 | 核实了普通游客的旅游落地签、出入境申报要求及印度、柬埔寨相关的双边例外。世界银行可提供 2025 年 GDP 和人口，WHR 2026 工作簿最近的生活评价观察值为 2020 年，缺少本项目采用的 2023–2025 年三年平均值。本批仅保留其护照签发地覆盖。 |
+| 不丹、文莱、新加坡、马来西亚 | 不丹和文莱缺少同口径的 2023–2025 年幸福评分。文莱外交部一般条款要求书面许可，开放目录未找到适用的完整旅游签证名单。新加坡和马来西亚仍未找到涵盖完整名单的明确再发布许可。四者继续作为护照签发地覆盖。 |
+
+- 斯里兰卡规则依据移民机关 2026 年措施独立整理。《斯里兰卡知识产权法》第 8 条规定，行政决定及其官方译文不受著作权保护。香港和澳门特别行政区护照要求分别与当地主管机关核对。[斯里兰卡移民局生效公告](https://immigration.gov.lk/pages_e.php?id=60) · [官方 ETA 门户](https://www.eta.gov.lk/slvisa/) · [香港入境处赴斯里兰卡说明](https://www.immd.gov.hk/eng/press/press-releases/20260413.html) · [澳门身份证明局签证资料](https://www.dsi.gov.mo/download/visa_free_list_c.pdf#page=2) · [台湾方面赴斯里兰卡说明](https://www.boca.gov.tw/sp-foof-countrycp-02-182-70658-02-1.html) · [台湾方面对指定签发地的签证受理规则](https://www.boca.gov.tw/cp-159-249-4162c-2.html) · [斯里兰卡知识产权法](https://documents.gov.lk/view/acts/2003/11/36-2003_E.pdf#page=10)
+- 挪威入境信息以官方解释及相关法例为依据独立整理，按挪威著作权法第 14 条核对官方文件再用范围，并遵循 EUR-Lex 再用条款。[挪威移民局短期旅游说明](https://www.udi.no/en/want-to-apply/visit-and-holiday/to-visit-norway-without-a-visa/) · [斯瓦尔巴规则](https://www.udi.no/en/word-definitions/svalbard/) · [申根签证条例](https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng) · [挪威著作权法](https://www.wipo.int/wipolex/en/legislation/details/18686) · [EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en)
+- 马尔代夫政策及许可依据见[移民局旅游签证](https://www.immigration.gov.mv/visa/tourist-visa)、[印度与马尔代夫签证协议](https://www.mea.gov.in/Images/CPV/vfa/Visa_Agreement_English_Maldives.pdf#page=1)、[马尔代夫外交部柬埔寨免签通知](https://foreign.gov.mv/index.php/en/media-center/news/visa-exemption-for-maldivians-travelling-to-cambodia)及[马尔代夫著作权法第 6 条](https://www.wipo.int/wipolex/en/legislation/details/22831)。文莱、新加坡、马来西亚的许可复核沿用上一批所列政府目录及使用条款。
+- 两个目的地使用世界银行 WDI 2025 年 GDP 和人口。WHR 2026 的 2023–2025 年平均生活评价分别为斯里兰卡 4.013、挪威 7.242。两套指标均按 CC BY 4.0 及各自适用条款署名，地图使用 Natural Earth v5.1.2 公共领域数据。[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 统计工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)
+- 新增签发地的入境事实来自各目的地主管机关。巴林和阿曼符合新西兰 NZeTA 路径，马耳他适用美国 ESTA，塞浦路斯按事先办签记录。韩国驻希腊使馆明确列出希腊与塞浦路斯的 K-ETA 临时豁免，有效至 2027-12-31。本版据此更新希腊记录，历史快照继续按各自版本提供。[新西兰移民局免签名单](https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/) · [美国 ESTA 名单](https://esta.cbp.dhs.gov/) · [韩国驻希腊使馆签证规则](https://www.mofa.go.kr/gr-en/wpge/m_6937/contents.do)
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |

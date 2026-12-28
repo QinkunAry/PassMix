@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "rulesVersion": 1,
+  "version": "20261228T091811-009Z",
+  "publishedOn": "2026-12-28",
+  "asOf": "2026-12-28",
+  "scope": "Asia and Europe pilot for 60 ordinary passport issuers and thirty destinations. The benchmark is travellers aged 18–64 visiting for short independent tourism by commercial air, using one ordinary passport (electronic where required), without prior-visa-history qualification or third-country permits. Residence and normal departure are assumed to be in the passport-issuing country or territory where relevant. Austria, Germany, European France, Greece, Italy, the European Netherlands, mainland Norway, Portugal, Spain, Sweden and Switzerland are separate destinations with a shared Schengen short-stay allowance. Svalbard has a separate entry regime and is outside the mainland Norway destination. Portugal includes mainland Portugal, the Azores and Madeira. The Netherlands uses the European Schengen rules and the map excludes the Caribbean parts of the Kingdom. Cambodia, India, Laos, Nepal, the Philippines, Sri Lanka and Vietnam use their national tourism rules. Taiwan and Hong Kong SAR are distinct travel destinations. Excludes special regional admission, land-border schemes, transit and organised-tour schemes.",
+  "usage": "PassMix classifies and abridges the cited official rules. The snapshot is an independent comparison. Check the authority for the rules that apply to a particular trip.",
+  "fictional": false,
+  "comparison": "air-tourism",
+  "ageRange": [
+    18,
+    64
+  ],
+  "attributions": [
+    {
+      "kind": "access",
+      "name": "Justice Laws Website · Canada",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/FullText.html",
+      "license": "Reproduction of Federal Law Order",
+      "licenseUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SI-97-5/FullText.html",
+      "credit": "Government of Canada, Immigration and Refugee Protection Regulations, sections 7, 7.01, 7.1, 183 and 190 and Schedule 1.1. PassMix supplies the classification and summary. IRCC operational guidance corroborates the entry requirements."
+    },
+    {
+      "kind": "access",
+      "name": "Ministry of Foreign Affairs of Japan",
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+      "license": "Public Data License 1.0",
+      "licenseUrl": "https://www.mofa.go.jp/about/legalmatters.html",
+      "credit": "Ministry of Foreign Affairs of Japan, short-term visa exemptions and JAPAN eVISA. Adapted into PassMix entry categories."
+    },
+    {
+      "kind": "access",
+      "name": "Immigration New Zealand",
+      "url": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+      "license": "CC BY 3.0 NZ",
+      "licenseUrl": "https://www.immigration.govt.nz/about-us/about-this-site/copyright/",
+      "credit": "New Zealand Crown and Ministry of Business, Innovation and Employment, Immigration New Zealand. Adapted from visa waiver and visitor visa guidance."
+    },
+    {
+      "kind": "access",
+      "name": "GOV.UK · Home Office",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+      "license": "Open Government Licence v3.0",
+      "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "credit": "Contains public sector information licensed under the Open Government Licence v3.0. UK Crown copyright, Home Office. Adapted from the Immigration Rules and Common Travel Area guidance."
+    },
+    {
+      "kind": "access",
+      "name": "U.S. Department of State · Bureau of Consular Affairs",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+      "license": "U.S. public-domain information",
+      "licenseUrl": "https://travel.state.gov/content/travel/en/copyright-disclaimer.html",
+      "credit": "U.S. Department of State, Bureau of Consular Affairs. Adapted from the Visa Waiver Program, visitor visa and Canadian citizen guidance."
+    },
+    {
+      "kind": "access",
+      "name": "Australian Government · Department of Home Affairs",
+      "url": "https://immi.homeaffairs.gov.au/entering-and-leaving-australia/entering-australia/can-i-go-to-australia",
+      "license": "CC BY 3.0 Australia",
+      "licenseUrl": "https://www.homeaffairs.gov.au/access-and-accountability/using-our-website/copyright-and-disclaimer",
+      "credit": "Commonwealth of Australia, Department of Home Affairs. PassMix classified the published eVisitor, Electronic Travel Authority, Visitor visa and Special Category visa routes."
+    },
+    {
+      "kind": "access",
+      "name": "Ireland · electronic Irish Statute Book",
+      "url": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+      "license": "Oireachtas Open Data PSI Licence · CC BY 4.0",
+      "licenseUrl": "https://www.irishstatutebook.ie/eli/open-data.html",
+      "credit": "Office of the Attorney General, electronic Irish Statute Book. PassMix adapted Schedule 1 of the Immigration Act 2004 (Visas) Order as amended. Immigration Service Delivery guidance corroborates the visitor category and stay period."
+    },
+    {
+      "kind": "access",
+      "name": "Ireland · Immigration Service Delivery",
+      "url": "https://www.irishimmigration.ie/extension-of-visitor-permission/",
+      "license": "Public-sector information reuse terms",
+      "licenseUrl": "https://www.irishimmigration.ie/immigration-service-delivery-isd-online-terms-and-conditions/",
+      "credit": "Copyright Department of Justice, Home Affairs and Migration, Immigration Service Delivery. PassMix summarises the short-stay visitor permission period."
+    },
+    {
+      "kind": "access",
+      "name": "European Union · EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+      "license": "CC BY 4.0 · EUR-Lex consolidated texts",
+      "licenseUrl": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en",
+      "credit": "European Union, consolidated Regulation (EU) 2018/1806, Directive 2004/38/EC, the EEA free-movement decision and EU–Switzerland agreement. PassMix classified entry to Austria, Germany, European France, Greece, Italy, the European Netherlands, mainland Norway, Portugal, Spain, Sweden and Switzerland. The destination authorities helped verify the scope and the shared Schengen allowance."
+    },
+    {
+      "kind": "access",
+      "name": "Republic of Korea · Ministry of Foreign Affairs",
+      "url": "https://overseas.mofa.go.kr/at-en/wpge/m_8372/contents.do",
+      "license": "Korea Open Government Licence · Type 1",
+      "licenseUrl": "https://www.mofa.go.kr/www/wpge/m_4190/contents.do",
+      "credit": "Ministry of Foreign Affairs of the Republic of Korea, Visa-Free Entry and diplomatic mission entry notices. PassMix summarises visa-waiver terms and confirms temporary K-ETA exemptions with official Korean and consular announcements."
+    },
+    {
+      "kind": "access",
+      "name": "Hong Kong SAR · Immigration Department via DATA.GOV.HK",
+      "url": "https://data.gov.hk/en-data/dataset/hk-immd-set4-visit-visa-entry-permit-requirements-hksar",
+      "license": "DATA.GOV.HK Terms of Use v1.2",
+      "licenseUrl": "https://data.gov.hk/en/terms-and-conditions",
+      "credit": "Source: Hong Kong Special Administrative Region Government, Immigration Department, via DATA.GOV.HK. Intellectual property in the source dataset is owned by the Hong Kong SAR Government. PassMix classified the published visit rules and cross-checked pre-arrival registration requirements for Indian passport holders and eligible Taiwan residents. The Immigration Department’s entry arrangements for Macao residents were used to verify the visit route with a permanent identity card."
+    },
+    {
+      "kind": "access",
+      "name": "Thailand · Ministry of Interior and Ministry of Foreign Affairs",
+      "url": "https://ratchakitcha.soc.go.th/documents/128703.pdf",
+      "license": "Official measures · Thai Copyright Act, section 7",
+      "licenseUrl": "https://www.ipthailand.go.th/images/26669/2566/laws/COPYRIGHT%20ACT%20B.E.%202537%20%281994%29.pdf#page=5",
+      "credit": "Royal Gazette, 31 August 2026: Ministry of Interior tourism exemption, repeal and arrival-visa measures. PassMix classified the requirements and checked official consular notices on bilateral waivers, electronic tourist visas and the arrival card."
+    },
+    {
+      "kind": "access",
+      "name": "Indonesia · Directorate General of Immigration and JDIH BPK",
+      "url": "https://kanwilsultra.imigrasi.go.id/wna/daftar-subjek-voa-bvk-calling-visa",
+      "license": "Official rules · Indonesian Copyright Law No. 28/2014, art. 42–43",
+      "licenseUrl": "https://peraturan.bpk.go.id/Download/28018/UU%20Nomor%2028%20Tahun%202014.pdf#page=20",
+      "credit": "Republic of Indonesia, Presidential Regulation 95/2024, Minister of Law and Human Rights Decision M.HH-02.GR.01.06 of 2024 and subsequent visa-exemption amendments. PassMix classified eligibility and cross-checked the current Directorate General of Immigration listings for tourist visas."
+    },
+    {
+      "kind": "access",
+      "name": "Vietnam · Government and Ministry of Foreign Affairs",
+      "url": "https://mofa.gov.vn/vi/tin-chi-tiet/chi-tiet/danh-muc-mien-thi-thuc-cua-viet-nam-voi-cac-nuoc-cap-nhat-den-thang-112026--63578-596.html",
+      "license": "Official texts · Vietnam Intellectual Property Law, article 15",
+      "licenseUrl": "https://vanban.chinhphu.vn/?classid=0&docid=220779&pageid=27160",
+      "credit": "Government of Vietnam, Resolutions 44/NQ-CP, 229/NQ-CP and 127/NQ-CP and ordinary-passport visa waiver arrangements. PassMix classified these measures using the Ministry’s November 2026 summary and the Vietnam Immigration e-visa guidance."
+    },
+    {
+      "kind": "access",
+      "name": "Taiwan · Bureau of Consular Affairs",
+      "url": "https://data.gov.tw/en/datasets/30753",
+      "license": "Open Government Data License 1.0",
+      "licenseUrl": "https://www.boca.gov.tw/cp-341-630-2b11c-1.html",
+      "credit": "Taiwan Bureau of Consular Affairs. PassMix classified the published visa waivers, the trial program and the general visitor visa baseline."
+    },
+    {
+      "kind": "access",
+      "name": "Taiwan · National Immigration Agency",
+      "url": "https://www.immigration.gov.tw/5385/7244/7250/7296/%E5%81%9C%E7%95%99/30156/",
+      "license": "Open Government Data License 1.0",
+      "licenseUrl": "https://www.immigration.gov.tw/5475/141185/141274/180757/",
+      "credit": "Taiwan National Immigration Agency. PassMix summarises the temporary entry permit for eligible Hong Kong SAR passport holders."
+    },
+    {
+      "kind": "access",
+      "name": "Cambodia · Ministry of Foreign Affairs and International Cooperation",
+      "url": "https://www.cambodiaembassyuk.org/visa-exemption/",
+      "license": "Official measures and factual data · Cambodian Copyright Law, article 10",
+      "licenseUrl": "https://www.cdc.gov.kh/wp-content/uploads/2022/05/LAW-ON-THE-COPYRIGHT-AND-RELATED-RIGHTS_030213-.pdf#page=6",
+      "credit": "Royal Government of Cambodia, ordinary-passport visa waiver arrangements and official tourist visa guidance. PassMix independently classified the eligibility and stay periods, cross-checked with the Royal Cambodian Embassy, UK travel guidance and the official e-Arrival portal. The embassy’s February 2025 matrix supersedes its older FAQ for ordinary Hong Kong SAR and Hungarian passports."
+    },
+    {
+      "kind": "access",
+      "name": "Laos · Ministry of Foreign Affairs and Department of Immigration",
+      "url": "https://www.mofa.gov.la/gweb/gweb/backend/web/index.php?file=_J372876QbPE3GhiLGXCOH%2F46f49ea89aaddb9e6ad50303373070a4.pdf&r=site%2Fdownloadfile",
+      "license": "Official texts · Lao Intellectual Property Law, article 93",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/22624",
+      "credit": "Lao PDR Ministry of Foreign Affairs, ordinary-passport visa waiver measures, and Department of Immigration tourist visa guidance. PassMix classified the airport tourist routes using these official measures and the Lao eVisa service."
+    },
+    {
+      "kind": "access",
+      "name": "Philippines · Department of Foreign Affairs and Bureau of Immigration",
+      "url": "https://evisa.gov.ph/page/policy?l1=Non-Immigrant+Visas&l2=Free+to+enter+the+Philippines+without+Visa",
+      "license": "Official measures and factual data · Philippine Intellectual Property Code, sections 175 and 176",
+      "licenseUrl": "https://www.ecommerce.dti.gov.ph/wp-content/uploads/2020/11/RA-8293-Intellectual-Property-Code-of-the-Philippines.pdf#page=62",
+      "credit": "Executive Order No. 408 as amended, Bureau of Immigration Circulars 2025-003 and 2025-005, and the extension of the short-tourism waiver for Taiwan ordinary passport holders. PassMix independently classified the published eligibility, stay periods and documentary requirements using the eVisaPH lists and consular notices."
+    },
+    {
+      "kind": "access",
+      "name": "India · Ministry of Home Affairs and Bureau of Immigration",
+      "url": "https://www.indianvisaonline.gov.in/evisa/",
+      "license": "Official Gazette and factual eligibility · Indian Copyright Act, section 52(1)(q)",
+      "licenseUrl": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35",
+      "credit": "Government of India, Immigration and Foreigners (Exemption) Order, 2025, and official e-Tourist Visa, Visa on Arrival and consular guidance. PassMix independently classified the policy facts and uses the standard 30-day e-Tourist Visa for short visits. The Press Information Bureau’s reusable material corroborates the entry rules."
+    },
+    {
+      "kind": "access",
+      "name": "Switzerland · State Secretariat for Migration",
+      "url": "https://www.sem.admin.ch/en/entry-requirements-by-nationality",
+      "license": "Official measures · Swiss Copyright Act, article 5; EUR-Lex reuse terms",
+      "licenseUrl": "https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en#art_5",
+      "credit": "Swiss State Secretariat for Migration and the published Schengen, EU–Switzerland and EFTA free-movement rules. PassMix summarises the relevant short-stay eligibility."
+    },
+    {
+      "kind": "access",
+      "name": "Netherlands · NetherlandsWorldwide",
+      "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/types-of-visa",
+      "license": "CC0 · NetherlandsWorldwide website content",
+      "licenseUrl": "https://www.netherlandsworldwide.nl/about-the-website#anker-copyright",
+      "credit": "Ministry of Foreign Affairs of the Netherlands. PassMix uses the published European Netherlands visa scope and Schengen short-stay rules."
+    },
+    {
+      "kind": "access",
+      "name": "Nepal · Department of Immigration",
+      "url": "https://immigration.gov.np/eta-visa-nepal",
+      "license": "Administrative decisions and general data · Nepal Copyright Act, section 4",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/7230",
+      "credit": "Nepal Department of Immigration tourist visa rules and guidance for air passengers. PassMix classified the standard 30-day visa on arrival, SAARC fee waiver and Indian visa exemption."
+    },
+    {
+      "kind": "access",
+      "name": "Sweden · Swedish Migration Agency",
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html",
+      "license": "Official measures · Swedish Copyright Act, section 9; EUR-Lex reuse terms",
+      "licenseUrl": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1960729-om-upphovsratt-till-litterara-och_sfs-1960-729/",
+      "credit": "Swedish Migration Agency and European Union Schengen visa regulations. PassMix classified short visits using the published entry rules and the applicable free-movement agreements."
+    },
+    {
+      "kind": "access",
+      "name": "Sri Lanka · Department of Immigration and Emigration",
+      "url": "https://immigration.gov.lk/pages_e.php?id=60",
+      "license": "Official measures · Sri Lanka Intellectual Property Act No. 36 of 2003, section 8",
+      "licenseUrl": "https://documents.gov.lk/view/acts/2003/11/36-2003_E.pdf#page=10",
+      "credit": "Sri Lanka Department of Immigration and Emigration. PassMix classified published tourist ETA requirements, reciprocal arrangements and the sponsored procedure."
+    },
+    {
+      "kind": "access",
+      "name": "Norway · Norwegian Directorate of Immigration",
+      "url": "https://www.udi.no/en/want-to-apply/visit-and-holiday/to-visit-norway-without-a-visa/",
+      "license": "Official measures · Norwegian Copyright Act, section 14; EUR-Lex reuse terms",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/18686",
+      "credit": "Norwegian Directorate of Immigration and the published Schengen, EEA and EFTA rules. PassMix classified short tourism to mainland Norway and used UDI’s Svalbard notice to verify the scope."
+    },
+    {
+      "kind": "gdp",
+      "name": "World Bank · GDP (current US$)",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "license": "CC BY 4.0 · World Bank additional terms",
+      "licenseUrl": "https://data.worldbank.org/summary-terms-of-use",
+      "credit": "The World Bank: World Development Indicators: national official statistics, OECD national accounts and World Bank staff estimates. Selected 2025 values are expressed in current US dollars. The French value uses this publisher’s France series; the entry map covers European France."
+    },
+    {
+      "kind": "population",
+      "name": "World Bank · Population, total",
+      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "license": "CC BY 4.0 · World Bank additional terms",
+      "licenseUrl": "https://data.worldbank.org/summary-terms-of-use",
+      "credit": "The World Bank: World Development Indicators: United Nations Population Division and Statistics Division, national statistical offices and Eurostat. Selected 2025 totals. The French value uses this publisher’s France series; the entry map covers European France."
+    },
+    {
+      "kind": "happiness",
+      "name": "World Happiness Report 2026 · Figure 2.1",
+      "url": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://www.worldhappiness.report/data-sharing/",
+      "credit": "Helliwell, Layard, Sachs, De Neve, Aknin and Wang (eds.), World Happiness Report 2026, Wellbeing Research Centre, University of Oxford. Gallup World Poll life evaluations, 2023–2025 average. Thirty published scores selected without rescaling. The French value uses this publisher’s France series; the entry map covers European France."
+    },
+    {
+      "kind": "map",
+      "name": "Natural Earth · Admin 0 Countries and Map Units",
+      "url": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "credit": "Made with Natural Earth v5.1.2. Geometry filtered to thirty destinations and rounded to five decimal places. Hong Kong SAR, Taiwan, European France, Greece, India, Nepal, the European Netherlands, mainland Norway, the Philippines, Portugal, Spain, Sri Lanka, Sweden and Switzerland use 1:50m Admin 0 Map Units. Portugal combines the mainland, Azores and Madeira units. Other destinations use 1:110m Admin 0 Countries."
+    },
+    {
+      "kind": "gdp",
+      "name": "Taiwan · Statistical Abstract of National Accounts",
+      "url": "https://eng.stat.gov.tw/News_Content.aspx?n=2336&s=236902",
+      "license": "Open Government Data License 1.0",
+      "licenseUrl": "https://www.stat.gov.tw/cp.aspx?n=3164",
+      "credit": "Taiwan Directorate-General of Budget, Accounting and Statistics, November 2026 national accounts, table 1-1. The revised 2025 current GDP was converted from millions of US dollars to US dollars."
+    },
+    {
+      "kind": "population",
+      "name": "Taiwan · Department of Household Registration",
+      "url": "https://www.ris.gov.tw/info-liferay/app/channel/newsDetail/26007114?p=2",
+      "license": "Open Government Data License 1.0",
+      "licenseUrl": "https://www.ris.gov.tw/app/en/133",
+      "credit": "Taiwan Ministry of the Interior, Department of Household Registration. Population is the registered total at the end of December 2025. Other destinations use the World Bank series."
+    }
+  ],
+  "files": {
+    "destinations": "destinations.json",
+    "access": "access.json",
+    "indicators": "indicators.json",
+    "map": "map.json"
+  }
+}
