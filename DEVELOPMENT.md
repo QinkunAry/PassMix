@@ -396,6 +396,24 @@ node scripts/build-site.js
 - 新增签发地以目的地主管机关资料为准。塞尔维亚普通生物识别护照赴申根区按 90 天／180 天免签记录，赴韩国需 K-ETA。泰国的现行规则对吉尔吉斯斯坦普通护照开放 30 天旅游免签，塞尔维亚普通护照适用落地签，乌兹别克斯坦普通护照须事先办理签证。[申根签证条例](https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng) · [韩国驻塞尔维亚使馆](https://overseas.mofa.go.kr/rs-sr/wpge/m_7939/contents.do) · [泰国官方签证调整公告](https://thailand.prd.go.th/en/content/category/detail/id/48/iid/538547) · [泰国驻莫斯科使馆](https://moscow.thaiembassy.org/en/publicservice/revision-of-thailand-s-visa-exemption-and-visa-on-arrival-schemes)
 - 蒙古的两个到期日分别核对[移民局 34 个签发地公告](https://immigration.gov.mn/en/articles/537/)、[34 个签发地政府决议](https://legalinfo.mn/mn/detail?lawId=16532489409601)及[韩国普通护照旅游免签决议](https://legalinfo.mn/mn/detail?lawId=16468624994391)。暂缓目的地复核见[马尔代夫旅游签证](https://www.immigration.gov.mv/visa/tourist-visa)、[不丹移民局入境规则](https://www.doi.gov.bt/?lang=en&page_id=566)、[文莱外交部使用条款](https://www.mfa.gov.bn/Pages/Term-of-Use.aspx)、[文莱开放数据目录](https://www.data.gov.bn/)、[新加坡 ICA 使用条款](https://www.ica.gov.sg/terms-of-use)、[新加坡开放数据许可](https://data.gov.sg/open-data-licence)、[马来西亚移民局签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/)及[马来西亚官方开放数据目录](https://data.gov.my/data-catalogue/datasets)。
 
+### 塔吉克斯坦、土库曼斯坦和比利时核验与签发地扩围
+
+2026-12-28 核验后，覆盖 **71 个护照签发地、41 个旅行目的地、2,873 条跨境入境关系**。新增塔吉克斯坦和比利时两个目的地，以及塔吉克斯坦和阿尔巴尼亚两个签发地。新增 218 条入境关系和 6 个目的地指标值。对比按国家及地区统计普通护照持有人乘民航短期独立旅游的入境路径。
+
+| 核验对象 | 结论 |
+| --- | --- |
+| 塔吉克斯坦 | 分别记录 30 天单方面免签、双边免签和最长停留 60 天的普通旅游电子签。符合条件的阿尔巴尼亚、老挝和越南旅客年满 55 岁时可使用单独的 14 天免签；榜单采用普通成年旅客都可使用的电子签路径。土耳其普通护照按领事签证记录。戈尔诺－巴达赫尚自治州的额外旅行许可排除在基准行程之外。 |
+| 比利时 | 依据适用的申根短停规则及欧洲人员自由流动安排分类。适用申根短停的访客按每 180 天累计 90 天处理。阿尔巴尼亚符合条件的生物识别普通护照可免签，塔吉克斯坦普通护照须提前申请签证。 |
+| 土库曼斯坦 | 查到电子签平台启用公告及领事签证规则，且有 2025 年 GDP 和人口。WHR 2026 工作簿没有 2023–2025 年同口径幸福评分，本批暂缓加入目的地。 |
+| 蒙古临时免签 | 截至 2026-12-28，未找到新的官方延期公告。现行决议仍规定 34 个适用签发地的 30 天旅游免签和韩国的 90 天旅游免签均于 2026-12-31 到期。 |
+| 马尔代夫、不丹、文莱、新加坡、马来西亚 | 马尔代夫、不丹和文莱缺少 2023–2025 年同口径幸福评分。开放数据目录和网站许可未提供文莱、新加坡和马来西亚完整官方签证名单的明确再发布依据。五者继续作为护照签发地覆盖。 |
+
+- 塔吉克斯坦的入境分类依据第 464、190、31 和 188 号决议、双边安排与领事说明独立编写。塔吉克斯坦著作权法第 7 条规定官方文件和事实消息的适用范围。[免签合并法令](https://mmih.adlia.tj/SEARCH/DocumentView?DocumentId=140458) · [电子签法规](https://mmih.adlia.tj/SEARCH/DocumentView?DocumentId=128525) · [领事司电子签指南](https://consular.tj/en/pages/e-visa/) · [驻韩国使馆政策说明](https://mfa.tj/en/korea/consular-issues/consular-services/standard-visa) · [土耳其外交部公告](https://www.mfa.gov.tr/tacikistan-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa) · [塔吉克斯坦著作权法](https://www.wipo.int/wipolex/en/legislation/details/23537)
+- 比利时的入境分类依据官方措施独立编写，按《经济法典》第 XI.172 条第 2 款及 EUR-Lex 再用条款核对。比利时使用 Natural Earth v5.1.2 公共领域 1:50m Admin 0 Countries 轮廓，塔吉克斯坦使用同版本、同比例的 Admin 0 Map Units。[比利时移民局](https://dofi.ibz.be/en/themes/third-country-nationals/short-stay) · [比利时官方法条汇编](https://patrimoineculturel.cfwb.be/fileadmin/sites/colpat/uploads/GRAPHISME/Transmettre_et_proteger/Peps/Guide_explicatif_des_droits_d_auteur_et_droits_voisins.pdf#page=10) · [申根签证条例](https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng) · [EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)
+- GDP（现价美元）和人口采用 2025 年世界银行 WDI。幸福评分采用 WHR 2026 的 2023–2025 年平均生活评价，塔吉克斯坦 5.591、比利时 6.926。两套指标按 CC BY 4.0 及各自适用条款署名。[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [GDP API](https://api.worldbank.org/v2/country/BEL;TJK;TKM/indicator/NY.GDP.MKTP.CD?date=2025&format=json) · [人口 API](https://api.worldbank.org/v2/country/BEL;TJK;TKM/indicator/SP.POP.TOTL?date=2025&format=json) · [WHR 工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/) · [土库曼斯坦电子签平台公告](https://www.caa.gov.tm/item/4664) · [土库曼斯坦外交部签证说明](https://mfa.gov.tm/en/articles/684)
+- 蒙古的两个到期日分别核对现行法令和移民局公告。[34 个签发地政府决议](https://legalinfo.mn/mn/detail?lawId=16532489409601) · [蒙古移民局名单](https://immigration.gov.mn/en/articles/537/) · [韩国普通护照旅游免签决议](https://legalinfo.mn/mn/detail?lawId=16468624994391)
+- 暂缓目的地的复核参考各自的官方规则和开放数据渠道。[马尔代夫旅游签证](https://www.immigration.gov.mv/visa/tourist-visa) · [不丹移民局](https://www.doi.gov.bt/?lang=en&page_id=566) · [文莱外交部使用条款](https://www.mfa.gov.bn/Pages/Term-of-Use.aspx) · [文莱开放数据目录](https://www.data.gov.bn/) · [新加坡 ICA 条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚官方开放数据目录](https://data.gov.my/data-catalogue/datasets)
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |

@@ -20,9 +20,10 @@ const sriLankaNorwayConfig = fileURLToPath(new URL('../sources/sri-lanka-norway/
 const bangladeshPakistanDenmarkConfig = fileURLToPath(new URL('../sources/bangladesh-pakistan-denmark/config.json', import.meta.url));
 const mongoliaKazakhstanFinlandConfig = fileURLToPath(new URL('../sources/mongolia-kazakhstan-finland/config.json', import.meta.url));
 const centralAsiaIcelandConfig = fileURLToPath(new URL('../sources/uzbekistan-kyrgyzstan-iceland/config.json', import.meta.url));
+const tajikistanBelgiumConfig = fileURLToPath(new URL('../sources/tajikistan-belgium/config.json', import.meta.url));
 const now = new Date('2026-12-27T12:00:00Z');
 const worldBankValues = {
-  'NY.GDP.MKTP.CD': { AUS: 1804898443663.63, AUT: 585552838971.49, BGD: 456319229255.578, CAN: 2321181506741.59,
+  'NY.GDP.MKTP.CD': { AUS: 1804898443663.63, AUT: 585552838971.49, BEL: 725466462859.646, BGD: 456319229255.578, CAN: 2321181506741.59,
     CHE: 1043529899250.92, DEU: 5118495916654.89, DNK: 470948359667.358,
     ESP: 1909685061758.43, FIN: 318410038365.098, FRA: 3379842729586.78, GBR: 4008819486936.78,
     GRC: 280635521324.441, HKG: 427062659202.166,
@@ -32,16 +33,16 @@ const worldBankValues = {
     LKA: 108825231840.617, MNG: 25369107325.4549, NLD: 1322734530824.7, NOR: 530755719438.879, NPL: 45489810283.1132,
     NZL: 264057413739.965, PAK: 408629049469.252, PHL: 487086127339.286, PRT: 348643001618.407,
     SWE: 676540484618.291,
-    THA: 576949980155.284, USA: 30769700000000, UZB: 169071621507.608,
+    THA: 576949980155.284, TJK: 17660626562.4832, USA: 30769700000000, UZB: 169071621507.608,
     VNM: 514697215171.937 },
-  'SP.POP.TOTL': { AUS: 27611026, AUT: 9206585, BGD: 175686899, CAN: 41651653, CHE: 9087659, DEU: 83522129,
+  'SP.POP.TOTL': { AUS: 27611026, AUT: 9206585, BEL: 11919402, BGD: 175686899, CAN: 41651653, CHE: 9087659, DEU: 83522129,
     DNK: 6009169, ESP: 49359198, FIN: 5644426, FRA: 68997455,
     GBR: 69502000, GRC: 10369461, HKG: 7498900, IDN: 285721236, IND: 1463865525, IRL: 5475422, ISL: 391884,
     ITA: 58943146, JPN: 123366734, KAZ: 20843754, KGZ: 7343064, KHM: 17847982, KOR: 51684564,
     LAO: 7873046, LKA: 21756000, MNG: 3572835,
     NLD: 18087118, NOR: 5610870, NPL: 29618118, NZL: 5324700,
     PAK: 255219554, PHL: 116786962, PRT: 11405627, SWE: 10596620,
-    THA: 71619863, USA: 341784857, UZB: 37053428, VNM: 101598527 },
+    THA: 71619863, TJK: 10786734, USA: 341784857, UZB: 37053428, VNM: 101598527 },
 };
 
 function worldBank(omit) {
@@ -592,6 +593,51 @@ test('adds Uzbekistan, Kyrgyzstan and Iceland with complete indicators and the a
   assert.equal(entry('SRB', 'THA').category, 'visa-on-arrival');
   assert.equal(entry('AUS', 'MNG').original.effectiveUntil, '2026-12-31');
   assert.equal(entry('KOR', 'MNG').original.effectiveUntil, '2026-12-31');
+  assert.ok(ranking.rows.every(({ unknownCount, score }) => unknownCount === 0 && Number.isFinite(score)));
+  assert.ok(Object.values(ranking.coverage).every(({ available }) => available === destinations.length));
+});
+
+test('adds Tajikistan and Belgium, preserves previous rules and keeps both Mongolian waiver end dates', async () => {
+  const options = { now: new Date('2026-12-28T15:00:00Z'), request: worldBank() };
+  const previous = await createSnapshot(centralAsiaIcelandConfig, options);
+  const expanded = await createSnapshot(tajikistanBelgiumConfig, options);
+  const snapshot = prepareSnapshot(expanded);
+  const issuers = new Set(snapshot.issuers.map(({ code }) => code));
+  const destinations = snapshot.destinations.map(({ code }) => code);
+  assert.equal(issuers.size, 71);
+  assert.equal(destinations.length, 41);
+  assert.equal(expanded.access.length, 2873);
+  assert.equal(expanded.indicators.length, 123);
+  assert.equal(expanded.manifest.attributions.length, 43);
+  assert.deepEqual(expanded.map.features.map(({ properties }) => properties.code), destinations);
+  for (const [code, score] of [['BEL', 6.926], ['TJK', 5.591]]) {
+    assert.ok(issuers.has(code) && destinations.includes(code));
+    assert.equal(snapshot.indicatorsByName.get('happiness').get(code).value, score);
+  }
+  assert.equal(snapshot.indicatorsByName.get('population').get('TJK').value, 10786734);
+  assert.ok(issuers.has('ALB') && !destinations.includes('ALB'));
+  for (const code of ['TKM', 'MDV', 'BTN', 'BRN', 'SGP', 'MYS']) assert.ok(!destinations.includes(code));
+  for (const row of previous.access) assert.deepEqual(snapshot.accessByIssuer.get(row.issuer).get(row.destination), row);
+
+  const ranking = rankPassports(snapshot, { weights: { gdp: 1, population: 1, happiness: 1 } });
+  const entry = (issuer, destination) => ranking.rows.find((row) => row.issuer.code === issuer).entries.get(destination);
+  assert.equal(entry('BEL', 'BEL').category, 'local');
+  assert.equal(entry('TJK', 'TJK').category, 'local');
+  assert.equal(entry('TJK', 'BEL').category, 'prior-visa');
+  assert.match(entry('ALB', 'BEL').original.conditions, /biometric ordinary Albanian passports/);
+  assert.equal(entry('ALB', 'BEL').original.stay.amount, 90);
+  assert.equal(entry('AUS', 'TJK').original.stay.amount, 30);
+  assert.equal(entry('GBR', 'TJK').category, 'evisa');
+  assert.equal(entry('GBR', 'TJK').original.stay.amount, 60);
+  for (const code of ['HKG', 'MAC', 'TWN']) assert.equal(entry(code, 'TJK').category, 'evisa');
+  assert.equal(entry('NPL', 'TJK').category, 'prior-visa');
+  assert.match(entry('ALB', 'TJK').original.conditions, /aged 55 or over/);
+  assert.equal(entry('ALB', 'TJK').category, 'evisa');
+  assert.equal(entry('TUR', 'TJK').category, 'prior-visa');
+  assert.equal(entry('KOR', 'MNG').original.stay.amount, 90);
+  const expiring = expanded.access.filter(({ destination, effectiveUntil }) => destination === 'MNG' && effectiveUntil);
+  assert.equal(expiring.length, 35);
+  assert.ok(expiring.every(({ effectiveUntil }) => effectiveUntil === '2026-12-31'));
   assert.ok(ranking.rows.every(({ unknownCount, score }) => unknownCount === 0 && Number.isFinite(score)));
   assert.ok(Object.values(ranking.coverage).every(({ available }) => available === destinations.length));
 });
