@@ -270,6 +270,24 @@ node scripts/build-site.js
 - 柬埔寨普通护照赴台湾继续归为事先办签，更新说明以反映 2026-08-01 起暂停适用网络入境许可和指定团体旅游便利。旧快照保留当时的数据。[台湾主管机关公告](https://en.mofa.gov.tw/News_Content.aspx?n=1329&s=122694)
 - 指标与地图许可见[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use)、[WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)和[Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)。
 
+### 菲律宾、文莱、希腊核验与亚洲及欧洲签发地扩围
+
+2026-12-27 核验后，覆盖 **48 个护照签发地、23 个旅行目的地、1,081 条跨境入境关系**。新增目的地为菲律宾和希腊，新增签发地为阿联酋、卡塔尔、爱沙尼亚和斯洛伐克。增加 178 条入境关系和 6 个指标值。比较仍按国家及地区，以 18–64 岁旅客持一本普通护照搭乘民航短期独立旅游为基准。
+
+| 范围 | 核对结果 |
+| --- | --- |
+| 菲律宾 | 以外交部 eVisaPH 公布的第 408 号行政命令及后续措施适用名单为准，多数本版签发地初次免签停留 30 天，文莱、柬埔寨等同样适用。香港特别行政区护照免签 14 天。印度普通护照的 14 天旅游免签要求住宿、返程或续程机票及财力证据。依菲律宾方面续期公告及台湾领事事务局转述，台湾普通护照的 14 天旅游免签试行至 2027-06-30。eTravel 作为电子入境表记录。按菲律宾《知识产权法》第 175、176 条独立归类政策事实。 |
+| 希腊 | 以希腊外交部普通护照签证表核对申根条例及自由流动规则。适用申根限额的旅客在希腊与奥地利、德国、法国欧洲领土、意大利、葡萄牙和西班牙等申根目的地共用滚动 180 天内累计 90 天的限额。按 EUR-Lex 再用条款署名。 |
+| 文莱 | 核对了外交部的签证分类、入境名单和转载条款。开放数据目录未提供能按明确许可再发布的普通护照签证名单。世界银行有 2025 年 GDP 和人口，WHR 2026 的可比幸福评分缺失。本批沿用三项指标齐全的发布门槛，文莱继续列为护照签发地。 |
+| 新加坡和马来西亚 | 重新核对主管机关名单、开放目录及再发布条款，仍未查到可用于发布完整普通护照名单的明确许可。两地继续列为护照签发地。 |
+| 指标和地图 | 菲律宾和希腊的 GDP 及人口取自 WDI 2025 年数据，采用 CC BY 4.0 及世界银行补充条款。幸福评分取自 WHR 2026 的 2023–2025 年平均生活评价，分别为 6.206 和 5.697，按 CC BY 4.0 署名。地图使用 Natural Earth v5.1.2 公共领域的 1:50m 地图单元，覆盖两个目的地的主要岛屿。 |
+
+- 菲律宾的政策和再用依据见[外交部普通护照免签名单](https://evisa.gov.ph/page/policy?l1=Non-Immigrant+Visas&l2=Free+to+enter+the+Philippines+without+Visa)、[印度普通护照入境通告](https://www.immigration.gov.ph/wp-content/uploads/2026/01/MEMORANDUM-CIRCULAR-2025-003.pdf)、[台湾护照试行续期说明](https://www.boca.gov.tw/sp-foof-countrycp-02-11-6fcbf-02-1.html)、[电子入境表](https://etravel.gov.ph/frequently-asked-questions)及[《知识产权法》](https://www.ecommerce.dti.gov.ph/wp-content/uploads/2020/11/RA-8293-Intellectual-Property-Code-of-the-Philippines.pdf#page=62)。
+- 希腊依据[希腊外交部签证表](https://www.mfa.gr/en/services/visas-for-foreigners-traveling-to-greece/countries-requiring-or-not-requiring-a-visa/)、[欧盟短期签证政策](https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en)和[EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en)。
+- 暂缓目的地的核对记录见[文莱签证名单](https://www.mfa.gov.bn/visa-information)、[外交部使用条款](https://www.mfa.gov.bn/Pages/Term-of-Use.aspx)、[文莱开放数据目录](https://www.data.gov.bn/)、[新加坡 ICA 条款](https://www.ica.gov.sg/terms-of-use)、[ICA 开放数据目录](https://data.gov.sg/datasets?agencies=Immigration+and+Checkpoints+Authority+%28ICA%29)、[马来西亚移民局名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/)及[马来西亚开放数据许可](https://developer.data.gov.my/faq)。
+- 新增签发地的规则按各目的地核对。阿联酋普通护照赴日本可免签 30 天，卡塔尔普通电子护照赴日使用 JAVES 提前注册。卡塔尔赴柬埔寨采用其外交部指定的电子签路径，赴老挝按可核验的旅游电子签记录。爱沙尼亚、卡塔尔和斯洛伐克的韩国短期免签路径包含 K-ETA 暂时豁免。斯洛伐克赴越南适用 45 天旅游免签。[日本对阿联酋的免签措施](https://www.mofa.go.jp/press/release/press3e_000476.html) · [日本驻卡塔尔使馆护照注册](https://www.qa.emb-japan.go.jp/itpr_ja/11_000001_00495.html) · [卡塔尔外交部赴柬说明](https://mofa.gov.qa/en/qatar-and-the-world?country=kh) · [老挝电子签资格](https://laoevisa.gov.la/article/Who%20can%20Apply%20for%20Lao%20eVisa) · [韩国驻卡塔尔使馆通知](https://overseas.mofa.go.kr/qa-en/brd/m_23226/view.do?seq=21) · [韩国 K-ETA 延期通知](https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761822) · [越南第 229 号决议](https://vanban.chinhphu.vn/default.aspx?docid=214878&pageid=27160)
+- 指标与地图许可见[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use)、[WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)和[Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)。
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |

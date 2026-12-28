@@ -1,0 +1,623 @@
+[
+  {
+    "destination": "AUS",
+    "indicator": "gdp",
+    "value": 1804898443663.63,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "AUS",
+    "indicator": "happiness",
+    "value": 6.916,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "AUS",
+    "indicator": "population",
+    "value": 27611026,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "AUT",
+    "indicator": "gdp",
+    "value": 585552838971.49,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "AUT",
+    "indicator": "happiness",
+    "value": 6.845,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "AUT",
+    "indicator": "population",
+    "value": 9206585,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "CAN",
+    "indicator": "gdp",
+    "value": 2321181506741.59,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "CAN",
+    "indicator": "happiness",
+    "value": 6.741,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "CAN",
+    "indicator": "population",
+    "value": 41651653,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "DEU",
+    "indicator": "gdp",
+    "value": 5118495916654.89,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "DEU",
+    "indicator": "happiness",
+    "value": 6.882,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "DEU",
+    "indicator": "population",
+    "value": 83522129,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "ESP",
+    "indicator": "gdp",
+    "value": 1909685061758.43,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "ESP",
+    "indicator": "happiness",
+    "value": 6.54,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "ESP",
+    "indicator": "population",
+    "value": 49359198,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "FRA",
+    "indicator": "gdp",
+    "value": 3379842729586.78,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "FRA",
+    "indicator": "happiness",
+    "value": 6.586,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "FRA",
+    "indicator": "population",
+    "value": 68997455,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "GBR",
+    "indicator": "gdp",
+    "value": 4008819486936.78,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "GBR",
+    "indicator": "happiness",
+    "value": 6.694,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "GBR",
+    "indicator": "population",
+    "value": 69502000,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "GRC",
+    "indicator": "gdp",
+    "value": 280635521324.441,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "GRC",
+    "indicator": "happiness",
+    "value": 5.697,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "GRC",
+    "indicator": "population",
+    "value": 10369461,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "HKG",
+    "indicator": "gdp",
+    "value": 427062659202.166,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "HKG",
+    "indicator": "happiness",
+    "value": 5.569,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "HKG",
+    "indicator": "population",
+    "value": 7498900,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "IDN",
+    "indicator": "gdp",
+    "value": 1445642584144.51,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "IDN",
+    "indicator": "happiness",
+    "value": 5.617,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "IDN",
+    "indicator": "population",
+    "value": 285721236,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "IRL",
+    "indicator": "gdp",
+    "value": 680748080792.328,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "IRL",
+    "indicator": "happiness",
+    "value": 6.928,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "IRL",
+    "indicator": "population",
+    "value": 5475422,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "ITA",
+    "indicator": "gdp",
+    "value": 2559414630840.19,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "ITA",
+    "indicator": "happiness",
+    "value": 6.574,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "ITA",
+    "indicator": "population",
+    "value": 58943146,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "JPN",
+    "indicator": "gdp",
+    "value": 4435162999976.94,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "JPN",
+    "indicator": "happiness",
+    "value": 6.13,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "JPN",
+    "indicator": "population",
+    "value": 123366734,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "KHM",
+    "indicator": "gdp",
+    "value": 51267065842.9641,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "KHM",
+    "indicator": "happiness",
+    "value": 4.462,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "KHM",
+    "indicator": "population",
+    "value": 17847982,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "KOR",
+    "indicator": "gdp",
+    "value": 1881747723984.24,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "KOR",
+    "indicator": "happiness",
+    "value": 6.04,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "KOR",
+    "indicator": "population",
+    "value": 51684564,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "LAO",
+    "indicator": "gdp",
+    "value": 18302970218.2848,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "LAO",
+    "indicator": "happiness",
+    "value": 5.515,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "LAO",
+    "indicator": "population",
+    "value": 7873046,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "NZL",
+    "indicator": "gdp",
+    "value": 264057413739.965,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "NZL",
+    "indicator": "happiness",
+    "value": 6.995,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "NZL",
+    "indicator": "population",
+    "value": 5324700,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "PHL",
+    "indicator": "gdp",
+    "value": 487086127339.286,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "PHL",
+    "indicator": "happiness",
+    "value": 6.206,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "PHL",
+    "indicator": "population",
+    "value": 116786962,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "PRT",
+    "indicator": "gdp",
+    "value": 348643001618.407,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "PRT",
+    "indicator": "happiness",
+    "value": 6.029,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "PRT",
+    "indicator": "population",
+    "value": 11405627,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "THA",
+    "indicator": "gdp",
+    "value": 576949980155.284,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "THA",
+    "indicator": "happiness",
+    "value": 6.296,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "THA",
+    "indicator": "population",
+    "value": 71619863,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "TWN",
+    "indicator": "gdp",
+    "value": 924172000000,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://eng.stat.gov.tw/News_Content.aspx?n=2336&s=236902",
+    "reason": null
+  },
+  {
+    "destination": "TWN",
+    "indicator": "happiness",
+    "value": 6.714,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "TWN",
+    "indicator": "population",
+    "value": 23299132,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://www.ris.gov.tw/info-liferay/app/channel/newsDetail/26007114?p=2",
+    "reason": null
+  },
+  {
+    "destination": "USA",
+    "indicator": "gdp",
+    "value": 30769700000000,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "USA",
+    "indicator": "happiness",
+    "value": 6.816,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "USA",
+    "indicator": "population",
+    "value": 341784857,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  },
+  {
+    "destination": "VNM",
+    "indicator": "gdp",
+    "value": 514697215171.937,
+    "unit": "USD",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "reason": null
+  },
+  {
+    "destination": "VNM",
+    "indicator": "happiness",
+    "value": 6.428,
+    "unit": "Cantril Ladder (0–10)",
+    "period": "2023–2025",
+    "source": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+    "reason": null
+  },
+  {
+    "destination": "VNM",
+    "indicator": "population",
+    "value": 101598527,
+    "unit": "people",
+    "period": "2025",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "reason": null
+  }
+]
