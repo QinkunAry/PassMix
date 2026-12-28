@@ -360,6 +360,24 @@ node scripts/build-site.js
 - 新增签发地以目的地主管机关记录为准。科威特赴新西兰的免签资格暂停至 2027-02-11，暂停期间须事先办签。列支敦士登和摩纳哥赴澳大利亚可申请 eVisitor，赴英国须申请 ETA。[新西兰移民局暂停公告](https://www.immigration.govt.nz/about-us/news-centre/visa-waiver-travel-changes-for-kuwait-nationals/) · [澳大利亚 eVisitor 护照资格](https://www.legislation.gov.au/F2023L01264/latest/text) · [英国 ETA 资格](https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta)
 - 暂缓目的地的复核依据包括[马尔代夫旅游签证](https://www.immigration.gov.mv/visa/tourist-visa)、[不丹入境规则](https://www.doi.gov.bt/?lang=en&page_id=566)、[文莱外交部使用条款](https://www.mfa.gov.bn/Pages/Term-of-Use.aspx)、[文莱开放数据目录](https://www.data.gov.bn/)、[新加坡 ICA 使用条款](https://www.ica.gov.sg/terms-of-use)、[ICA 开放目录](https://data.gov.sg/datasets?agencies=Immigration+and+Checkpoints+Authority+%28ICA%29)、[马来西亚移民局名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/)及[马来西亚开放数据许可适用范围](https://developer.data.gov.my/faq)。
 
+### 蒙古、哈萨克斯坦、芬兰核验与亚洲及欧洲签发地扩围
+
+2026-12-28 核验后，覆盖 **66 个护照签发地、36 个旅行目的地、2,343 条跨境入境关系**。新增蒙古、哈萨克斯坦和芬兰三个目的地，以及安道尔、沙特阿拉伯和土耳其三个签发地。共新增 294 条关系和 9 个指标值。比较继续按国家及地区统计普通护照持有人乘民航短期独立旅游的入境路径。
+
+| 核验对象 | 结论 |
+| --- | --- |
+| 蒙古 | 依据常设免签安排及 2026 年临时旅游政策分别记录。34 个适用签发地的临时免签为 30 天，韩国适用单独的 90 天临时免签，两项措施均截至 2026-12-31。加拿大、日本和德国等继续按各自的常设规则，香港及澳门特别行政区普通护照分别为 14 天和 90 天。符合 K2 自助申请资格的旅客归入电子签，其他有签证要求的旅客按事先申请的领事路径覆盖。 |
+| 哈萨克斯坦 | 依据外交部普通护照栏、领事政策及双边安排分类。适用单次 30 天免签的普通护照按已生效规则记录。印度每次 14 天、每 180 天累计 42 天。香港和澳门特别行政区仍为 14 天，协议所签的 30 天待遇待公布生效日期。适用 B12 电子签的旅客须提交获核准的邀请。哈方已宣布适用签发地的电子旅行授权自 2027-07-01 起成为强制要求，本版按核验日有效规定统计。 |
+| 芬兰 | 按申根短期停留及欧洲人员自由流动规则记录。适用申根短停的访客按每 180 天累计 90 天处理。地图合并芬兰与奥兰群岛的地理单元。 |
+| 马尔代夫、不丹、文莱、新加坡、马来西亚 | 马尔代夫、不丹和文莱缺少 2023–2025 年同口径幸福评分。文莱、新加坡和马来西亚也未在开放数据渠道找到可明确再发布的完整官方旅游签证名单。五者继续作为护照签发地覆盖。 |
+
+- 依据蒙古著作权法第 7 条和哈萨克斯坦著作权法第 8 条核对官方文件和事实数据的再使用范围，发布独立编写的入境分类。蒙古临时措施的到期日已写入快照，适用 2027 年的政策须重新核验。[蒙古外交部免签表](https://en.consul.mn/visa/c/83) · [蒙古移民局 2026 年名单](https://immigration.gov.mn/en/articles/537/) · [蒙古对韩国旅游免签决议](https://legalinfo.mn/mn/detail?lawId=16468624994391) · [蒙古著作权法](https://legalinfo.mn/en/edtl/16531489964191) · [哈萨克斯坦外交部签证表](https://www.gov.kz/org/mfa/press/article/details/6764?lang=en) · [哈萨克斯坦电子签政策](https://www.gov.kz/org/mfa-ljubljana/press/article/details/229910?lang=en) · [哈萨克斯坦著作权法](https://adilet.zan.kz/eng/docs/Z960000006_)
+- 已区分协议签署和生效时间，并记录哈萨克斯坦电子授权制度已公告的分期安排。[香港特别行政区协议公告](https://www.news.gov.hk/eng/2026/12/20261217/20261217_184128_493.html?name=law_order&type=category) · [澳门特别行政区协议公告](https://www.gcs.gov.mo/news/detail/en/N26LQD9LYC) · [哈萨克斯坦电子授权公告](https://www.gov.kz/org/mfa-ulaanbaatar/press/news/details/1318201?lang=en)
+- 芬兰的政策和再用依据包括[芬兰外交部短期签证说明](https://um.fi/visa-to-visit-finland)、[奥兰群岛地位说明](https://um.fi/sr/the-special-status-of-the-aland-islands)、[芬兰著作权法第 9 条](https://www.finlex.fi/fi/lainsaadanto/1961/404)及[EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en)。三处新增目的地的地图采用 Natural Earth v5.1.2 公共领域的 1:50m 地图单元。[Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)
+- GDP 和人口采用世界银行 WDI 2025 年数据。WHR 2026 的 2023–2025 年平均生活评价为蒙古 5.936、哈萨克斯坦 6.633、芬兰 7.764。两套指标按 CC BY 4.0 及适用条款署名。[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 统计工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)
+- 安道尔普通护照赴加拿大适用 eTA、赴美国适用 ESTA。沙特阿拉伯当地普通护照旅客可申请日本电子旅游签，印度驻沙特使馆已确认电子签渠道。土耳其普通护照持有人可按日本的机读护照规则免签，赴印度须事先办签。本版依据新西兰移民局名单修正列支敦士登赴新西兰为 NZeTA，历史版本继续按原快照提供。[加拿大 eTA 资格](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html) · [美国免签计划](https://esta.cbp.dhs.gov/) · [日本电子签](https://www.mofa.go.jp/j_info/visit/visa/visaonline.html) · [日本免签名单](https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html) · [印度驻沙特使馆说明](https://www.eoiriyadh.gov.in/content/Website-Tourism.pdf#page=1) · [印度驻土耳其使馆说明](https://www.indembassyankara.gov.in/eoiank_pages/MTgz) · [新西兰移民局免签名单](https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/)
+- 暂缓目的地的复核依据包括[马尔代夫旅游签证说明](https://www.immigration.gov.mv/visa/tourist-visa)、[不丹移民局入境规则](https://www.doi.gov.bt/?lang=en&page_id=566)、[文莱外交部使用条款](https://www.mfa.gov.bn/Pages/Term-of-Use.aspx)、[文莱开放目录](https://www.data.gov.bn/)、[新加坡 ICA 使用条款](https://www.ica.gov.sg/terms-of-use)、[新加坡开放数据许可](https://data.gov.sg/open-data-licence)、[马来西亚移民局名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/)及[马来西亚开放数据许可](https://developer.data.gov.my/faq)。
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |
