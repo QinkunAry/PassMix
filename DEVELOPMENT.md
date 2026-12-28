@@ -378,6 +378,24 @@ node scripts/build-site.js
 - 安道尔普通护照赴加拿大适用 eTA、赴美国适用 ESTA。沙特阿拉伯当地普通护照旅客可申请日本电子旅游签，印度驻沙特使馆已确认电子签渠道。土耳其普通护照持有人可按日本的机读护照规则免签，赴印度须事先办签。本版依据新西兰移民局名单修正列支敦士登赴新西兰为 NZeTA，历史版本继续按原快照提供。[加拿大 eTA 资格](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html) · [美国免签计划](https://esta.cbp.dhs.gov/) · [日本电子签](https://www.mofa.go.jp/j_info/visit/visa/visaonline.html) · [日本免签名单](https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html) · [印度驻沙特使馆说明](https://www.eoiriyadh.gov.in/content/Website-Tourism.pdf#page=1) · [印度驻土耳其使馆说明](https://www.indembassyankara.gov.in/eoiank_pages/MTgz) · [新西兰移民局免签名单](https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/)
 - 暂缓目的地的复核依据包括[马尔代夫旅游签证说明](https://www.immigration.gov.mv/visa/tourist-visa)、[不丹移民局入境规则](https://www.doi.gov.bt/?lang=en&page_id=566)、[文莱外交部使用条款](https://www.mfa.gov.bn/Pages/Term-of-Use.aspx)、[文莱开放目录](https://www.data.gov.bn/)、[新加坡 ICA 使用条款](https://www.ica.gov.sg/terms-of-use)、[新加坡开放数据许可](https://data.gov.sg/open-data-licence)、[马来西亚移民局名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/)及[马来西亚开放数据许可](https://developer.data.gov.my/faq)。
 
+### 乌兹别克斯坦、吉尔吉斯斯坦、冰岛核验与亚洲及欧洲签发地扩围
+
+2026-12-28 核验后，覆盖 **69 个护照签发地、39 个旅行目的地、2,655 条跨境入境关系**。新增乌兹别克斯坦、吉尔吉斯斯坦和冰岛三个目的地，以及乌兹别克斯坦、吉尔吉斯斯坦和塞尔维亚三个签发地。共新增 312 条关系和 9 个指标值。对比继续按国家及地区统计普通护照持有人乘民航短期独立旅游的入境路径。
+
+| 核验对象 | 结论 |
+| --- | --- |
+| 乌兹别克斯坦 | 按外交部普通护照规则和总统令分别核对。美国普通护照自 2026-01-01 起享 30 天免签。适用的香港和澳门特别行政区护照乘民航往返或继续前往第三地时可免签停留 10 天。吉尔吉斯斯坦普通护照适用 60 天免签。印度适用的标准旅游电子签为 30 天，须持特定第三地有效签证才可使用的单独免签途径排除在排名的基准行程之外。 |
+| 吉尔吉斯斯坦 | 核对至 2026-09-07 版法规。附件 1 所列签发地一般每 60 天可免签累计停留 30 天。乌兹别克斯坦普通护照适用 60 天／120 天，哈萨克斯坦、蒙古、土耳其和塞尔维亚普通护照适用 90 天／180 天。海湾六个适用签发地的普通护照适用 180 天／360 天。香港和澳门特别行政区符合条件的永久居民可免签 30 天，出境满 30 天后可再次使用该免签。按普通旅游口径记录 TS 电子签，独立旅游不计入以第三地居留或特定活动为前提的优惠。 |
+| 冰岛 | 按申根短期停留及欧洲人员自由流动规则记录。适用申根短停的访客按每 180 天累计 90 天处理。 |
+| 蒙古临时免签复核 | 截至 2026-12-28，蒙古移民局名单及现行政府决议仍将 34 个签发地的 30 天旅游免签、韩国的 90 天旅游免签定于 2026-12-31 结束。未找到官方延期公告，本版记录保留两个措施的原到期日。 |
+| 马尔代夫、不丹、文莱、新加坡、马来西亚 | 马尔代夫、不丹和文莱缺少 2023–2025 年同口径幸福评分。开放数据渠道仍未找到文莱、新加坡和马来西亚可明确再发布的完整官方旅游签证名单。五者继续作为护照签发地覆盖。 |
+
+- 乌兹别克斯坦及吉尔吉斯斯坦政策按两地著作权法第 8 条独立整理官方文件与事实。发布的是 PassMix 分类和口径说明。[乌兹别克斯坦外交部签证指南](https://gov.uz/en/mfa/pages/o-zbekiston-respublikasi-vizasi) · [乌兹别克斯坦电子签规定](https://lex.uz/docs/4143186) · [美国普通护照免签总统令](https://lex.uz/en/acts/7807760) · [乌兹别克斯坦著作权法](https://lex.uz/acts/1023494) · [吉尔吉斯斯坦现行规定及附件](https://cbd.minjust.gov.kg/160476/edition/2095/ru) · [吉尔吉斯斯坦内阁第 855 号决定](https://www.gov.kg/ru/npa/s/4751) · [吉尔吉斯斯坦电子签门户](https://www.evisa.e-gov.kg/get_information.php?lng=en) · [吉尔吉斯斯坦著作权法](https://ip.ilim.gov.kg/media/documents/e1/e1ffd03f73be449bcedf16533b51609ccb3f78dd9339963d0ae257ee72ad5c04_document.pdf#page=10)
+- 冰岛签证规则按冰岛著作权法第 9 条和 EUR-Lex 条款核对再用范围。三处新目的地使用 Natural Earth v5.1.2 公共领域 1:50m 地图单元。[冰岛移民局签证说明](https://island.is/en/do-you-need-a-visa) · [冰岛著作权法](https://www.althingi.is/lagas/nuna/1972073.html) · [EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)
+- GDP 和人口采用世界银行 WDI 2025 年数据。WHR 2026 的 2023–2025 年平均生活评价为乌兹别克斯坦 6.283、吉尔吉斯斯坦 6.049、冰岛 7.540。两套指标均按 CC BY 4.0 及各自适用条款署名。[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 统计工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)
+- 新增签发地以目的地主管机关资料为准。塞尔维亚普通生物识别护照赴申根区按 90 天／180 天免签记录，赴韩国需 K-ETA。泰国的现行规则对吉尔吉斯斯坦普通护照开放 30 天旅游免签，塞尔维亚普通护照适用落地签，乌兹别克斯坦普通护照须事先办理签证。[申根签证条例](https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng) · [韩国驻塞尔维亚使馆](https://overseas.mofa.go.kr/rs-sr/wpge/m_7939/contents.do) · [泰国官方签证调整公告](https://thailand.prd.go.th/en/content/category/detail/id/48/iid/538547) · [泰国驻莫斯科使馆](https://moscow.thaiembassy.org/en/publicservice/revision-of-thailand-s-visa-exemption-and-visa-on-arrival-schemes)
+- 蒙古的两个到期日分别核对[移民局 34 个签发地公告](https://immigration.gov.mn/en/articles/537/)、[34 个签发地政府决议](https://legalinfo.mn/mn/detail?lawId=16532489409601)及[韩国普通护照旅游免签决议](https://legalinfo.mn/mn/detail?lawId=16468624994391)。暂缓目的地复核见[马尔代夫旅游签证](https://www.immigration.gov.mv/visa/tourist-visa)、[不丹移民局入境规则](https://www.doi.gov.bt/?lang=en&page_id=566)、[文莱外交部使用条款](https://www.mfa.gov.bn/Pages/Term-of-Use.aspx)、[文莱开放数据目录](https://www.data.gov.bn/)、[新加坡 ICA 使用条款](https://www.ica.gov.sg/terms-of-use)、[新加坡开放数据许可](https://data.gov.sg/open-data-licence)、[马来西亚移民局签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/)及[马来西亚官方开放数据目录](https://data.gov.my/data-catalogue/datasets)。
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |
