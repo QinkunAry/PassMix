@@ -306,6 +306,26 @@ node scripts/build-site.js
 - 暂缓目的地的核对记录见[文莱外交部使用条款](https://www.mfa.gov.bn/Pages/Term-of-Use.aspx)、[文莱开放数据目录](https://www.data.gov.bn/)、[新加坡 ICA 条款](https://www.ica.gov.sg/terms-of-use)、[ICA 开放数据目录](https://data.gov.sg/datasets?agencies=Immigration+and+Checkpoints+Authority+%28ICA%29)、[马来西亚移民局名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/)及[马来西亚开放数据许可](https://developer.data.gov.my/faq)。
 - 指标与地图许可见[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use)、[WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)和[Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)。
 
+### 尼泊尔、不丹、瑞典核验与亚洲及欧洲签发地扩围
+
+2026-12-28 核验后，覆盖 **56 个护照签发地、28 个旅行目的地、1,540 条跨境入境关系**。新增目的地为尼泊尔和瑞典，新增签发地为澳门特别行政区、马尔代夫、保加利亚和罗马尼亚。新增 214 条入境关系和 6 个指标值。继续按国家及地区比较普通护照持有人乘民航短期独立旅游的入境路径。
+
+| 范围 | 核对结果 |
+| --- | --- |
+| 尼泊尔 | 印度普通护照免签。其他本批签发地按旅游落地签记录，以移民局的标准 30 天为基准。移民局也提供 15 天和 90 天选项。南亚区域合作联盟中符合条件的签发地，包括不丹和马尔代夫，在每个日历年首次符合条件的访问可免签证费，仍办理落地签。按《尼泊尔著作权法》第 4 条独立整理行政决定与数据事实。 |
+| 瑞典 | 对照瑞典移民局短期入境说明、申根签证条例和自由流动协议。适用申根短停限额的旅客在瑞典与其他申根目的地共用滚动 180 天内累计 90 天的限额。按 EUR-Lex 再用条款及《瑞典著作权法》第 9 条整理官方措施。 |
+| 不丹 | 移民局规定印度普通护照持有人可在入境口岸取得入境许可，马尔代夫和孟加拉国可办理落地签，其余适用普通护照通常须提前办理电子签。官方立法和行政文本的再用依据见不丹《著作权法》。WDI 有 2025 年 GDP 和人口，WHR 2026 的 2023–2025 年平均生活评价没有不丹记录，历史记录最近一行为 2018 年，不能满足本版的统计期要求。因此暂缓列为目的地。 |
+| 文莱、新加坡、马来西亚 | 复核了移民主管机关名单、使用条款与开放数据目录。未查到符合本项目范围的普通护照名单再发布许可。文莱亦缺少同口径幸福评分。三地继续列为护照签发地。 |
+| 指标和地图 | 尼泊尔和瑞典的 GDP 及人口使用世界银行 WDI 2025 年数据，按 CC BY 4.0 和补充条款署名。WHR 2026 的 2023–2025 年平均生活评价分别为 5.147 和 7.255，按 CC BY 4.0 署名。地图使用 Natural Earth v5.1.2 公共领域的 1:50m 地图单元。 |
+
+- 尼泊尔的政策和再用依据见[旅游签证及落地签限制](https://immigration.gov.np/eta-visa-nepal)、[机场入境说明](https://gbia.immigration.gov.np/arrival-information)和[《尼泊尔著作权法》](https://www.wipo.int/wipolex/en/legislation/details/7230)。
+- 瑞典的政策和再用依据见[移民局申根短期签证](https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html)、[申根签证条例](https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng)、[EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en)和[《瑞典著作权法》](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1960729-om-upphovsratt-till-litterara-och_sfs-1960-729/)。
+- 不丹核对记录见[移民局入境规则](https://www.doi.gov.bt/?lang=en&page_id=566)、[不丹旅游部门签证说明](https://bhutan.travel/visa)、[《不丹著作权法》](https://www.wipo.int/wipolex/en/legislation/details/5213)和[WHR 统计工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx)。
+- 澳门特别行政区按实际旅行证件单列。印度尼西亚自 2026 年 7 月起允许持澳门特别行政区普通护照免签 30 天。赴香港特别行政区短期免办入境许可须满足合资格澳门永久居民条件。赴台湾登记为适用条件下的 30 天临时入境许可。马尔代夫普通护照赴印度适用双边 90 天旅游免签，赴柬埔寨适用 30 天免签。保加利亚与罗马尼亚赴美国按事先办签归类。[澳门特别行政区政府印度尼西亚免签通告](https://www.gov.mo/en/news/404539/) · [香港入境处澳门居民入境安排](https://www.immd.gov.hk/en/services/hk-visas/overseas-chinese-entry-arrangement/macao.html) · [台湾移民署临时入境许可](https://www.immigration.gov.tw/5382/5385/7244/7250/7296/%E5%81%9C%E7%95%99/30156/) · [印度与马尔代夫签证协议](https://www.mea.gov.in/Images/CPV/vfa/Visa_Agreement_English_Maldives.pdf) · [马尔代夫赴柬免签通知](https://foreign.gov.mv/index.php/en/media-center/news/visa-exemption-for-maldivians-travelling-to-cambodia) · [美国免签计划当前名单](https://esta.cbp.dhs.gov/)
+- 保加利亚普通护照赴韩国的 K-ETA 暂时豁免有效至 2027-12-31。罗马尼亚普通护照按韩国驻罗马尼亚使馆公布的规则办理 K-ETA。[保加利亚外交部旅行说明](https://mfa.bg/bg/embassyinfo/south%20korea) · [韩国驻罗马尼亚使馆签证规则](https://overseas.mofa.go.kr/ro-ro/wpge/m_24738/contents.do)
+- 文莱、新加坡、马来西亚复核资料见[文莱外交部使用条款](https://www.mfa.gov.bn/Pages/Term-of-Use.aspx)、[文莱开放数据目录](https://www.data.gov.bn/)、[新加坡 ICA 使用条款](https://www.ica.gov.sg/terms-of-use)、[ICA 开放目录](https://data.gov.sg/datasets?agencies=Immigration+and+Checkpoints+Authority+%28ICA%29)、[马来西亚移民局名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/)及[马来西亚开放数据许可](https://developer.data.gov.my/faq)。
+- 指标和地图许可见[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use)、[WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)和[Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)。
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |
