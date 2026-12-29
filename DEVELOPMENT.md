@@ -432,6 +432,23 @@ node scripts/build-site.js
 - GDP（现价美元）及人口采用世界银行 WDI 2025 年数据。WHR 2026 的 2023–2025 年平均生活评价分别为格鲁吉亚 5.517、亚美尼亚 5.584、卢森堡 7.063。两套指标按 CC BY 4.0 及各自适用条款署名。[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [GDP API](https://api.worldbank.org/v2/country/ARM;GEO;LUX/indicator/NY.GDP.MKTP.CD?date=2025&format=json) · [人口 API](https://api.worldbank.org/v2/country/ARM;GEO;LUX/indicator/SP.POP.TOTL?date=2025&format=json) · [WHR 工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)
 - 蒙古临时免签按两个现行决议分别核对。此前暂缓目的地按本批下载的指标工作簿和政府开放数据目录复查。[蒙古移民局公告](https://immigration.gov.mn/en/articles/537/) · [34 个签发地决议](https://legalinfo.mn/mn/detail?lawId=16532489409601) · [韩国免签决议](https://legalinfo.mn/mn/detail?lawId=16468624994391) · [文莱开放数据目录](https://www.data.gov.bn/) · [新加坡 ICA 条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets)
 
+### 阿塞拜疆、土耳其和波兰核验与签发地扩围
+
+2026-12-29 核验后，覆盖 **76 个护照签发地、47 个旅行目的地、3,528 条跨境入境关系**。新增阿塞拜疆、土耳其和波兰三个目的地，以及阿塞拜疆和波斯尼亚和黑塞哥维那（波黑）两个签发地。本批新增 313 条入境关系和 9 个目的地指标值。对比按国家及地区统计普通护照持有人乘民航短期独立旅游的入境路径。
+
+| 核验对象 | 结论 |
+| --- | --- |
+| 阿塞拜疆 | 区分常设免签、临时免签、落地签和 ASAN 电子签。香港及澳门特别行政区、日本、韩国、波黑、新加坡等适用签发地的临时免签各有起止日，一般限三次，每次最多 30 天。印度尼西亚普通护照可在国际机场办理落地签。亚美尼亚和台湾普通护照未列入 ASAN 资格范围，个案准入记录为有条件。 |
+| 土耳其 | 按外交部普通护照资料区分 30 天与 90 天免签、普通旅游电子签及须提交第三地签证或居留证才能使用的电子签。印度、尼泊尔等在基准行程使用领事签，台湾普通护照可提前办理电子签。黑山普通护照自 2026-12-07 起须事先办签。 |
+| 波兰 | 按共同申根短停及欧洲人员自由流动规则归类。适用申根短停的访客按每 180 天累计 90 天处理。波黑符合条件的生物识别普通护照可免签，阿塞拜疆普通护照须事先办签。 |
+| 蒙古临时免签 | 截至 2026-12-29，本次复查未找到新的官方延期公告。34 个签发地的 30 天旅游免签和韩国的 90 天旅游免签均保留 2026-12-31 到期日。 |
+| 此前暂缓的目的地 | 土库曼斯坦、马尔代夫、不丹和文莱仍缺 2023–2025 年同口径幸福评分。文莱、新加坡和马来西亚的开放数据目录与网站许可仍未给出完整官方签证名单的明确再发布依据。 |
+
+- 阿塞拜疆依据著作权法第 7 条独立归类官方措施与事实。临时免签起止日期和次数以外交部最新名单和 ASAN 门户为准。阿塞拜疆普通护照赴亚美尼亚须获特别入境许可，按亚美尼亚外交部普通护照查询列为有条件。[阿塞拜疆免签名单](https://mfa.gov.az/en/category/visa/visa-free-countries) · [阿塞拜疆落地签](https://un.mfa.gov.az/en/category/getting-visa-at-airport/getting-visa-at-airport) · [ASAN 名单](https://evisa.gov.az/en/countries) · [阿塞拜疆著作权法](https://www.wipo.int/wipolex/en/legislation/details/5436) · [亚美尼亚签证查询](https://www.mfa.am/en/visa/)
+- 土耳其政策按第 5846 号法律第 31 条独立整理官方措施，波兰依据该地著作权法第 4 条、政务门户许可及 EUR-Lex 再用条款独立分类。三个新目的地的地图采用 Natural Earth v5.1.2 公共领域 1:50m 地图单元。[土耳其外交部签证名单](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) · [土耳其官方版权法](https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=5846&mevzuatTertip=3&mevzuatTur=Kanun#page=6) · [波兰外国人事务局签证说明](https://www.gov.pl/web/udsc-en/visas) · [波兰著作权法](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20250000024/T/D20250024L.pdf#page=3) · [申根签证条例](https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng) · [EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)
+- GDP（现价美元）及人口采用世界银行 WDI 2025 年数据。WHR 2026 的 2023–2025 年平均生活评价为阿塞拜疆 4.993、土耳其 5.300、波兰 6.768。两套指标按 CC BY 4.0 及各自适用条款署名。[GDP API](https://api.worldbank.org/v2/country/AZE;POL;TUR/indicator/NY.GDP.MKTP.CD?date=2025&format=json) · [人口 API](https://api.worldbank.org/v2/country/AZE;POL;TUR/indicator/SP.POP.TOTL?date=2025&format=json) · [世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)
+- 蒙古按移民局现行公告和两个政府决议复查。暂缓目的地按同一指标工作簿与政府开放数据目录复核。[蒙古移民局公告](https://immigration.gov.mn/en/articles/537/) · [34 个签发地决议](https://legalinfo.mn/mn/detail?lawId=16532489409601) · [韩国免签决议](https://legalinfo.mn/mn/detail?lawId=16468624994391) · [文莱开放数据目录](https://www.data.gov.bn/) · [新加坡 ICA 条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets)
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |
