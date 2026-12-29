@@ -466,6 +466,23 @@ node scripts/build-site.js
 - GDP（现价美元）和人口采用世界银行 WDI 2025 年数据。WHR 2026 的 2023–2025 年平均生活评价中，阿联酋和捷克均为 6.821。两套指标按 CC BY 4.0 及适用条款署名。[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [GDP API](https://api.worldbank.org/v2/country/ARE;CZE;QAT/indicator/NY.GDP.MKTP.CD?date=2025&format=json) · [人口 API](https://api.worldbank.org/v2/country/ARE;CZE;QAT/indicator/SP.POP.TOTL?date=2025&format=json) · [WHR 工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/) · [卡塔尔官方签证查询](https://visitqatar.com/intl-en/plan-your-trip/visas) · [卡塔尔著作权法第 4 条](https://www.almeezan.qa/LawArticles.aspx?LawArticleID=40401&LawID=2637&language=en)
 - 蒙古按移民局现行公告和两个政府决议复查。此前暂缓目的地按同一指标工作簿与政府开放数据目录复核。[蒙古移民局公告](https://immigration.gov.mn/en/articles/537/) · [34 个签发地决议](https://legalinfo.mn/mn/detail?lawId=16532489409601) · [韩国免签决议](https://legalinfo.mn/mn/detail?lawId=16468624994391) · [文莱开放数据目录](https://www.data.gov.bn/) · [新加坡 ICA 条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets)
 
+### 沙特阿拉伯、阿曼和斯洛伐克核验与签发地扩围
+
+2026-12-29 核验后，覆盖 **80 个护照签发地、52 个旅行目的地、4,111 条跨境入境关系**。新增沙特阿拉伯、阿曼和斯洛伐克三个目的地，以及中国大陆签发的普通护照和摩尔多瓦普通护照两个签发地。本批新增 335 条入境关系和 9 个指标值，按国家及地区统计持单本普通护照乘民航短期独立旅游的入境路径。
+
+| 核验对象 | 结论 |
+| --- | --- |
+| 沙特阿拉伯 | 采用 2026-12-25 生效的旅游签证规则和旅游电子签资格名单。海合会签发地适用免签，名单所列普通护照可办落地签或事先办电子签。单次旅游签可停留最多 90 天，多次签在一年有效期内累计最多 90 天。以旅行套餐、第三地签证或居留身份等申请的路径取决于额外资格。 |
+| 阿曼 | 海合会签发地适用免签。第一组短期访客符合护照、住宿、返程、保险和资金要求时可免签 14 天。第二组另有适用的第三地签证或居留要求，无相关证件的基准行程按事先办签归类。 |
+| 斯洛伐克 | 采用申根短停与欧洲人员自由流动规则。适用普通短停签证或免签的访客按每 180 天累计 90 天处理。符合条件的摩尔多瓦生物识别普通护照可免签，中国大陆签发的普通护照须事先办申根短停签证。 |
+| 蒙古临时免签 | 截至 2026-12-29，公开的官方安排仍载明 2026-12-31 到期，涵盖 34 个签发地的 30 天免签和韩国普通护照的 90 天免签。本次复查未找到官方延期公告。 |
+| 此前暂缓的目的地 | 卡塔尔、土库曼斯坦、马尔代夫、不丹和文莱缺少 2023–2025 年同口径幸福评分。新加坡、马来西亚和文莱完整官方签证名单仍缺明确的再发布依据。 |
+
+- 按沙特著作权法第 4 条、阿曼第 65/2008 号皇家法令所附著作权法第 4 条和斯洛伐克著作权法第 5 条的官方文件或事实规定独立归类。斯洛伐克同步遵循 EUR-Lex 再用条款。三个新地图单元采用 Natural Earth v5.1.2 公共领域 1:50m 数据。[沙特官方公报](https://www.uqn.gov.sa/decisions-and-regulations/rules-and-regulations/4002689) · [沙特资格名单](https://visa.visitsaudi.com/) · [沙特著作权法](https://externalportal-backend-production.saip.gov.sa/sites/default/files/2022-06/copyright%20law%201.pdf#page=4) · [阿曼外交部入境指引](https://www.fm.gov.om/en/visitors/entry-visas/) · [阿曼警方服务指南](https://www.rop.gov.om/pdfs/services/ServicesGuide.pdf#page=139) · [阿曼著作权法](https://www.wipo.int/wipolex/en/text/589897) · [斯洛伐克外交部指引](https://www.mzv.sk/en/web/ottawa-en/visa-and-services/citizens-from-visa-required-countries-schengen-visa) · [斯洛伐克著作权法](https://static.slov-lex.sk/pdf/SK/ZZ/2015/185/ZZ_2015_185_20260901.pdf#page=3) · [EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)
+- GDP（现价美元）和人口取自世界银行 WDI 2025 年数据。WHR 2026 的 2023–2025 年平均生活评价为沙特阿拉伯 6.817、阿曼 6.197、斯洛伐克 6.255。按 CC BY 4.0 和各自适用条款署名。[GDP API](https://api.worldbank.org/v2/country/OMN;SAU;SVK/indicator/NY.GDP.MKTP.CD?date=2025&format=json) · [人口 API](https://api.worldbank.org/v2/country/OMN;SAU;SVK/indicator/SP.POP.TOTL?date=2025&format=json) · [世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)
+- 中国大陆签发的普通护照赴香港旅游按通行证及签注规则归类，赴台湾短期独立旅游按另外的入境许可规则归类。菲律宾 14 天免签限指定机场。摩尔多瓦普通护照赴申根短停的免签适用于符合条件的生物识别护照。[香港入境事务处](https://www.immd.gov.hk/eng/services/visas/overseas-chinese-entry-arrangement.html) · [台湾入境许可指引](https://talent.nat.gov.tw/en/visa/tourist-entry-permit) · [菲律宾入境政策](https://evisa.gov.ph/page/policy?l1=Non-Immigrant+Visas) · [申根签证条例](https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng)
+- 蒙古及此前暂缓目的地按政府决议、当期指标工作簿和开放数据目录复核。[蒙古移民局公告](https://immigration.gov.mn/en/articles/537/) · [34 个签发地决议](https://legalinfo.mn/mn/detail?lawId=16532489409601) · [韩国免签决议](https://legalinfo.mn/mn/detail?lawId=16468624994391) · [文莱开放数据目录](https://www.data.gov.bn/) · [新加坡 ICA 条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets)
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |
