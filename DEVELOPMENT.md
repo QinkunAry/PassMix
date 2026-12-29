@@ -449,6 +449,23 @@ node scripts/build-site.js
 - GDP（现价美元）及人口采用世界银行 WDI 2025 年数据。WHR 2026 的 2023–2025 年平均生活评价为阿塞拜疆 4.993、土耳其 5.300、波兰 6.768。两套指标按 CC BY 4.0 及各自适用条款署名。[GDP API](https://api.worldbank.org/v2/country/AZE;POL;TUR/indicator/NY.GDP.MKTP.CD?date=2025&format=json) · [人口 API](https://api.worldbank.org/v2/country/AZE;POL;TUR/indicator/SP.POP.TOTL?date=2025&format=json) · [世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)
 - 蒙古按移民局现行公告和两个政府决议复查。暂缓目的地按同一指标工作簿与政府开放数据目录复核。[蒙古移民局公告](https://immigration.gov.mn/en/articles/537/) · [34 个签发地决议](https://legalinfo.mn/mn/detail?lawId=16532489409601) · [韩国免签决议](https://legalinfo.mn/mn/detail?lawId=16468624994391) · [文莱开放数据目录](https://www.data.gov.bn/) · [新加坡 ICA 条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets)
 
+### 阿联酋、卡塔尔和捷克核验与签发地扩围
+
+2026-12-29 核验后，覆盖 **78 个护照签发地、49 个旅行目的地、3,776 条跨境入境关系**。新增阿联酋和捷克两个目的地，以及约旦和北马其顿两个签发地。本批新增 248 条入境关系和 6 个目的地指标值。对比按国家及地区统计普通护照持有人乘民航短期独立旅游的入境路径。
+
+| 核验对象 | 结论 |
+| --- | --- |
+| 阿联酋 | 分别记录海合会成员签发地的免签、适用双边安排的短期免签、入境时签发的访客签证及出发前办理的旅游签。普通香港和澳门特别行政区护照按已公布的 30 天免签记录。美国普通护照适用落地签，约旦普通护照须预先办签。印度、印度尼西亚、菲律宾、泰国和越南等适用签发地使用第三地居留证的落地签属于单独路径。 |
+| 卡塔尔 | 已核对官方短期旅游签、落地签和 Hayya 电子签指南，以及第 7/2002 号著作权法第 4 条的官方文件再用依据。世界银行有 2025 年 GDP 和人口，WHR 2026 工作簿中卡塔尔最近一条评分是 2018 年，缺少 2023–2025 年同口径值。目的地继续暂缓，卡塔尔作为护照签发地继续覆盖。 |
+| 捷克 | 采用共同申根短停与欧洲人员自由流动规则。适用普通短停签证或免签的访客按每 180 天累计 90 天处理。北马其顿符合条件的生物识别普通护照可免签，约旦普通护照须事先办签。 |
+| 蒙古临时免签 | 截至 2026-12-29，本次复查未找到官方延期公告。34 个签发地的 30 天旅游免签及韩国普通护照的 90 天旅游免签均保留 2026-12-31 到期日。 |
+| 其他此前暂缓的目的地 | 土库曼斯坦、马尔代夫、不丹和文莱仍缺 2023–2025 年同口径幸福评分。文莱、新加坡、马来西亚完整官方签证名单仍缺明确的再发布依据。 |
+
+- 阿联酋按第 38/2021 号联邦法令第 3 条独立归类官方措施与事实。依据阿联酋政府说明及双边规则核对免签，结合承运人公布的机场发签流程核实落地签期限。[阿联酋外交部免签查询](https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen/) · [阿布扎比签证说明](https://adro.gov.ae/en/Visas) · [机场签证说明](https://www.emirates.com/english/before-you-fly/visa-passport-information/uae-visa-information/) · [第三地居留证落地签](https://icp.gov.ae/en/media-center/icp-expands-eligibility-for-uae-entry-visa-for-nationals-of-certain-countries/) · [阿联酋著作权法](https://uaelegislation.gov.ae/en/legislations/1534)
+- 捷克按《著作权法》第 3 条与 EUR-Lex 再用条款独立归类官方申根及人员自由流动规则。阿联酋和捷克地图采用 Natural Earth v5.1.2 公共领域 1:50m 地图单元。[捷克外交部 90/180 天说明](https://mzv.gov.cz/jnp/en/information_for_aliens/short_stay_visa/x90_180_rule/index.html) · [申根签证条例](https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng) · [捷克著作权法](https://www.e-sbirka.cz/sb/2000/121) · [EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)
+- GDP（现价美元）和人口采用世界银行 WDI 2025 年数据。WHR 2026 的 2023–2025 年平均生活评价中，阿联酋和捷克均为 6.821。两套指标按 CC BY 4.0 及适用条款署名。[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [GDP API](https://api.worldbank.org/v2/country/ARE;CZE;QAT/indicator/NY.GDP.MKTP.CD?date=2025&format=json) · [人口 API](https://api.worldbank.org/v2/country/ARE;CZE;QAT/indicator/SP.POP.TOTL?date=2025&format=json) · [WHR 工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/) · [卡塔尔官方签证查询](https://visitqatar.com/intl-en/plan-your-trip/visas) · [卡塔尔著作权法第 4 条](https://www.almeezan.qa/LawArticles.aspx?LawArticleID=40401&LawID=2637&language=en)
+- 蒙古按移民局现行公告和两个政府决议复查。此前暂缓目的地按同一指标工作簿与政府开放数据目录复核。[蒙古移民局公告](https://immigration.gov.mn/en/articles/537/) · [34 个签发地决议](https://legalinfo.mn/mn/detail?lawId=16532489409601) · [韩国免签决议](https://legalinfo.mn/mn/detail?lawId=16468624994391) · [文莱开放数据目录](https://www.data.gov.bn/) · [新加坡 ICA 条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets)
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |

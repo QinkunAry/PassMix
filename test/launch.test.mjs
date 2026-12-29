@@ -23,11 +23,12 @@ const centralAsiaIcelandConfig = fileURLToPath(new URL('../sources/uzbekistan-ky
 const tajikistanBelgiumConfig = fileURLToPath(new URL('../sources/tajikistan-belgium/config.json', import.meta.url));
 const georgiaArmeniaLuxembourgConfig = fileURLToPath(new URL('../sources/georgia-armenia-luxembourg/config.json', import.meta.url));
 const azerbaijanTurkiyePolandConfig = fileURLToPath(new URL('../sources/azerbaijan-turkiye-poland/config.json', import.meta.url));
+const uaeCzechiaConfig = fileURLToPath(new URL('../sources/uae-czechia/config.json', import.meta.url));
 const now = new Date('2026-12-27T12:00:00Z');
 const worldBankValues = {
-  'NY.GDP.MKTP.CD': { ARM: 29308526136.2756, AUS: 1804898443663.63, AUT: 585552838971.49, AZE: 75937647058.8235,
+  'NY.GDP.MKTP.CD': { ARE: 614398363861.427, ARM: 29308526136.2756, AUS: 1804898443663.63, AUT: 585552838971.49, AZE: 75937647058.8235,
     BEL: 725466462859.646, BGD: 456319229255.578, CAN: 2321181506741.59,
-    CHE: 1043529899250.92, DEU: 5118495916654.89, DNK: 470948359667.358,
+    CHE: 1043529899250.92, CZE: 391026962800.475, DEU: 5118495916654.89, DNK: 470948359667.358,
     ESP: 1909685061758.43, FIN: 318410038365.098, FRA: 3379842729586.78, GBR: 4008819486936.78,
     GEO: 39536648803.585, GRC: 280635521324.441, HKG: 427062659202.166,
     IDN: 1445642584144.51, IND: 3908963178796.46, IRL: 680748080792.328, ISL: 38470520937.5694, ITA: 2559414630840.19,
@@ -38,8 +39,8 @@ const worldBankValues = {
     SWE: 676540484618.291,
     THA: 576949980155.284, TJK: 17660626562.4832, TUR: 1602859554620.12, USA: 30769700000000, UZB: 169071621507.608,
     VNM: 514697215171.937 },
-  'SP.POP.TOTL': { ARM: 3086600, AUS: 27611026, AUT: 9206585, AZE: 10243620, BEL: 11919402, BGD: 175686899, CAN: 41651653,
-    CHE: 9087659, DEU: 83522129,
+  'SP.POP.TOTL': { ARE: 11513149, ARM: 3086600, AUS: 27611026, AUT: 9206585, AZE: 10243620, BEL: 11919402, BGD: 175686899,
+    CAN: 41651653, CHE: 9087659, CZE: 10912670, DEU: 83522129,
     DNK: 6009169, ESP: 49359198, FIN: 5644426, FRA: 68997455,
     GBR: 69502000, GEO: 3935766, GRC: 10369461, HKG: 7498900, IDN: 285721236, IND: 1463865525, IRL: 5475422, ISL: 391884,
     ITA: 58943146, JPN: 123366734, KAZ: 20843754, KGZ: 7343064, KHM: 17847982, KOR: 51684564,
@@ -735,6 +736,53 @@ test('adds Azerbaijan, Türkiye and Poland and preserves the temporary waiver wi
   assert.equal(entry('VNM', 'TUR').category, 'evisa');
   assert.equal(entry('AZE', 'POL').category, 'prior-visa');
   assert.match(entry('BIH', 'POL').original.conditions, /biometric/);
+  const expiring = expanded.access.filter(({ destination, effectiveUntil }) => destination === 'MNG' && effectiveUntil);
+  assert.equal(expiring.length, 35);
+  assert.ok(expiring.every(({ effectiveUntil }) => effectiveUntil === '2026-12-31'));
+  assert.ok(ranking.rows.every(({ unknownCount, score }) => unknownCount === 0 && Number.isFinite(score)));
+  assert.ok(Object.values(ranking.coverage).every(({ available }) => available === destinations.length));
+});
+
+test('adds the United Arab Emirates and Czechia and preserves Qatar as an issuer', async () => {
+  const options = { now: new Date('2026-12-29T10:00:00Z'), request: worldBank() };
+  const previous = await createSnapshot(azerbaijanTurkiyePolandConfig, options);
+  const expanded = await createSnapshot(uaeCzechiaConfig, options);
+  const snapshot = prepareSnapshot(expanded);
+  const issuers = new Set(snapshot.issuers.map(({ code }) => code));
+  const destinations = snapshot.destinations.map(({ code }) => code);
+  assert.equal(issuers.size, 78);
+  assert.equal(destinations.length, 49);
+  assert.equal(expanded.access.length, 3776);
+  assert.equal(expanded.indicators.length, 147);
+  assert.equal(expanded.manifest.attributions.length, 51);
+  assert.deepEqual(expanded.map.features.map(({ properties }) => properties.code), destinations);
+  for (const code of ['ARE', 'CZE']) {
+    assert.ok(issuers.has(code) && destinations.includes(code));
+    assert.equal(snapshot.indicatorsByName.get('happiness').get(code).value, 6.821);
+  }
+  for (const code of ['JOR', 'MKD', 'QAT']) assert.ok(issuers.has(code) && !destinations.includes(code));
+  for (const code of ['TKM', 'MDV', 'BTN', 'BRN', 'SGP', 'MYS']) assert.ok(!destinations.includes(code));
+  for (const row of previous.access) assert.deepEqual(snapshot.accessByIssuer.get(row.issuer).get(row.destination), row);
+
+  const ranking = rankPassports(snapshot, { weights: { gdp: 1, population: 1, happiness: 1 } });
+  const entry = (issuer, destination) => ranking.rows.find((row) => row.issuer.code === issuer).entries.get(destination);
+  assert.equal(entry('ARE', 'ARE').category, 'local');
+  assert.equal(entry('CZE', 'CZE').category, 'local');
+  assert.equal(entry('QAT', 'ARE').category, 'visa-free');
+  assert.equal(entry('CZE', 'ARE').category, 'visa-free');
+  assert.equal(entry('USA', 'ARE').category, 'visa-on-arrival');
+  assert.equal(entry('USA', 'ARE').original.stay.amount, 90);
+  assert.equal(entry('IRL', 'ARE').original.stay.amount, 30);
+  assert.equal(entry('HKG', 'ARE').original.effectiveFrom, '2025-05-15');
+  assert.equal(entry('MAC', 'ARE').category, 'visa-free');
+  assert.equal(entry('MKD', 'ARE').category, 'visa-on-arrival');
+  assert.equal(entry('IND', 'ARE').category, 'prior-visa');
+  assert.match(entry('VNM', 'ARE').original.conditions, /third country/);
+  assert.equal(entry('JOR', 'CZE').category, 'prior-visa');
+  assert.equal(entry('JOR', 'LAO').category, 'prior-visa');
+  assert.equal(entry('MKD', 'CZE').category, 'visa-free');
+  assert.match(entry('MKD', 'CZE').original.conditions, /biometric ordinary North Macedonian/);
+  assert.equal(entry('MKD', 'TWN').original.effectiveUntil, '2030-03-31');
   const expiring = expanded.access.filter(({ destination, effectiveUntil }) => destination === 'MNG' && effectiveUntil);
   assert.equal(expiring.length, 35);
   assert.ok(expiring.every(({ effectiveUntil }) => effectiveUntil === '2026-12-31'));
