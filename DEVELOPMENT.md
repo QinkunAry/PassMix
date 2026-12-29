@@ -483,6 +483,23 @@ node scripts/build-site.js
 - 中国大陆签发的普通护照赴香港旅游按通行证及签注规则归类，赴台湾短期独立旅游按另外的入境许可规则归类。菲律宾 14 天免签限指定机场。摩尔多瓦普通护照赴申根短停的免签适用于符合条件的生物识别护照。[香港入境事务处](https://www.immd.gov.hk/eng/services/visas/overseas-chinese-entry-arrangement.html) · [台湾入境许可指引](https://talent.nat.gov.tw/en/visa/tourist-entry-permit) · [菲律宾入境政策](https://evisa.gov.ph/page/policy?l1=Non-Immigrant+Visas) · [申根签证条例](https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng)
 - 蒙古及此前暂缓目的地按政府决议、当期指标工作簿和开放数据目录复核。[蒙古移民局公告](https://immigration.gov.mn/en/articles/537/) · [34 个签发地决议](https://legalinfo.mn/mn/detail?lawId=16532489409601) · [韩国免签决议](https://legalinfo.mn/mn/detail?lawId=16468624994391) · [文莱开放数据目录](https://www.data.gov.bn/) · [新加坡 ICA 条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets)
 
+### 科威特、巴林和匈牙利核验与签发地扩围
+
+2026-12-29 核验后，覆盖 **82 个护照签发地、55 个旅行目的地、4,457 条跨境入境关系**。新增科威特、巴林、匈牙利三个目的地，以及乌克兰和斯里兰卡普通护照两个签发地。本批新增 346 条入境关系和 9 个指标值，并更新蒙古 35 条临时免签规则的到期日。仍按国家及地区的普通护照及短期独立旅游入境政策统计。乌克兰护照的比较使用目的地的入境规则，实际航线与本地出境要求另行适用。
+
+| 核验对象 | 结论 |
+| --- | --- |
+| 科威特 | 海合会签发地免签。内政部公布的资格名单允许普通护照在科威特国际机场办理落地签，也可提前申请电子签。单次旅游签自入境起最多 90 天。其余签发地按领事或担保办理路径归类，并区分依赖海合会居留证的资格。 |
+| 巴林 | 海合会签发地免签。结合口岸指引、资格名单和领事说明区分无需担保人的落地签、电子签和需要额外签证或居留文件的落地签路径。仅为已核实的具体签证记录停留天数。 |
+| 匈牙利 | 采用共同申根短停和欧洲人员自由流动规则。乌克兰符合条件的生物识别普通护照可在任意 180 天内免签停留最多 90 天，斯里兰卡普通护照须事先办理申根短停签证。 |
+| 蒙古临时免签 | 蒙古第 498 号决议把 34 个签发地的 30 天免签延长至 2028-12-31。韩国驻蒙古使馆公告确认，韩国普通护照的 90 天旅游免签单独延长至 2027-12-31。两项的停留上限均按各自公布的期限记录。 |
+| 此前暂缓的目的地 | 卡塔尔、土库曼斯坦、马尔代夫、不丹和文莱仍缺 2023–2025 年同口径幸福评分。新加坡、马来西亚和文莱的完整官方签证名单仍缺明确的再发布依据。 |
+
+- 按科威特第 75/2019 号著作权法第 4 条、巴林第 22/2006 号著作权法第 4 条和匈牙利第 LXXVI/1999 号著作权法第 1 条第 4 款，独立归类公布的官方规则和事实。申根数据遵循 EUR-Lex 再用条款。三个新目的地采用 Natural Earth v5.1.2 公共领域 1:50m 地图单元。[科威特旅游签证指引](https://kuwaitvisa.moi.gov.kw/tourist-visa-instructions) · [科威特著作权法](https://www.wipo.int/wipolex/en/legislation/details/19908) · [巴林口岸服务](https://www.npra.gov.bh/en/services/port-services/) · [巴林电子签名单](https://www.evisa.gov.bh/list-of-online-visa-country.html) · [巴林著作权法](https://www.wipo.int/wipolex/en/text/569763) · [匈牙利领事指引](https://losangeles.mfa.gov.hu/en/visa-for-stays-up-to-90-days) · [匈牙利著作权法](https://www.wipo.int/wipolex/en/legislation/details/24101) · [EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)
+- GDP（现价美元）和人口取自世界银行 WDI 2025 年数据。WHR 2026 的 2023–2025 年平均生活评价为科威特 6.543、巴林 6.254、匈牙利 5.937。按 CC BY 4.0 和各自适用条款署名。[GDP API](https://api.worldbank.org/v2/country/BHR;HUN;KWT/indicator/NY.GDP.MKTP.CD?date=2025&format=json) · [人口 API](https://api.worldbank.org/v2/country/BHR;HUN;KWT/indicator/SP.POP.TOTL?date=2025&format=json) · [世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)
+- 按蒙古法律登记库的生效决议写入 34 条延期。韩国的日期按韩国驻蒙古使馆公告及其公开转载复核。旧快照仍按其当时的核验日期重现历史规则。[蒙古第 498 号决议](https://legalinfo.mn/mn/detail?lawId=17977881221482) · [蒙古现行合并决议](https://legalinfo.mn/mn/detail?lawId=16532489409601) · [韩国驻蒙古使馆公告](https://www.facebook.com/korembmng/posts/pfbid02GW2zDaBXxPPSjHAPLaB2yqe2mPsyXrEwaP2d3EfE7bjEDd5PM4bV9nm2ACvHYpszl) · [使馆公告转载](https://ikon.mn/n/3sh9)
+- 新加坡、马来西亚和文莱复查政府开放数据目录与适用条款。幸福评分复查当期原始工作簿。[新加坡 ICA 使用条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets) · [文莱开放数据目录](https://www.data.gov.bn/)
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |
