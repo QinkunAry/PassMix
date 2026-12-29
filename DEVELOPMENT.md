@@ -414,6 +414,24 @@ node scripts/build-site.js
 - 蒙古的两个到期日分别核对现行法令和移民局公告。[34 个签发地政府决议](https://legalinfo.mn/mn/detail?lawId=16532489409601) · [蒙古移民局名单](https://immigration.gov.mn/en/articles/537/) · [韩国普通护照旅游免签决议](https://legalinfo.mn/mn/detail?lawId=16468624994391)
 - 暂缓目的地的复核参考各自的官方规则和开放数据渠道。[马尔代夫旅游签证](https://www.immigration.gov.mv/visa/tourist-visa) · [不丹移民局](https://www.doi.gov.bt/?lang=en&page_id=566) · [文莱外交部使用条款](https://www.mfa.gov.bn/Pages/Term-of-Use.aspx) · [文莱开放数据目录](https://www.data.gov.bn/) · [新加坡 ICA 条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚官方开放数据目录](https://data.gov.my/data-catalogue/datasets)
 
+### 格鲁吉亚、亚美尼亚和卢森堡核验与签发地扩围
+
+2026-12-29 核验后，覆盖 **74 个护照签发地、44 个旅行目的地、3,215 条跨境入境关系**。新增格鲁吉亚、亚美尼亚和卢森堡三个目的地，以及格鲁吉亚、亚美尼亚和黑山三个签发地。新增 342 条入境关系和 9 个目的地指标值。对比按国家及地区统计普通护照持有人乘民航短期独立旅游的入境路径。
+
+| 核验对象 | 结论 |
+| --- | --- |
+| 格鲁吉亚 | 第 255 号政府令所列签发地一般可免签停留一年。香港和澳门特别行政区适用 30 天旅游免签。按官方电子签门户的现行资格区分 C5、需要第三地文件的普通电子签和领事旅游签。台湾普通护照的个案准入列为有条件。格鲁吉亚行政当局管理的国际机场为对比口径。 |
+| 亚美尼亚 | 区分免签、落地签、电子签和须经邀请申请的领事签。部分签发地的 180 天免签按年度统计，持澳门特别行政区护照按双边协议适用 90 天。加拿大普通护照可办理落地签，印度普通护照按具备当地邀请等材料的电子签路径归类。第三地居留证限定的临时免签排除在基准行程之外。 |
+| 卢森堡 | 按共同申根短停与欧洲人员自由流动规则归类。适用申根短停的访客按每 180 天累计 90 天处理。格鲁吉亚和黑山符合条件的普通生物识别护照可免签，亚美尼亚普通护照须事先办签。 |
+| 蒙古临时免签 | 截至 2026-12-29，未找到新的官方延期公告。34 个签发地的 30 天旅游免签及韩国的 90 天旅游免签仍按 2026-12-31 到期处理。 |
+| 此前暂缓的目的地 | 土库曼斯坦、马尔代夫、不丹和文莱仍缺少 2023–2025 年同口径幸福评分。开放数据目录和网站许可仍未提供文莱、新加坡和马来西亚完整官方签证名单的明确再发布依据。 |
+
+- 格鲁吉亚入境规则结合第 255 号政府令、现行领事信息和签证门户逐项核验。按著作权法第 8 条独立整理官方文件中的入境规则。对符合 C5 资格的护照记录该类别，对须持第三地文件才能申请常规电子签的护照查核普通领事签路径。[免签政府令](https://matsne.gov.ge/en/document/view/2867361) · [电子签资格门户](https://www.evisa.gov.ge/GeoVisa/en/VisaApp) · [C5 规则](https://matsne.gov.ge/ka/document/view/6860218) · [领事入境指南](https://geoconsul.gov.ge/en/entering-georgia) · [格鲁吉亚著作权法](https://www.matsne.gov.ge/en/document/view/16198)
+- 亚美尼亚以外交部普通护照查询、第三地居留临时免签期限及有关双边协议为准。按《民法典》第 1114 条独立归类官方文件和事实。巴基斯坦普通电子签资格名单排除亚美尼亚普通护照，个案领事路径列为有条件。[亚美尼亚签证查询](https://www.mfa.am/en/visa/) · [驻外领事签邀请名单](https://www.mfa.am/en/invitation_only) · [澳门特别行政区双边协议](https://www.arlis.am/en/acts/115516) · [亚美尼亚民法典](https://arlis.am/en/acts/216420) · [巴基斯坦签证主管机关](https://dgip.gov.pk/visa/categories.php)
+- 卢森堡按申根法规和 EUR-Lex 再用条款发布独立分类，由卢森堡政务门户交叉核对。欧洲委员会 2026 年签证暂停机制报告区分了格鲁吉亚普通护照与外交、公务或官员护照。三个新增目的地的地图使用 Natural Earth v5.1.2 公共领域 1:50m 地图单元。[卢森堡入境说明](https://guichet.public.lu/en/citoyens/immigration/visite/travail/pays-tiers/sejour.html) · [申根签证条例](https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng) · [欧盟签证暂停机制报告](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=COM%3A2026%3A714%3AFIN#page=12) · [EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)
+- GDP（现价美元）及人口采用世界银行 WDI 2025 年数据。WHR 2026 的 2023–2025 年平均生活评价分别为格鲁吉亚 5.517、亚美尼亚 5.584、卢森堡 7.063。两套指标按 CC BY 4.0 及各自适用条款署名。[世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [GDP API](https://api.worldbank.org/v2/country/ARM;GEO;LUX/indicator/NY.GDP.MKTP.CD?date=2025&format=json) · [人口 API](https://api.worldbank.org/v2/country/ARM;GEO;LUX/indicator/SP.POP.TOTL?date=2025&format=json) · [WHR 工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)
+- 蒙古临时免签按两个现行决议分别核对。此前暂缓目的地按本批下载的指标工作簿和政府开放数据目录复查。[蒙古移民局公告](https://immigration.gov.mn/en/articles/537/) · [34 个签发地决议](https://legalinfo.mn/mn/detail?lawId=16532489409601) · [韩国免签决议](https://legalinfo.mn/mn/detail?lawId=16468624994391) · [文莱开放数据目录](https://www.data.gov.bn/) · [新加坡 ICA 条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets)
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |

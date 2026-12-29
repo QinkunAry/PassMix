@@ -1,0 +1,4 @@
+destination,indicator,value,unit,period,source,reason
+ARM,happiness,5.584,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,
+GEO,happiness,5.517,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,
+LUX,happiness,7.063,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,
