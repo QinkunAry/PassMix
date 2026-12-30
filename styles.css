@@ -202,8 +202,13 @@ tbody tr[data-selected="true"] > * { background: var(--selected); }
   .passport-stats > div + div { padding-inline-start: .4rem; }
   .ranking-heading { flex-direction: column; align-items: stretch; gap: .6rem; }
   .ranking-picker { max-width: 100%; }
+  #access-map { min-height: 15rem; }
   .entry-detail { flex-direction: column; }
   .view-switch button { padding-inline: .4rem; }
   .simulation-banner { flex-wrap: wrap; }
   .release-scope { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 22rem) {
+  #access-map { min-height: 18rem; }
 }

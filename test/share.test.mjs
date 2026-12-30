@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
-import { prepareMap } from '../src/access-map.js';
+import { connectMap, prepareMap } from '../src/access-map.js';
 import { decodeShare, encodeShare, isSnapshotRetained, ShareUnavailable } from '../src/share.js';
 
 const manifest = { version: 'sample-1', rulesVersion: 1, publishedOn: '2024-01-31' };
@@ -55,4 +55,46 @@ test('indexes map polygons by canonical destination and merges multiple shapes f
   data.features.push(a, { properties: { code: 'ignored' } });
   const features = prepareMap(data, [{ code: 'A' }, { code: 'B' }]);
   assert.deepEqual(features.map(({ code, rings }) => [code, rings.length]), [['A', 2], ['B', 2]]);
+});
+
+test('keeps clustered labels visible and clickable when they only fit in a grid', (context) => {
+  class Path {
+    moveTo() {}
+    lineTo() {}
+    closePath() {}
+  }
+  const globals = { window: { devicePixelRatio: 1 }, Path2D: Path, ResizeObserver: class { observe() {} } };
+  for (const key of Object.keys(globals)) {
+    const previous = Object.getOwnPropertyDescriptor(globalThis, key);
+    context.after(() => {
+      if (previous) Object.defineProperty(globalThis, key, previous);
+      else delete globalThis[key];
+    });
+  }
+  Object.assign(globalThis, globals);
+
+  const painted = new Map();
+  const noop = () => {};
+  const drawing = {
+    setTransform: noop, fillRect: noop, beginPath: noop, moveTo: noop, lineTo: noop, stroke: noop, fill: noop,
+    measureText: () => ({ width: 40 }),
+    fillText: (text, clientX, clientY) => painted.set(text.slice(0, 3), { clientX, clientY }),
+  };
+  const handlers = new Map();
+  const canvas = {
+    clientWidth: 100, clientHeight: 34, clientLeft: 0, clientTop: 0,
+    getContext: () => drawing,
+    getBoundingClientRect: () => ({ left: 0, top: 0 }),
+    addEventListener: (name, handler) => handlers.set(name, handler),
+  };
+  const codes = ['AAA', 'BBB', 'CCC', 'DDD'];
+  const ring = [[-1, -1], [1, -1], [0, 1], [-1, -1]];
+  const picks = [];
+  const paint = connectMap(canvas, (code) => picks.push(code));
+  paint(codes.map((code) => ({ code, label: [0, 0], rings: [ring] })),
+    new Map(codes.map((code) => [code, { category: 'visa-free' }])));
+
+  assert.deepEqual([...painted.keys()], codes);
+  for (const point of painted.values()) handlers.get('click')(point);
+  assert.deepEqual(picks, codes);
 });

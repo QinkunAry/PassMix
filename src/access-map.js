@@ -61,9 +61,10 @@ function placeLabel(anchor, size, viewport, labels) {
   const { width, height } = size;
   const maxLeft = viewport.width - width;
   const maxTop = viewport.height - height;
-  const left = Math.max(0, Math.min(anchor[0] - width / 2, maxLeft));
-  const top = Math.max(0, Math.min(anchor[1] - height / 2, maxTop));
-  const rows = new Set([top, ...labels.flatMap((label) => [label.top - height, label.top + height])]);
+  // Use whole CSS pixels so labels that touch do not overlap because of rounding.
+  const left = Math.max(0, Math.min(Math.round(anchor[0] - width / 2), maxLeft));
+  const top = Math.max(0, Math.min(Math.round(anchor[1] - height / 2), maxTop));
+  const rows = new Set([top, 0, maxTop, ...labels.flatMap((label) => [label.top - height, label.top + height])]);
   let closest;
   let bestDistance = Infinity;
 
@@ -72,7 +73,7 @@ function placeLabel(anchor, size, viewport, labels) {
     const verticalDistance = (y - top) ** 2;
     if (y < 0 || y > maxTop || verticalDistance >= bestDistance) continue;
     const obstacles = labels.filter((label) => y < label.top + height && y + height > label.top);
-    const columns = new Set([left, ...obstacles.flatMap((label) => [label.left - width, label.left + label.width])]);
+    const columns = new Set([left, 0, maxLeft, ...obstacles.flatMap((label) => [label.left - width, label.left + label.width])]);
     for (const x of columns) {
       const distance = verticalDistance + (x - left) ** 2;
       if (x < 0 || x > maxLeft || distance >= bestDistance ||
@@ -82,6 +83,39 @@ function placeLabel(anchor, size, viewport, labels) {
     }
   }
   return closest;
+}
+
+function layoutLabels(labels, viewport, height) {
+  const positioned = [];
+  for (const label of labels) {
+    const position = placeLabel([label.anchorX, label.anchorY], { width: label.width, height }, viewport, positioned);
+    if (position) positioned.push({ ...label, ...position });
+  }
+  if (positioned.length === labels.length) return positioned;
+
+  // Closely spaced destinations can leave gaps too small for later labels.
+  const columns = Math.floor(viewport.width / Math.max(...labels.map(({ width }) => width)));
+  const rows = Math.floor(viewport.height / height);
+  if (columns * rows < labels.length) return positioned;
+
+  const cellWidth = viewport.width / columns;
+  const cellHeight = viewport.height / rows;
+  const centers = Array.from({ length: columns * rows }, (_, index) => [
+    (index % columns + 0.5) * cellWidth,
+    (Math.floor(index / columns) + 0.5) * cellHeight,
+  ]);
+  return labels.map((label) => {
+    let nearest = 0;
+    let bestDistance = Infinity;
+    for (const [index, [x, y]] of centers.entries()) {
+      const distance = (x - label.anchorX) ** 2 + (y - label.anchorY) ** 2;
+      if (distance >= bestDistance) continue;
+      nearest = index;
+      bestDistance = distance;
+    }
+    const [[x, y]] = centers.splice(nearest, 1);
+    return { ...label, left: x - label.width / 2, top: y - height / 2, displaced: true };
+  });
 }
 
 export function connectMap(canvas, onPick) {
@@ -142,17 +176,13 @@ export function connectMap(canvas, onPick) {
     const fontSize = width < 420 ? 11 : 14;
     const labelHeight = fontSize + 6;
     context.font = `600 ${fontSize}px system-ui, sans-serif`;
-    const labels = [];
-    for (const { code, label, category } of shapes) {
-      if (!category) continue;
+    const labelAnchors = shapes.filter(({ category }) => category).map(({ code, label, category }) => {
       const text = `${code} · ${MAP_STYLES[category].symbol}`;
-      const labelWidth = context.measureText(text).width + 8;
-      const anchor = project(label);
-      const position = placeLabel(anchor, { width: labelWidth, height: labelHeight }, { width, height }, labels);
-      if (!position) continue;
-      const [anchorX, anchorY] = anchor;
-      labels.push({ code, ...position, width: labelWidth, text, anchorX, anchorY });
-    }
+      const labelWidth = Math.ceil(context.measureText(text).width) + 8;
+      const [anchorX, anchorY] = project(label);
+      return { code, width: labelWidth, text, anchorX, anchorY };
+    });
+    const labels = layoutLabels(labelAnchors, { width, height }, labelHeight);
     context.strokeStyle = '#547067';
     context.lineWidth = 1;
     for (const { left, top, width, anchorX, anchorY, displaced } of labels) {
