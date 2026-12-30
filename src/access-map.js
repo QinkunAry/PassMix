@@ -85,7 +85,7 @@ function placeLabel(anchor, size, viewport, labels) {
   return closest;
 }
 
-function layoutLabels(labels, viewport, height) {
+function layoutLabels(labels, viewport, height, columns) {
   const positioned = [];
   for (const label of labels) {
     const position = placeLabel([label.anchorX, label.anchorY], { width: label.width, height }, viewport, positioned);
@@ -94,7 +94,6 @@ function layoutLabels(labels, viewport, height) {
   if (positioned.length === labels.length) return positioned;
 
   // Closely spaced destinations can leave gaps too small for later labels.
-  const columns = Math.floor(viewport.width / Math.max(...labels.map(({ width }) => width)));
   const rows = Math.floor(viewport.height / height);
   if (columns * rows < labels.length) return positioned;
 
@@ -127,8 +126,28 @@ export function connectMap(canvas, onPick) {
   let hitAreas;
 
   function paint() {
-    const { clientWidth: width, clientHeight: height } = canvas;
-    if (!context || !width || !height || !features.length) return;
+    const width = canvas.clientWidth;
+    if (!context || !width || !features.length) return;
+
+    const fontSize = width < 420 ? 11 : 14;
+    const font = `600 ${fontSize}px system-ui, sans-serif`;
+    const labelHeight = fontSize + 6;
+    context.font = font;
+    const labelsToPlace = features.flatMap(({ code, label }) => {
+      const category = entries?.get(code)?.category;
+      if (!category) return [];
+      const text = `${code} · ${MAP_STYLES[category].symbol}`;
+      return [{ code, label, width: Math.ceil(context.measureText(text).width) + 8, text }];
+    });
+    const widestLabel = Math.max(1, ...labelsToPlace.map(({ width }) => width));
+    const columns = Math.floor(width / widestLabel);
+    const labelRows = columns ? Math.ceil(labelsToPlace.length / columns) : 0;
+    // Leave enough space for the fallback grid at the current viewport width.
+    const borderHeight = canvas.offsetHeight - canvas.clientHeight;
+    canvas.style.setProperty('--map-label-min-height', `${labelRows * labelHeight + borderHeight}px`);
+
+    const height = canvas.clientHeight;
+    if (!height) return;
     const ratio = window.devicePixelRatio || 1;
     canvas.width = Math.round(width * ratio);
     canvas.height = Math.round(height * ratio);
@@ -173,16 +192,12 @@ export function connectMap(canvas, onPick) {
     }
     context.textAlign = 'center';
     context.textBaseline = 'middle';
-    const fontSize = width < 420 ? 11 : 14;
-    const labelHeight = fontSize + 6;
-    context.font = `600 ${fontSize}px system-ui, sans-serif`;
-    const labelAnchors = shapes.filter(({ category }) => category).map(({ code, label, category }) => {
-      const text = `${code} · ${MAP_STYLES[category].symbol}`;
-      const labelWidth = Math.ceil(context.measureText(text).width) + 8;
+    context.font = font;
+    const labelAnchors = labelsToPlace.map(({ code, label, width, text }) => {
       const [anchorX, anchorY] = project(label);
-      return { code, width: labelWidth, text, anchorX, anchorY };
+      return { code, width, text, anchorX, anchorY };
     });
-    const labels = layoutLabels(labelAnchors, { width, height }, labelHeight);
+    const labels = layoutLabels(labelAnchors, { width, height }, labelHeight, columns);
     context.strokeStyle = '#547067';
     context.lineWidth = 1;
     for (const { left, top, width, anchorX, anchorY, displaced } of labels) {

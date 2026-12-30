@@ -151,7 +151,7 @@ tbody tr[data-selected="true"] > * { background: var(--selected); }
 .simulation-banner strong { color: #654500; }
 .simulation-banner .button { background: #f4e7bb; color: #563c00; }
 
-#access-map { display: block; width: 100%; aspect-ratio: 16 / 9; min-height: 12.5rem; border: 1px solid #cdded9; border-radius: .75rem; background: #eef6f3; }
+#access-map { --map-base-min-height: 12.5rem; display: block; width: 100%; aspect-ratio: 16 / 9; min-height: max(var(--map-base-min-height), var(--map-label-min-height, 0px)); border: 1px solid #cdded9; border-radius: .75rem; background: #eef6f3; }
 .map-legend { display: flex; flex-wrap: wrap; gap: .3rem .8rem; padding: .65rem 0; list-style: none; color: var(--muted); font-size: .8rem; }
 .map-legend li { display: flex; gap: .35rem; align-items: center; }
 .entry-swatch { width: .85rem; height: .85rem; border: 1px solid #5f7169; border-radius: .22rem; flex: 0 0 auto; }
@@ -202,7 +202,7 @@ tbody tr[data-selected="true"] > * { background: var(--selected); }
   .passport-stats > div + div { padding-inline-start: .4rem; }
   .ranking-heading { flex-direction: column; align-items: stretch; gap: .6rem; }
   .ranking-picker { max-width: 100%; }
-  #access-map { min-height: 15rem; }
+  #access-map { --map-base-min-height: 15rem; }
   .entry-detail { flex-direction: column; }
   .view-switch button { padding-inline: .4rem; }
   .simulation-banner { flex-wrap: wrap; }
@@ -210,5 +210,5 @@ tbody tr[data-selected="true"] > * { background: var(--selected); }
 }
 
 @media (max-width: 22rem) {
-  #access-map { min-height: 18rem; }
+  #access-map { --map-base-min-height: 18rem; }
 }

@@ -57,7 +57,7 @@ test('indexes map polygons by canonical destination and merges multiple shapes f
   assert.deepEqual(features.map(({ code, rings }) => [code, rings.length]), [['A', 2], ['B', 2]]);
 });
 
-test('keeps clustered labels visible and clickable when they only fit in a grid', (context) => {
+test('sizes the map for a grid of visible and clickable clustered labels', (context) => {
   class Path {
     moveTo() {}
     lineTo() {}
@@ -82,7 +82,12 @@ test('keeps clustered labels visible and clickable when they only fit in a grid'
   };
   const handlers = new Map();
   const canvas = {
-    clientWidth: 100, clientHeight: 34, clientLeft: 0, clientTop: 0,
+    clientWidth: 100, clientHeight: 17, clientLeft: 0, clientTop: 0,
+    get offsetHeight() { return this.clientHeight + 2; },
+    style: { setProperty(name, height) {
+      assert.equal(name, '--map-label-min-height');
+      canvas.clientHeight = Math.max(canvas.clientHeight, Number.parseInt(height, 10) - 2);
+    } },
     getContext: () => drawing,
     getBoundingClientRect: () => ({ left: 0, top: 0 }),
     addEventListener: (name, handler) => handlers.set(name, handler),
@@ -94,6 +99,7 @@ test('keeps clustered labels visible and clickable when they only fit in a grid'
   paint(codes.map((code) => ({ code, label: [0, 0], rings: [ring] })),
     new Map(codes.map((code) => [code, { category: 'visa-free' }])));
 
+  assert.equal(canvas.clientHeight, 34);
   assert.deepEqual([...painted.keys()], codes);
   for (const point of painted.values()) handlers.get('click')(point);
   assert.deepEqual(picks, codes);
