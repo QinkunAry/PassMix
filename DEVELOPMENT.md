@@ -516,6 +516,21 @@ node scripts/build-site.js
 - GDP（现价美元）和人口采用世界银行 WDI 2025 年数据。WHR 2026 的 2023–2025 年平均生活评价为约旦 4.478、以色列 7.187、罗马尼亚 6.629。两套指标按 CC BY 4.0 及各自适用条款署名。[GDP API](https://api.worldbank.org/v2/country/ISR;JOR;ROU/indicator/NY.GDP.MKTP.CD?date=2025&format=json) · [人口 API](https://api.worldbank.org/v2/country/ISR;JOR;ROU/indicator/SP.POP.TOTL?date=2025&format=json) · [世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)
 - 复查政府开放数据目录、使用条款和本期幸福评分原始工作簿，记录暂缓依据。[新加坡 ICA 使用条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets) · [文莱开放数据目录](https://www.data.gov.bn/)
 
+### 黎巴嫩、伊拉克和保加利亚核验与签发地扩围
+
+2026-12-30 核验后，覆盖 **86 个护照签发地、61 个旅行目的地、5,188 条跨境入境关系**。新增黎巴嫩、伊拉克和保加利亚三个目的地，以及黎巴嫩和白俄罗斯两个普通护照签发地。本批新增 372 条跨境入境关系和 9 个指标值。继续按国家及地区的普通护照短期独立航空旅游规则统计。
+
+| 核验对象 | 结论 |
+| --- | --- |
+| 黎巴嫩 | 依据黎巴嫩安全总局和领事机构公布的规则区分免签、落地签和事先办签。海合会普通护照适用旅游免签，约旦护照须载有国民编号。多地普通护照可在贝鲁特办理一个月落地签，土耳其普通护照按双边短期免签协定处理。 |
+| 伊拉克 | 采用巴格达、巴士拉和纳杰夫的联邦机场入境规则。电子签资格、免事先办签安排和年龄条件按发布方说明记录。土耳其普通护照的旅游条件按年龄区分。地图和指标使用伊拉克的全国口径，库尔德自治区专用签证只在该地区适用。[马来西亚外交部落地签说明](https://www.kln.gov.my/web/irq_baghdad/requirement_malaysians) · [土耳其外交部伊拉克签证说明](https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa/default.tr.mfa) |
+| 保加利亚 | 采用共同申根短停规则和欧洲人员自由流动规则。以色列普通护照可按申根短停规则免签，黎巴嫩和白俄罗斯普通护照须事先取得短停签证。 |
+| 此前暂缓的目的地 | 新加坡、马来西亚和文莱的完整官方签证名单仍缺明确的再发布依据。卡塔尔、土库曼斯坦、马尔代夫、不丹和文莱仍缺 2023–2025 年同口径幸福评分。 |
+
+- 黎巴嫩和伊拉克的入境数据采用独立归类的政策事实。黎巴嫩著作权法第 4 条排除官方决定和事实数据。伊拉克著作权法第 6 条对官方文件汇编中的原创选择或编排提供保护，PassMix 使用原始规则中的事实并独立编排。保加利亚规则采用其著作权法第 4 条及 EUR-Lex 再用条款。[黎巴嫩安全总局](https://www.general-security.gov.lb/en/posts/38) · [黎巴嫩著作权法](https://www.wipo.int/wipolex/en/legislation/details/2786) · [伊拉克联邦电子签门户](https://evisa.iq/en/Instructions) · [伊拉克外国人居留法](https://moj.gov.iq/upload/pdf/dd.pdf#page=5) · [伊拉克著作权法](https://www.wipo.int/wipolex/en/text/591148) · [联邦机场操作指引](https://www.rj.com/ar/travel-requirements-and-restrictions) · [保加利亚外交部](https://mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria) · [保加利亚著作权法](https://www.cem.bg/files/1707898572_copyright_and_neighbouring_rights_act_01122023.pdf) · [EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en)
+- 三个目的地的 GDP（现价美元）和人口均采用世界银行 WDI 2025 年数据。WHR 2026 的 2023–2025 年平均生活评价分别为黎巴嫩 3.723、伊拉克 5.212、保加利亚 5.703。两套指标按 CC BY 4.0 及各自适用条款署名。地图采用 Natural Earth v5.1.2 公共领域 1:50m 地图单元。[GDP API](https://api.worldbank.org/v2/country/BGR;IRQ;LBN/indicator/NY.GDP.MKTP.CD?date=2025&format=json&source=2) · [人口 API](https://api.worldbank.org/v2/country/BGR;IRQ;LBN/indicator/SP.POP.TOTL?date=2025&format=json&source=2) · [世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)
+- 复查此前暂缓目的地的开放数据目录、适用条件及本期幸福评分原始工作簿。[新加坡 ICA 使用条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets) · [文莱开放数据使用条款](https://www.data.gov.bn/data-policy-terms-of-use/)
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |
