@@ -1,0 +1,1773 @@
+[
+  {
+    "code": "ALB",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "ALB",
+    "names": {
+      "en": "Albania",
+      "zh-Hans": "阿尔巴尼亚",
+      "zh-Hant": "阿爾巴尼亞",
+      "ja": "アルバニア",
+      "ko": "알바니아",
+      "es": "Albania",
+      "fr": "Albanie",
+      "de": "Albanien",
+      "it": "Albania"
+    }
+  },
+  {
+    "code": "AND",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "AND",
+    "names": {
+      "en": "Andorra",
+      "zh-Hans": "安道尔",
+      "zh-Hant": "安道爾",
+      "ja": "アンドラ",
+      "ko": "안도라",
+      "es": "Andorra",
+      "fr": "Andorre",
+      "de": "Andorra",
+      "it": "Andorra"
+    }
+  },
+  {
+    "code": "ARE",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "ARE",
+    "names": {
+      "en": "United Arab Emirates",
+      "zh-Hans": "阿联酋",
+      "zh-Hant": "阿拉伯聯合大公國",
+      "ja": "アラブ首長国連邦",
+      "ko": "아랍에미리트",
+      "es": "Emiratos Árabes Unidos",
+      "fr": "Émirats arabes unis",
+      "de": "Vereinigte Arabische Emirate",
+      "it": "Emirati Arabi Uniti"
+    },
+    "aliases": [
+      "UAE",
+      "阿聯酋",
+      "阿聯"
+    ]
+  },
+  {
+    "code": "ARM",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "ARM",
+    "names": {
+      "en": "Armenia",
+      "zh-Hans": "亚美尼亚",
+      "zh-Hant": "亞美尼亞",
+      "ja": "アルメニア",
+      "ko": "아르메니아",
+      "es": "Armenia",
+      "fr": "Arménie",
+      "de": "Armenien",
+      "it": "Armenia"
+    }
+  },
+  {
+    "code": "AUS",
+    "region": "oceania",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "AUS",
+    "names": {
+      "en": "Australia",
+      "zh-Hans": "澳大利亚",
+      "zh-Hant": "澳洲",
+      "ja": "オーストラリア",
+      "ko": "호주",
+      "es": "Australia",
+      "fr": "Australie",
+      "de": "Australien",
+      "it": "Australia"
+    }
+  },
+  {
+    "code": "AUT",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "AUT",
+    "names": {
+      "en": "Austria",
+      "zh-Hans": "奥地利",
+      "zh-Hant": "奧地利",
+      "ja": "オーストリア",
+      "ko": "오스트리아",
+      "es": "Austria",
+      "fr": "Autriche",
+      "de": "Österreich",
+      "it": "Austria"
+    }
+  },
+  {
+    "code": "AZE",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "AZE",
+    "names": {
+      "en": "Azerbaijan",
+      "zh-Hans": "阿塞拜疆",
+      "zh-Hant": "亞塞拜然",
+      "ja": "アゼルバイジャン",
+      "ko": "아제르바이잔",
+      "es": "Azerbaiyán",
+      "fr": "Azerbaïdjan",
+      "de": "Aserbaidschan",
+      "it": "Azerbaigian"
+    },
+    "aliases": [
+      "Azərbaycan",
+      "Republic of Azerbaijan"
+    ]
+  },
+  {
+    "code": "BEL",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "BEL",
+    "names": {
+      "en": "Belgium",
+      "zh-Hans": "比利时",
+      "zh-Hant": "比利時",
+      "ja": "ベルギー",
+      "ko": "벨기에",
+      "es": "Bélgica",
+      "fr": "Belgique",
+      "de": "Belgien",
+      "it": "Belgio"
+    }
+  },
+  {
+    "code": "BGD",
+    "region": "asia",
+    "kind": "country",
+    "issuer": false,
+    "destination": true,
+    "localDestination": null,
+    "names": {
+      "en": "Bangladesh",
+      "zh-Hans": "孟加拉国",
+      "zh-Hant": "孟加拉",
+      "ja": "バングラデシュ",
+      "ko": "방글라데시",
+      "es": "Bangladés",
+      "fr": "Bangladesh",
+      "de": "Bangladesch",
+      "it": "Bangladesh"
+    }
+  },
+  {
+    "code": "BGR",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "BGR",
+    "names": {
+      "en": "Bulgaria",
+      "zh-Hans": "保加利亚",
+      "zh-Hant": "保加利亞",
+      "ja": "ブルガリア",
+      "ko": "불가리아",
+      "es": "Bulgaria",
+      "fr": "Bulgarie",
+      "de": "Bulgarien",
+      "it": "Bulgaria"
+    }
+  },
+  {
+    "code": "BHR",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "BHR",
+    "names": {
+      "en": "Bahrain",
+      "zh-Hans": "巴林",
+      "zh-Hant": "巴林",
+      "ja": "バーレーン",
+      "ko": "바레인",
+      "es": "Baréin",
+      "fr": "Bahreïn",
+      "de": "Bahrain",
+      "it": "Bahrein"
+    }
+  },
+  {
+    "code": "BIH",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "BIH",
+    "names": {
+      "en": "Bosnia and Herzegovina",
+      "zh-Hans": "波斯尼亚和黑塞哥维那",
+      "zh-Hant": "波士尼亞與赫塞哥維納",
+      "ja": "ボスニア・ヘルツェゴビナ",
+      "ko": "보스니아 헤르체고비나",
+      "es": "Bosnia y Herzegovina",
+      "fr": "Bosnie-Herzégovine",
+      "de": "Bosnien und Herzegowina",
+      "it": "Bosnia ed Erzegovina"
+    },
+    "aliases": [
+      "Bosnia",
+      "BiH",
+      "波黑"
+    ]
+  },
+  {
+    "code": "BRN",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "BRN",
+    "names": {
+      "en": "Brunei",
+      "zh-Hans": "文莱",
+      "zh-Hant": "汶萊",
+      "ja": "ブルネイ",
+      "ko": "브루나이",
+      "es": "Brunéi",
+      "fr": "Brunei",
+      "de": "Brunei",
+      "it": "Brunei"
+    },
+    "aliases": [
+      "Brunei Darussalam"
+    ]
+  },
+  {
+    "code": "BTN",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "BTN",
+    "names": {
+      "en": "Bhutan",
+      "zh-Hans": "不丹",
+      "zh-Hant": "不丹",
+      "ja": "ブータン",
+      "ko": "부탄",
+      "es": "Bután",
+      "fr": "Bhoutan",
+      "de": "Bhutan",
+      "it": "Bhutan"
+    }
+  },
+  {
+    "code": "CAN",
+    "region": "north-america",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "CAN",
+    "names": {
+      "en": "Canada",
+      "zh-Hans": "加拿大",
+      "zh-Hant": "加拿大",
+      "ja": "カナダ",
+      "ko": "캐나다",
+      "es": "Canadá",
+      "fr": "Canada",
+      "de": "Kanada",
+      "it": "Canada"
+    }
+  },
+  {
+    "code": "CHE",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "CHE",
+    "names": {
+      "en": "Switzerland",
+      "zh-Hans": "瑞士",
+      "zh-Hant": "瑞士",
+      "ja": "スイス",
+      "ko": "스위스",
+      "es": "Suiza",
+      "fr": "Suisse",
+      "de": "Schweiz",
+      "it": "Svizzera"
+    },
+    "aliases": [
+      "Swiss Confederation"
+    ]
+  },
+  {
+    "code": "CHN",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "CHN",
+    "names": {
+      "en": "China",
+      "zh-Hans": "中国",
+      "zh-Hant": "中國",
+      "ja": "中国",
+      "ko": "중국",
+      "es": "China",
+      "fr": "Chine",
+      "de": "China",
+      "it": "Cina"
+    },
+    "aliases": [
+      "Mainland China",
+      "People’s Republic of China",
+      "中国大陆",
+      "中國大陸"
+    ]
+  },
+  {
+    "code": "CYP",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "CYP",
+    "names": {
+      "en": "Cyprus",
+      "zh-Hans": "塞浦路斯",
+      "zh-Hant": "賽普勒斯",
+      "ja": "キプロス",
+      "ko": "키프로스",
+      "es": "Chipre",
+      "fr": "Chypre",
+      "de": "Zypern",
+      "it": "Cipro"
+    },
+    "aliases": [
+      "Republic of Cyprus"
+    ]
+  },
+  {
+    "code": "CZE",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "CZE",
+    "names": {
+      "en": "Czechia",
+      "zh-Hans": "捷克",
+      "zh-Hant": "捷克",
+      "ja": "チェコ",
+      "ko": "체코",
+      "es": "Chequia",
+      "fr": "Tchéquie",
+      "de": "Tschechien",
+      "it": "Cechia"
+    },
+    "aliases": [
+      "Czech Republic"
+    ]
+  },
+  {
+    "code": "DEU",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "DEU",
+    "names": {
+      "en": "Germany",
+      "zh-Hans": "德国",
+      "zh-Hant": "德國",
+      "ja": "ドイツ",
+      "ko": "독일",
+      "es": "Alemania",
+      "fr": "Allemagne",
+      "de": "Deutschland",
+      "it": "Germania"
+    }
+  },
+  {
+    "code": "DNK",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "DNK",
+    "names": {
+      "en": "Denmark",
+      "zh-Hans": "丹麦",
+      "zh-Hant": "丹麥",
+      "ja": "デンマーク",
+      "ko": "덴마크",
+      "es": "Dinamarca",
+      "fr": "Danemark",
+      "de": "Dänemark",
+      "it": "Danimarca"
+    }
+  },
+  {
+    "code": "ESP",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "ESP",
+    "names": {
+      "en": "Spain",
+      "zh-Hans": "西班牙",
+      "zh-Hant": "西班牙",
+      "ja": "スペイン",
+      "ko": "스페인",
+      "es": "España",
+      "fr": "Espagne",
+      "de": "Spanien",
+      "it": "Spagna"
+    }
+  },
+  {
+    "code": "EST",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "EST",
+    "names": {
+      "en": "Estonia",
+      "zh-Hans": "爱沙尼亚",
+      "zh-Hant": "愛沙尼亞",
+      "ja": "エストニア",
+      "ko": "에스토니아",
+      "es": "Estonia",
+      "fr": "Estonie",
+      "de": "Estland",
+      "it": "Estonia"
+    }
+  },
+  {
+    "code": "FIN",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "FIN",
+    "names": {
+      "en": "Finland",
+      "zh-Hans": "芬兰",
+      "zh-Hant": "芬蘭",
+      "ja": "フィンランド",
+      "ko": "핀란드",
+      "es": "Finlandia",
+      "fr": "Finlande",
+      "de": "Finnland",
+      "it": "Finlandia"
+    }
+  },
+  {
+    "code": "FRA",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "FRA",
+    "names": {
+      "en": "France",
+      "zh-Hans": "法国",
+      "zh-Hant": "法國",
+      "ja": "フランス",
+      "ko": "프랑스",
+      "es": "Francia",
+      "fr": "France",
+      "de": "Frankreich",
+      "it": "Francia"
+    }
+  },
+  {
+    "code": "GBR",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "GBR",
+    "names": {
+      "en": "United Kingdom",
+      "zh-Hans": "英国",
+      "zh-Hant": "英國",
+      "ja": "イギリス",
+      "ko": "영국",
+      "es": "Reino Unido",
+      "fr": "Royaume-Uni",
+      "de": "Vereinigtes Königreich",
+      "it": "Regno Unito"
+    },
+    "aliases": [
+      "UK",
+      "British citizen"
+    ]
+  },
+  {
+    "code": "GEO",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "GEO",
+    "names": {
+      "en": "Georgia",
+      "zh-Hans": "格鲁吉亚",
+      "zh-Hant": "喬治亞",
+      "ja": "ジョージア",
+      "ko": "조지아",
+      "es": "Georgia",
+      "fr": "Géorgie",
+      "de": "Georgien",
+      "it": "Georgia"
+    },
+    "aliases": [
+      "格魯吉亞",
+      "Sakartvelo"
+    ]
+  },
+  {
+    "code": "GRC",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "GRC",
+    "names": {
+      "en": "Greece",
+      "zh-Hans": "希腊",
+      "zh-Hant": "希臘",
+      "ja": "ギリシャ",
+      "ko": "그리스",
+      "es": "Grecia",
+      "fr": "Grèce",
+      "de": "Griechenland",
+      "it": "Grecia"
+    },
+    "aliases": [
+      "Hellenic Republic"
+    ]
+  },
+  {
+    "code": "HKG",
+    "region": "asia",
+    "kind": "territory",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "HKG",
+    "names": {
+      "en": "Hong Kong SAR",
+      "zh-Hans": "香港特别行政区",
+      "zh-Hant": "香港特別行政區",
+      "ja": "香港特別行政区",
+      "ko": "홍콩 특별행정구",
+      "es": "Hong Kong (RAE)",
+      "fr": "Hong Kong (RAS)",
+      "de": "Hongkong (SVR)",
+      "it": "Hong Kong (RAS)"
+    },
+    "aliases": [
+      "Hong Kong",
+      "Hong Kong SAR, China",
+      "HKSAR",
+      "香港"
+    ]
+  },
+  {
+    "code": "HRV",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "HRV",
+    "names": {
+      "en": "Croatia",
+      "zh-Hans": "克罗地亚",
+      "zh-Hant": "克羅埃西亞",
+      "ja": "クロアチア",
+      "ko": "크로아티아",
+      "es": "Croacia",
+      "fr": "Croatie",
+      "de": "Kroatien",
+      "it": "Croazia"
+    },
+    "aliases": [
+      "克羅地亞"
+    ]
+  },
+  {
+    "code": "HUN",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "HUN",
+    "names": {
+      "en": "Hungary",
+      "zh-Hans": "匈牙利",
+      "zh-Hant": "匈牙利",
+      "ja": "ハンガリー",
+      "ko": "헝가리",
+      "es": "Hungría",
+      "fr": "Hongrie",
+      "de": "Ungarn",
+      "it": "Ungheria"
+    }
+  },
+  {
+    "code": "IDN",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "IDN",
+    "names": {
+      "en": "Indonesia",
+      "zh-Hans": "印度尼西亚",
+      "zh-Hant": "印度尼西亞",
+      "ja": "インドネシア",
+      "ko": "인도네시아",
+      "es": "Indonesia",
+      "fr": "Indonésie",
+      "de": "Indonesien",
+      "it": "Indonesia"
+    },
+    "aliases": [
+      "印尼"
+    ]
+  },
+  {
+    "code": "IND",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "IND",
+    "names": {
+      "en": "India",
+      "zh-Hans": "印度",
+      "zh-Hant": "印度",
+      "ja": "インド",
+      "ko": "인도",
+      "es": "India",
+      "fr": "Inde",
+      "de": "Indien",
+      "it": "India"
+    }
+  },
+  {
+    "code": "IRL",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "IRL",
+    "names": {
+      "en": "Ireland",
+      "zh-Hans": "爱尔兰",
+      "zh-Hant": "愛爾蘭",
+      "ja": "アイルランド",
+      "ko": "아일랜드",
+      "es": "Irlanda",
+      "fr": "Irlande",
+      "de": "Irland",
+      "it": "Irlanda"
+    }
+  },
+  {
+    "code": "ISL",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "ISL",
+    "names": {
+      "en": "Iceland",
+      "zh-Hans": "冰岛",
+      "zh-Hant": "冰島",
+      "ja": "アイスランド",
+      "ko": "아이슬란드",
+      "es": "Islandia",
+      "fr": "Islande",
+      "de": "Island",
+      "it": "Islanda"
+    }
+  },
+  {
+    "code": "ISR",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "ISR",
+    "names": {
+      "en": "Israel",
+      "zh-Hans": "以色列",
+      "zh-Hant": "以色列",
+      "ja": "イスラエル",
+      "ko": "이스라엘",
+      "es": "Israel",
+      "fr": "Israël",
+      "de": "Israel",
+      "it": "Israele"
+    },
+    "aliases": [
+      "State of Israel"
+    ]
+  },
+  {
+    "code": "ITA",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "ITA",
+    "names": {
+      "en": "Italy",
+      "zh-Hans": "意大利",
+      "zh-Hant": "義大利",
+      "ja": "イタリア",
+      "ko": "이탈리아",
+      "es": "Italia",
+      "fr": "Italie",
+      "de": "Italien",
+      "it": "Italia"
+    }
+  },
+  {
+    "code": "JOR",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "JOR",
+    "names": {
+      "en": "Jordan",
+      "zh-Hans": "约旦",
+      "zh-Hant": "約旦",
+      "ja": "ヨルダン",
+      "ko": "요르단",
+      "es": "Jordania",
+      "fr": "Jordanie",
+      "de": "Jordanien",
+      "it": "Giordania"
+    },
+    "aliases": [
+      "Hashemite Kingdom of Jordan"
+    ]
+  },
+  {
+    "code": "JPN",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "JPN",
+    "names": {
+      "en": "Japan",
+      "zh-Hans": "日本",
+      "zh-Hant": "日本",
+      "ja": "日本",
+      "ko": "일본",
+      "es": "Japón",
+      "fr": "Japon",
+      "de": "Japan",
+      "it": "Giappone"
+    }
+  },
+  {
+    "code": "KAZ",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "KAZ",
+    "names": {
+      "en": "Kazakhstan",
+      "zh-Hans": "哈萨克斯坦",
+      "zh-Hant": "哈薩克",
+      "ja": "カザフスタン",
+      "ko": "카자흐스탄",
+      "es": "Kazajistán",
+      "fr": "Kazakhstan",
+      "de": "Kasachstan",
+      "it": "Kazakistan"
+    },
+    "aliases": [
+      "哈薩克斯坦"
+    ]
+  },
+  {
+    "code": "KGZ",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "KGZ",
+    "names": {
+      "en": "Kyrgyzstan",
+      "zh-Hans": "吉尔吉斯斯坦",
+      "zh-Hant": "吉爾吉斯",
+      "ja": "キルギス",
+      "ko": "키르기스스탄",
+      "es": "Kirguistán",
+      "fr": "Kirghizistan",
+      "de": "Kirgisistan",
+      "it": "Kirghizistan"
+    },
+    "aliases": [
+      "Kyrgyz Republic"
+    ]
+  },
+  {
+    "code": "KHM",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "KHM",
+    "names": {
+      "en": "Cambodia",
+      "zh-Hans": "柬埔寨",
+      "zh-Hant": "柬埔寨",
+      "ja": "カンボジア",
+      "ko": "캄보디아",
+      "es": "Camboya",
+      "fr": "Cambodge",
+      "de": "Kambodscha",
+      "it": "Cambogia"
+    }
+  },
+  {
+    "code": "KOR",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "KOR",
+    "names": {
+      "en": "South Korea",
+      "zh-Hans": "韩国",
+      "zh-Hant": "韓國",
+      "ja": "韓国",
+      "ko": "대한민국",
+      "es": "Corea del Sur",
+      "fr": "Corée du Sud",
+      "de": "Südkorea",
+      "it": "Corea del Sud"
+    },
+    "aliases": [
+      "Republic of Korea"
+    ]
+  },
+  {
+    "code": "KWT",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "KWT",
+    "names": {
+      "en": "Kuwait",
+      "zh-Hans": "科威特",
+      "zh-Hant": "科威特",
+      "ja": "クウェート",
+      "ko": "쿠웨이트",
+      "es": "Kuwait",
+      "fr": "Koweït",
+      "de": "Kuwait",
+      "it": "Kuwait"
+    }
+  },
+  {
+    "code": "LAO",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "LAO",
+    "names": {
+      "en": "Laos",
+      "zh-Hans": "老挝",
+      "zh-Hant": "寮國",
+      "ja": "ラオス",
+      "ko": "라오스",
+      "es": "Laos",
+      "fr": "Laos",
+      "de": "Laos",
+      "it": "Laos"
+    },
+    "aliases": [
+      "Lao PDR",
+      "Lao People’s Democratic Republic",
+      "老撾"
+    ]
+  },
+  {
+    "code": "LIE",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "LIE",
+    "names": {
+      "en": "Liechtenstein",
+      "zh-Hans": "列支敦士登",
+      "zh-Hant": "列支敦斯登",
+      "ja": "リヒテンシュタイン",
+      "ko": "리히텐슈타인",
+      "es": "Liechtenstein",
+      "fr": "Liechtenstein",
+      "de": "Liechtenstein",
+      "it": "Liechtenstein"
+    }
+  },
+  {
+    "code": "LKA",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "LKA",
+    "names": {
+      "en": "Sri Lanka",
+      "zh-Hans": "斯里兰卡",
+      "zh-Hant": "斯里蘭卡",
+      "ja": "スリランカ",
+      "ko": "스리랑카",
+      "es": "Sri Lanka",
+      "fr": "Sri Lanka",
+      "de": "Sri Lanka",
+      "it": "Sri Lanka"
+    },
+    "aliases": [
+      "Ceylon"
+    ]
+  },
+  {
+    "code": "LTU",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "LTU",
+    "names": {
+      "en": "Lithuania",
+      "zh-Hans": "立陶宛",
+      "zh-Hant": "立陶宛",
+      "ja": "リトアニア",
+      "ko": "리투아니아",
+      "es": "Lituania",
+      "fr": "Lituanie",
+      "de": "Litauen",
+      "it": "Lituania"
+    }
+  },
+  {
+    "code": "LUX",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "LUX",
+    "names": {
+      "en": "Luxembourg",
+      "zh-Hans": "卢森堡",
+      "zh-Hant": "盧森堡",
+      "ja": "ルクセンブルク",
+      "ko": "룩셈부르크",
+      "es": "Luxemburgo",
+      "fr": "Luxembourg",
+      "de": "Luxemburg",
+      "it": "Lussemburgo"
+    }
+  },
+  {
+    "code": "LVA",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "LVA",
+    "names": {
+      "en": "Latvia",
+      "zh-Hans": "拉脱维亚",
+      "zh-Hant": "拉脫維亞",
+      "ja": "ラトビア",
+      "ko": "라트비아",
+      "es": "Letonia",
+      "fr": "Lettonie",
+      "de": "Lettland",
+      "it": "Lettonia"
+    }
+  },
+  {
+    "code": "MAC",
+    "region": "asia",
+    "kind": "territory",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "MAC",
+    "names": {
+      "en": "Macao SAR",
+      "zh-Hans": "澳门特别行政区",
+      "zh-Hant": "澳門特別行政區",
+      "ja": "マカオ特別行政区",
+      "ko": "마카오 특별행정구",
+      "es": "Macao (RAE)",
+      "fr": "Macao (RAS)",
+      "de": "Macau (SVR)",
+      "it": "Macao (RAS)"
+    },
+    "aliases": [
+      "Macao",
+      "Macau",
+      "Macau SAR",
+      "澳门",
+      "澳門"
+    ]
+  },
+  {
+    "code": "MCO",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "MCO",
+    "names": {
+      "en": "Monaco",
+      "zh-Hans": "摩纳哥",
+      "zh-Hant": "摩納哥",
+      "ja": "モナコ",
+      "ko": "모나코",
+      "es": "Mónaco",
+      "fr": "Monaco",
+      "de": "Monaco",
+      "it": "Monaco"
+    }
+  },
+  {
+    "code": "MDA",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "MDA",
+    "names": {
+      "en": "Moldova",
+      "zh-Hans": "摩尔多瓦",
+      "zh-Hant": "摩爾多瓦",
+      "ja": "モルドバ",
+      "ko": "몰도바",
+      "es": "Moldavia",
+      "fr": "Moldavie",
+      "de": "Moldau",
+      "it": "Moldavia"
+    },
+    "aliases": [
+      "Republic of Moldova",
+      "Moldavia",
+      "Republik Moldau"
+    ]
+  },
+  {
+    "code": "MDV",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "MDV",
+    "names": {
+      "en": "Maldives",
+      "zh-Hans": "马尔代夫",
+      "zh-Hant": "馬爾地夫",
+      "ja": "モルディブ",
+      "ko": "몰디브",
+      "es": "Maldivas",
+      "fr": "Maldives",
+      "de": "Malediven",
+      "it": "Maldive"
+    },
+    "aliases": [
+      "馬爾代夫"
+    ]
+  },
+  {
+    "code": "MEX",
+    "region": "north-america",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "MEX",
+    "names": {
+      "en": "Mexico",
+      "zh-Hans": "墨西哥",
+      "zh-Hant": "墨西哥",
+      "ja": "メキシコ",
+      "ko": "멕시코",
+      "es": "México",
+      "fr": "Mexique",
+      "de": "Mexiko",
+      "it": "Messico"
+    }
+  },
+  {
+    "code": "MKD",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "MKD",
+    "names": {
+      "en": "North Macedonia",
+      "zh-Hans": "北马其顿",
+      "zh-Hant": "北馬其頓",
+      "ja": "北マケドニア",
+      "ko": "북마케도니아",
+      "es": "Macedonia del Norte",
+      "fr": "Macédoine du Nord",
+      "de": "Nordmazedonien",
+      "it": "Macedonia del Nord"
+    },
+    "aliases": [
+      "Republic of North Macedonia"
+    ]
+  },
+  {
+    "code": "MLT",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "MLT",
+    "names": {
+      "en": "Malta",
+      "zh-Hans": "马耳他",
+      "zh-Hant": "馬爾他",
+      "ja": "マルタ",
+      "ko": "몰타",
+      "es": "Malta",
+      "fr": "Malte",
+      "de": "Malta",
+      "it": "Malta"
+    }
+  },
+  {
+    "code": "MNE",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "MNE",
+    "names": {
+      "en": "Montenegro",
+      "zh-Hans": "黑山",
+      "zh-Hant": "蒙特內哥羅",
+      "ja": "モンテネグロ",
+      "ko": "몬테네그로",
+      "es": "Montenegro",
+      "fr": "Monténégro",
+      "de": "Montenegro",
+      "it": "Montenegro"
+    },
+    "aliases": [
+      "黑山共和國"
+    ]
+  },
+  {
+    "code": "MNG",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "MNG",
+    "names": {
+      "en": "Mongolia",
+      "zh-Hans": "蒙古",
+      "zh-Hant": "蒙古",
+      "ja": "モンゴル",
+      "ko": "몽골",
+      "es": "Mongolia",
+      "fr": "Mongolie",
+      "de": "Mongolei",
+      "it": "Mongolia"
+    },
+    "aliases": [
+      "蒙古国",
+      "蒙古國"
+    ]
+  },
+  {
+    "code": "MYS",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "MYS",
+    "names": {
+      "en": "Malaysia",
+      "zh-Hans": "马来西亚",
+      "zh-Hant": "馬來西亞",
+      "ja": "マレーシア",
+      "ko": "말레이시아",
+      "es": "Malasia",
+      "fr": "Malaisie",
+      "de": "Malaysia",
+      "it": "Malaysia"
+    }
+  },
+  {
+    "code": "NLD",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "NLD",
+    "names": {
+      "en": "Netherlands",
+      "zh-Hans": "荷兰",
+      "zh-Hant": "荷蘭",
+      "ja": "オランダ",
+      "ko": "네덜란드",
+      "es": "Países Bajos",
+      "fr": "Pays-Bas",
+      "de": "Niederlande",
+      "it": "Paesi Bassi"
+    },
+    "aliases": [
+      "The Netherlands"
+    ]
+  },
+  {
+    "code": "NOR",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "NOR",
+    "names": {
+      "en": "Norway",
+      "zh-Hans": "挪威",
+      "zh-Hant": "挪威",
+      "ja": "ノルウェー",
+      "ko": "노르웨이",
+      "es": "Noruega",
+      "fr": "Norvège",
+      "de": "Norwegen",
+      "it": "Norvegia"
+    }
+  },
+  {
+    "code": "NPL",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "NPL",
+    "names": {
+      "en": "Nepal",
+      "zh-Hans": "尼泊尔",
+      "zh-Hant": "尼泊爾",
+      "ja": "ネパール",
+      "ko": "네팔",
+      "es": "Nepal",
+      "fr": "Népal",
+      "de": "Nepal",
+      "it": "Nepal"
+    }
+  },
+  {
+    "code": "NZL",
+    "region": "oceania",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "NZL",
+    "names": {
+      "en": "New Zealand",
+      "zh-Hans": "新西兰",
+      "zh-Hant": "紐西蘭",
+      "ja": "ニュージーランド",
+      "ko": "뉴질랜드",
+      "es": "Nueva Zelanda",
+      "fr": "Nouvelle-Zélande",
+      "de": "Neuseeland",
+      "it": "Nuova Zelanda"
+    }
+  },
+  {
+    "code": "OMN",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "OMN",
+    "names": {
+      "en": "Oman",
+      "zh-Hans": "阿曼",
+      "zh-Hant": "阿曼",
+      "ja": "オマーン",
+      "ko": "오만",
+      "es": "Omán",
+      "fr": "Oman",
+      "de": "Oman",
+      "it": "Oman"
+    }
+  },
+  {
+    "code": "PAK",
+    "region": "asia",
+    "kind": "country",
+    "issuer": false,
+    "destination": true,
+    "localDestination": null,
+    "names": {
+      "en": "Pakistan",
+      "zh-Hans": "巴基斯坦",
+      "zh-Hant": "巴基斯坦",
+      "ja": "パキスタン",
+      "ko": "파키스탄",
+      "es": "Pakistán",
+      "fr": "Pakistan",
+      "de": "Pakistan",
+      "it": "Pakistan"
+    }
+  },
+  {
+    "code": "PHL",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "PHL",
+    "names": {
+      "en": "Philippines",
+      "zh-Hans": "菲律宾",
+      "zh-Hant": "菲律賓",
+      "ja": "フィリピン",
+      "ko": "필리핀",
+      "es": "Filipinas",
+      "fr": "Philippines",
+      "de": "Philippinen",
+      "it": "Filippine"
+    }
+  },
+  {
+    "code": "POL",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "POL",
+    "names": {
+      "en": "Poland",
+      "zh-Hans": "波兰",
+      "zh-Hant": "波蘭",
+      "ja": "ポーランド",
+      "ko": "폴란드",
+      "es": "Polonia",
+      "fr": "Pologne",
+      "de": "Polen",
+      "it": "Polonia"
+    }
+  },
+  {
+    "code": "PRT",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "PRT",
+    "names": {
+      "en": "Portugal",
+      "zh-Hans": "葡萄牙",
+      "zh-Hant": "葡萄牙",
+      "ja": "ポルトガル",
+      "ko": "포르투갈",
+      "es": "Portugal",
+      "fr": "Portugal",
+      "de": "Portugal",
+      "it": "Portogallo"
+    }
+  },
+  {
+    "code": "QAT",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "QAT",
+    "names": {
+      "en": "Qatar",
+      "zh-Hans": "卡塔尔",
+      "zh-Hant": "卡達",
+      "ja": "カタール",
+      "ko": "카타르",
+      "es": "Catar",
+      "fr": "Qatar",
+      "de": "Katar",
+      "it": "Qatar"
+    },
+    "aliases": [
+      "卡塔爾"
+    ]
+  },
+  {
+    "code": "ROU",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "ROU",
+    "names": {
+      "en": "Romania",
+      "zh-Hans": "罗马尼亚",
+      "zh-Hant": "羅馬尼亞",
+      "ja": "ルーマニア",
+      "ko": "루마니아",
+      "es": "Rumanía",
+      "fr": "Roumanie",
+      "de": "Rumänien",
+      "it": "Romania"
+    }
+  },
+  {
+    "code": "SAU",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "SAU",
+    "names": {
+      "en": "Saudi Arabia",
+      "zh-Hans": "沙特阿拉伯",
+      "zh-Hant": "沙烏地阿拉伯",
+      "ja": "サウジアラビア",
+      "ko": "사우디아라비아",
+      "es": "Arabia Saudí",
+      "fr": "Arabie saoudite",
+      "de": "Saudi-Arabien",
+      "it": "Arabia Saudita"
+    }
+  },
+  {
+    "code": "SGP",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "SGP",
+    "names": {
+      "en": "Singapore",
+      "zh-Hans": "新加坡",
+      "zh-Hant": "新加坡",
+      "ja": "シンガポール",
+      "ko": "싱가포르",
+      "es": "Singapur",
+      "fr": "Singapour",
+      "de": "Singapur",
+      "it": "Singapore"
+    }
+  },
+  {
+    "code": "SMR",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "SMR",
+    "names": {
+      "en": "San Marino",
+      "zh-Hans": "圣马力诺",
+      "zh-Hant": "聖馬利諾",
+      "ja": "サンマリノ",
+      "ko": "산마리노",
+      "es": "San Marino",
+      "fr": "Saint-Marin",
+      "de": "San Marino",
+      "it": "San Marino"
+    },
+    "aliases": [
+      "Republic of San Marino"
+    ]
+  },
+  {
+    "code": "SRB",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "SRB",
+    "names": {
+      "en": "Serbia",
+      "zh-Hans": "塞尔维亚",
+      "zh-Hant": "塞爾維亞",
+      "ja": "セルビア",
+      "ko": "세르비아",
+      "es": "Serbia",
+      "fr": "Serbie",
+      "de": "Serbien",
+      "it": "Serbia"
+    },
+    "aliases": [
+      "Republic of Serbia"
+    ]
+  },
+  {
+    "code": "SVK",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "SVK",
+    "names": {
+      "en": "Slovakia",
+      "zh-Hans": "斯洛伐克",
+      "zh-Hant": "斯洛伐克",
+      "ja": "スロバキア",
+      "ko": "슬로바키아",
+      "es": "Eslovaquia",
+      "fr": "Slovaquie",
+      "de": "Slowakei",
+      "it": "Slovacchia"
+    },
+    "aliases": [
+      "Slovak Republic"
+    ]
+  },
+  {
+    "code": "SVN",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "SVN",
+    "names": {
+      "en": "Slovenia",
+      "zh-Hans": "斯洛文尼亚",
+      "zh-Hant": "斯洛維尼亞",
+      "ja": "スロベニア",
+      "ko": "슬로베니아",
+      "es": "Eslovenia",
+      "fr": "Slovénie",
+      "de": "Slowenien",
+      "it": "Slovenia"
+    }
+  },
+  {
+    "code": "SWE",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "SWE",
+    "names": {
+      "en": "Sweden",
+      "zh-Hans": "瑞典",
+      "zh-Hant": "瑞典",
+      "ja": "スウェーデン",
+      "ko": "스웨덴",
+      "es": "Suecia",
+      "fr": "Suède",
+      "de": "Schweden",
+      "it": "Svezia"
+    }
+  },
+  {
+    "code": "THA",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "THA",
+    "names": {
+      "en": "Thailand",
+      "zh-Hans": "泰国",
+      "zh-Hant": "泰國",
+      "ja": "タイ",
+      "ko": "태국",
+      "es": "Tailandia",
+      "fr": "Thaïlande",
+      "de": "Thailand",
+      "it": "Thailandia"
+    }
+  },
+  {
+    "code": "TJK",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "TJK",
+    "names": {
+      "en": "Tajikistan",
+      "zh-Hans": "塔吉克斯坦",
+      "zh-Hant": "塔吉克",
+      "ja": "タジキスタン",
+      "ko": "타지키스탄",
+      "es": "Tayikistán",
+      "fr": "Tadjikistan",
+      "de": "Tadschikistan",
+      "it": "Tagikistan"
+    }
+  },
+  {
+    "code": "TUR",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "TUR",
+    "names": {
+      "en": "Türkiye",
+      "zh-Hans": "土耳其",
+      "zh-Hant": "土耳其",
+      "ja": "トルコ",
+      "ko": "튀르키예",
+      "es": "Turquía",
+      "fr": "Turquie",
+      "de": "Türkei",
+      "it": "Turchia"
+    },
+    "aliases": [
+      "Turkey",
+      "Republic of Türkiye"
+    ]
+  },
+  {
+    "code": "TWN",
+    "region": "asia",
+    "kind": "territory",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "TWN",
+    "names": {
+      "en": "Taiwan",
+      "zh-Hans": "台湾",
+      "zh-Hant": "臺灣",
+      "ja": "台湾",
+      "ko": "대만",
+      "es": "Taiwán",
+      "fr": "Taïwan",
+      "de": "Taiwan",
+      "it": "Taiwan"
+    },
+    "aliases": [
+      "台灣"
+    ]
+  },
+  {
+    "code": "UKR",
+    "region": "europe",
+    "kind": "country",
+    "issuer": true,
+    "destination": false,
+    "localDestination": "UKR",
+    "names": {
+      "en": "Ukraine",
+      "zh-Hans": "乌克兰",
+      "zh-Hant": "烏克蘭",
+      "ja": "ウクライナ",
+      "ko": "우크라이나",
+      "es": "Ucrania",
+      "fr": "Ukraine",
+      "de": "Ukraine",
+      "it": "Ucraina"
+    },
+    "aliases": [
+      "Україна",
+      "Ukraina"
+    ]
+  },
+  {
+    "code": "USA",
+    "region": "north-america",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "USA",
+    "names": {
+      "en": "United States",
+      "zh-Hans": "美国",
+      "zh-Hant": "美國",
+      "ja": "アメリカ合衆国",
+      "ko": "미국",
+      "es": "Estados Unidos",
+      "fr": "États-Unis",
+      "de": "Vereinigte Staaten",
+      "it": "Stati Uniti"
+    },
+    "aliases": [
+      "US",
+      "United States of America"
+    ]
+  },
+  {
+    "code": "UZB",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "UZB",
+    "names": {
+      "en": "Uzbekistan",
+      "zh-Hans": "乌兹别克斯坦",
+      "zh-Hant": "烏茲別克",
+      "ja": "ウズベキスタン",
+      "ko": "우즈베키스탄",
+      "es": "Uzbekistán",
+      "fr": "Ouzbékistan",
+      "de": "Usbekistan",
+      "it": "Uzbekistan"
+    }
+  },
+  {
+    "code": "VNM",
+    "region": "asia",
+    "kind": "country",
+    "issuer": true,
+    "destination": true,
+    "localDestination": "VNM",
+    "names": {
+      "en": "Vietnam",
+      "zh-Hans": "越南",
+      "zh-Hant": "越南",
+      "ja": "ベトナム",
+      "ko": "베트남",
+      "es": "Vietnam",
+      "fr": "Viêt Nam",
+      "de": "Vietnam",
+      "it": "Vietnam"
+    },
+    "aliases": [
+      "Viet Nam",
+      "Việt Nam"
+    ]
+  }
+]

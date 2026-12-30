@@ -500,6 +500,22 @@ node scripts/build-site.js
 - 按蒙古法律登记库的生效决议写入 34 条延期。韩国的日期按韩国驻蒙古使馆公告及其公开转载复核。旧快照仍按其当时的核验日期重现历史规则。[蒙古第 498 号决议](https://legalinfo.mn/mn/detail?lawId=17977881221482) · [蒙古现行合并决议](https://legalinfo.mn/mn/detail?lawId=16532489409601) · [韩国驻蒙古使馆公告](https://www.facebook.com/korembmng/posts/pfbid02GW2zDaBXxPPSjHAPLaB2yqe2mPsyXrEwaP2d3EfE7bjEDd5PM4bV9nm2ACvHYpszl) · [使馆公告转载](https://ikon.mn/n/3sh9)
 - 新加坡、马来西亚和文莱复查政府开放数据目录与适用条款。幸福评分复查当期原始工作簿。[新加坡 ICA 使用条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets) · [文莱开放数据目录](https://www.data.gov.bn/)
 
+### 约旦、以色列和罗马尼亚核验与签发地扩围
+
+2026-12-30 核验后，覆盖 **84 个护照签发地、58 个旅行目的地、4,816 条跨境入境关系**。新增约旦、以色列和罗马尼亚三个目的地，以及以色列和圣马力诺两个普通护照签发地。本批增加 359 条入境关系和 9 个指标值。按国家及地区统计，采用普通护照持有人搭乘商业航班进行短期独立旅游的口径。
+
+| 核验对象 | 结论 |
+| --- | --- |
+| 约旦 | 结合内政部的事先批准名单、后续公告及旅游局机场签证指引，区分免签、落地签和须事先办理。对阿尔巴尼亚、摩尔多瓦和越南采用内政部更新后的落地签规则。土耳其和阿联酋普通护照按各自外交部确认的短期免签规则处理。 |
+| 以色列 | 对符合免签条件的普通护照单独标记 ETA-IL。摩尔多瓦的 ETA-IL 路径限生物识别普通护照。根据移民部门和领事机构公布的资格区分 B/2 电子签与须事先办理的访客签证。印度和斯里兰卡的领事公告列有居住地条件。 |
+| 罗马尼亚 | 采用共同申根短停及欧洲人员自由流动规则。以色列和圣马力诺的普通护照可按申根短停规则免签，印度和斯里兰卡普通护照须事先办理短停签证。 |
+| 此前暂缓的目的地 | 卡塔尔、土库曼斯坦、马尔代夫、不丹和文莱仍缺 2023–2025 年同口径幸福评分。新加坡、马来西亚和文莱的完整官方签证名单仍缺明确的再发布依据。 |
+
+- 约旦和以色列的入境数据使用独立归类的政策事实。再发布依据为约旦著作权法第 7 条及以色列著作权法第 5、6 条。以色列 B/2 电子签扩围按领事公告记录，个案仍以官方申请结果为准。[约旦内政部入境分类](https://moi.gov.jo/en/pages/restricted_and_non_restricted_countries_nationalities) · [约旦旅游局签证指引](https://de.visitjordan.com/page/4/visas-to-jordan/) · [约旦著作权法](https://www.wipo.int/wipolex/en/text/495545) · [以色列外交部签证要求](https://www.gov.il/en/departments/dynamiccollectors/ashrotzarim?skip=0) · [ETA-IL 官方说明](https://israel-entry.piba.gov.il/learn-about) · [B/2 电子签扩围公告](https://embassies.gov.il/singapore/en/announcements/notice-regarding-b-2-tourist-visa-application-evisa) · [以色列著作权法](https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawPrimary.aspx?lawitemid=2000641&t=lawlaws)
+- 罗马尼亚规则按罗马尼亚著作权法第 9 条和 EUR-Lex 再用条款归类。三个目的地地图使用 Natural Earth v5.1.2 的公共领域 1:50m 地图单元。[罗马尼亚外交部签证指引](https://eviza.mae.ro/FAQ) · [罗马尼亚著作权法](https://www.wipo.int/wipolex/en/law/neighboring_rights_romania) · [欧盟短停签证法规](https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng) · [EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)
+- GDP（现价美元）和人口采用世界银行 WDI 2025 年数据。WHR 2026 的 2023–2025 年平均生活评价为约旦 4.478、以色列 7.187、罗马尼亚 6.629。两套指标按 CC BY 4.0 及各自适用条款署名。[GDP API](https://api.worldbank.org/v2/country/ISR;JOR;ROU/indicator/NY.GDP.MKTP.CD?date=2025&format=json) · [人口 API](https://api.worldbank.org/v2/country/ISR;JOR;ROU/indicator/SP.POP.TOTL?date=2025&format=json) · [世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/)
+- 复查政府开放数据目录、使用条款和本期幸福评分原始工作簿，记录暂缓依据。[新加坡 ICA 使用条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets) · [文莱开放数据目录](https://www.data.gov.bn/)
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |
