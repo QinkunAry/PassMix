@@ -31,11 +31,12 @@ const lebanonIraqBulgariaConfig = fileURLToPath(new URL('../sources/lebanon-iraq
 const iranCroatiaConfig = fileURLToPath(new URL('../sources/iran-croatia/config.json', import.meta.url));
 const chinaSloveniaConfig = fileURLToPath(new URL('../sources/china-slovenia/config.json', import.meta.url));
 const balticsConfig = fileURLToPath(new URL('../sources/baltics/config.json', import.meta.url));
+const cyprusMaltaConfig = fileURLToPath(new URL('../sources/cyprus-malta/config.json', import.meta.url));
 const now = new Date('2026-12-27T12:00:00Z');
 const worldBankValues = {
   'NY.GDP.MKTP.CD': { ARE: 614398363861.427, ARM: 29308526136.2756, AUS: 1804898443663.63, AUT: 585552838971.49, AZE: 75937647058.8235,
     BEL: 725466462859.646, BGD: 456319229255.578, BGR: 131374927524.045, BHR: 48965725531.9149, CAN: 2321181506741.59,
-    CHE: 1043529899250.92, CHN: 19498039388042.6, CZE: 391026962800.475, DEU: 5118495916654.89, DNK: 470948359667.358,
+    CHE: 1043529899250.92, CHN: 19498039388042.6, CYP: 43294241719.7725, CZE: 391026962800.475, DEU: 5118495916654.89, DNK: 470948359667.358,
     ESP: 1909685061758.43, EST: 47317799796.1913, FIN: 318410038365.098, FRA: 3379842729586.78, GBR: 4008819486936.78,
     GEO: 39536648803.585, GRC: 280635521324.441, HKG: 427062659202.166, HRV: 106247911303.786, HUN: 246490213513.054,
     IDN: 1445642584144.51, IND: 3908963178796.46, IRL: 680748080792.328, IRN: 443227989277.014,
@@ -43,7 +44,7 @@ const worldBankValues = {
     ISR: 616594871568.678, ITA: 2559414630840.19, JOR: 61610052535.2113,
     JPN: 4435162999976.94, KAZ: 306329810665.31, KGZ: 22623752095.4613, KHM: 51267065842.9641,
     KOR: 1881747723984.24, KWT: 157209026926.418, LAO: 18302970218.2848,
-    LBN: 36878382491.6201, LKA: 108825231840.617, LTU: 96175331564.9532, LUX: 101157829491.107, LVA: 49328176525.3274, MNG: 25369107325.4549,
+    LBN: 36878382491.6201, LKA: 108825231840.617, LTU: 96175331564.9532, LUX: 101157829491.107, LVA: 49328176525.3274, MLT: 27898853474.2431, MNG: 25369107325.4549,
     NLD: 1322734530824.7, NOR: 530755719438.879, NPL: 45489810283.1132,
     NZL: 264057413739.965, PAK: 408629049469.252, PHL: 487086127339.286, POL: 1041178199053.41, PRT: 348643001618.407,
     OMN: 109726984321.35, ROU: 431700170005.307, SAU: 1273554666666.67, SVK: 154530066506.895, SVN: 80421666006.9983, SWE: 676540484618.291,
@@ -51,12 +52,12 @@ const worldBankValues = {
     VNM: 514697215171.937 },
   'SP.POP.TOTL': { ARE: 11513149, ARM: 3086600, AUS: 27611026, AUT: 9206585, AZE: 10243620,
     BEL: 11919402, BGD: 175686899, BGR: 6430284, BHR: 1603260,
-    CAN: 41651653, CHE: 9087659, CHN: 1406585000, CZE: 10912670, DEU: 83522129,
+    CAN: 41651653, CHE: 9087659, CHN: 1406585000, CYP: 1370754, CZE: 10912670, DEU: 83522129,
     DNK: 6009169, ESP: 49359198, EST: 1365370, FIN: 5644426, FRA: 68997455,
     GBR: 69502000, GEO: 3935766, GRC: 10369461, HKG: 7498900, HRV: 3874993, HUN: 9513965,
     IDN: 285721236, IND: 1463865525, IRL: 5475422, IRN: 92417681, IRQ: 47020774, ISL: 391884,
     ISR: 10122800, ITA: 58943146, JOR: 11520684, JPN: 123366734, KAZ: 20843754, KGZ: 7343064, KHM: 17847982, KOR: 51684564, KWT: 4865298,
-    LAO: 7873046, LBN: 5849421, LKA: 21756000, LTU: 2889128, LUX: 686466, LVA: 1852831, MNG: 3572835,
+    LAO: 7873046, LBN: 5849421, LKA: 21756000, LTU: 2889128, LUX: 686466, LVA: 1852831, MLT: 581252, MNG: 3572835,
     NLD: 18087118, NOR: 5610870, NPL: 29618118, NZL: 5324700,
     OMN: 5494691, PAK: 255219554, PHL: 116786962, POL: 36415130, PRT: 11405627, ROU: 19042237, SAU: 36973555, SVK: 5414429, SVN: 2132979, SWE: 10596620,
     THA: 71619863, TJK: 10786734, TUR: 85878556, USA: 341784857, UZB: 37053428, VNM: 101598527 },
@@ -1119,6 +1120,47 @@ test('adds three Baltic destinations and Bangladeshi ordinary passports with com
   assert.equal(entry('BGD', 'NPL').category, 'visa-on-arrival');
   assert.equal(entry('BGD', 'DNK').category, 'conditional');
   assert.equal(entry('BGD', 'TWN').category, 'conditional');
+  assert.ok(ranking.rows.every(({ unknownCount, score }) => unknownCount === 0 && Number.isFinite(score)));
+  assert.ok(Object.values(ranking.coverage).every(({ available }) => available === destinations.length));
+});
+
+test('adds Cyprus and Malta with separate short-stay rules and Pakistani passport coverage', async () => {
+  const options = { now: new Date('2026-12-30T13:00:00Z'), request: worldBank() };
+  const previous = await createSnapshot(balticsConfig, options);
+  const expanded = await createSnapshot(cyprusMaltaConfig, options);
+  const snapshot = prepareSnapshot(expanded);
+  const destinations = snapshot.destinations.map(({ code }) => code);
+  assert.equal(snapshot.issuers.length, 91);
+  assert.equal(destinations.length, 70);
+  assert.equal(expanded.access.length, 6300);
+  assert.equal(expanded.indicators.length, 210);
+  assert.equal(expanded.manifest.attributions.length, 72);
+  assert.deepEqual(expanded.map.features.map(({ properties }) => properties.code), destinations);
+  for (const [code, happiness] of [['CYP', 6.126], ['MLT', 6.436]]) {
+    assert.ok(destinations.includes(code));
+    assert.equal(snapshot.indicatorsByName.get('happiness').get(code).value, happiness);
+    assert.equal(snapshot.indicatorsByName.get('gdp').get(code).value, worldBankValues['NY.GDP.MKTP.CD'][code]);
+    assert.equal(snapshot.indicatorsByName.get('population').get(code).value, worldBankValues['SP.POP.TOTL'][code]);
+  }
+  assert.ok(!destinations.includes('MYS'));
+  for (const row of previous.access) assert.deepEqual(snapshot.accessByIssuer.get(row.issuer).get(row.destination), row);
+
+  const ranking = rankPassports(snapshot, { weights: { gdp: 1, population: 1, happiness: 1 } });
+  const entry = (issuer, destination) => ranking.rows.find((row) => row.issuer.code === issuer).entries.get(destination);
+  for (const code of ['CYP', 'MLT', 'PAK']) assert.equal(entry(code, code).category, 'local');
+  assert.match(entry('PAK', 'CYP').original.conditions, /national short-stay visa/);
+  assert.match(entry('PAK', 'MLT').original.conditions, /Schengen short-stay visa/);
+  assert.match(entry('TUR', 'CYP').original.conditions, /Embassy in Athens/);
+  assert.match(entry('TWN', 'CYP').original.conditions, /identity number/);
+  assert.match(entry('USA', 'CYP').original.conditions, /separate from Schengen/);
+  assert.equal(entry('USA', 'MLT').category, 'visa-free');
+  assert.equal(entry('RUS', 'CYP').category, 'prior-visa');
+  assert.equal(entry('RUS', 'MLT').category, 'prior-visa');
+  assert.equal(entry('PAK', 'AZE').category, 'evisa');
+  assert.equal(entry('PAK', 'CHN').category, 'conditional');
+  assert.equal(entry('PAK', 'IND').original.effectiveFrom, '2025-04-24');
+  assert.equal(entry('PAK', 'GBR').category, 'prior-visa');
+  assert.equal(entry('PAK', 'NPL').category, 'visa-on-arrival');
   assert.ok(ranking.rows.every(({ unknownCount, score }) => unknownCount === 0 && Number.isFinite(score)));
   assert.ok(Object.values(ranking.coverage).every(({ available }) => available === destinations.length));
 });
