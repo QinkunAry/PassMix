@@ -531,6 +531,22 @@ node scripts/build-site.js
 - 三个目的地的 GDP（现价美元）和人口均采用世界银行 WDI 2025 年数据。WHR 2026 的 2023–2025 年平均生活评价分别为黎巴嫩 3.723、伊拉克 5.212、保加利亚 5.703。两套指标按 CC BY 4.0 及各自适用条款署名。地图采用 Natural Earth v5.1.2 公共领域 1:50m 地图单元。[GDP API](https://api.worldbank.org/v2/country/BGR;IRQ;LBN/indicator/NY.GDP.MKTP.CD?date=2025&format=json&source=2) · [人口 API](https://api.worldbank.org/v2/country/BGR;IRQ;LBN/indicator/SP.POP.TOTL?date=2025&format=json&source=2) · [世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据共享许可](https://www.worldhappiness.report/data-sharing/) · [Natural Earth 使用条款](https://www.naturalearthdata.com/about/terms-of-use/)
 - 复查此前暂缓目的地的开放数据目录、适用条件及本期幸福评分原始工作簿。[新加坡 ICA 使用条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets) · [文莱开放数据使用条款](https://www.data.gov.bn/data-policy-terms-of-use/)
 
+### 伊朗、叙利亚和克罗地亚核验与签发地扩围
+
+2026-12-30 核验后，覆盖 **88 个护照签发地、63 个旅行目的地、5,484 条跨境入境关系**。新增伊朗、克罗地亚两个目的地，以及伊朗、俄罗斯两个普通护照签发地。本批新增 296 条跨境入境关系和 6 个指标值。继续按国家及地区的普通护照短期独立航空旅游规则统计。
+
+| 核验对象 | 结论 |
+| --- | --- |
+| 伊朗 | 按本土国际机场的规则区分短期免签、机场签证、事先签证和需额外条件的路径。中国内地、香港和澳门普通护照适用独立的 21 天豁免。克罗地亚等签发地适用 15 天旅游豁免。印度普通护照免签已暂停。英、美、加普通护照的旅游办签适用旅行社、向导或担保条件。 |
+| 克罗地亚 | 采用共同申根短停及欧洲人员自由流动规则。伊朗和俄罗斯普通护照按事先申根签证归类。 |
+| 叙利亚 | 叙方已公告部分护照先前批准要求的调整。世界银行 WDI 2025 年名义 GDP 字段为空，WHR 2026 工作簿中叙利亚最新一笔生活评价截至 2018 年，因此暂缓加入目的地。 |
+| 此前暂缓的目的地 | 新加坡、马来西亚和文莱的完整官方签证名单仍缺明确的再发布依据。卡塔尔、土库曼斯坦、马尔代夫、不丹和文莱仍缺 2023–2025 年同口径幸福评分。 |
+
+- 伊朗签证条目使用独立整理的资格、口岸与停留期限等事实。伊朗著作权法第 1–2 条界定作品保护范围，项目自行编排和表述政策事实。克罗地亚按本国官方文件的版权规则及 EUR-Lex 再用条款记录申根要求。[伊朗外交部签证门户](https://evisa.mfa.ir/en/) · [机场签证官方流程](https://evisa.mfa.ir/en/visa-arrival/) · [伊朗驻香港总领馆](https://hongkong.mfa.gov.ir/en/generalcategoryservices/11765) · [印度外交部暂停免签公告](https://www.mea.gov.in/Images/AaR-2025/bengali-ASV-1711.pdf) · [伊朗著作权法](https://www.wipo.int/wipolex/en/text/495363) · [克罗地亚外交部](https://mvep.gov.hr/sub-page/180451?big=1) · [克罗地亚知识产权局](https://www.dziv.hr/en/intellectual-property-protection/copyright/copyright-work/protected-by-copyright/) · [欧盟理事会决定 2022/2451](https://eur-lex.europa.eu/eli/dec/2022/2451) · [EUR-Lex 再用条款](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en)
+- 新增签发地的条目按目的地的现行规则归类。俄罗斯普通护照赴约旦和沙特阿拉伯的双边短停免签已生效。芬兰、挪威、捷克、丹麦和波兰的普通独立旅游限制单独记录。伊朗普通护照的美国访客签证暂停及例外按现行公告记录。[约旦官方新闻社](https://petra.gov.jo/dpi11f/index.php/en/news/jordan-promotes-tourism-opportunities-in-russia-highlights-visa-free-travel) · [沙特官方通讯社](https://www.spa.gov.sa/fa/N2582727) · [芬兰外交部](https://um.fi/current-affairs/-/asset_publisher/gc654PySnjTX/content/id/132113146) · [挪威移民局](https://www.udi.no/en/information-ukraine-and-russia/information-for-russian-nationals/) · [美国国务院](https://travel.state.gov/en/newsroom/visas/2026/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html)
+- GDP（现价美元）和人口采用世界银行 WDI 2025 年数据。WHR 2026 的 2023–2025 年平均生活评价为伊朗 5.151、克罗地亚 6.009。两套指标按 CC BY 4.0 及各自适用条款署名。地图采用 Natural Earth v5.1.2 的公共领域 1:50m 地图单元。[GDP API](https://api.worldbank.org/v2/country/HRV;IRN;SYR/indicator/NY.GDP.MKTP.CD?date=2025&format=json&source=2&per_page=100) · [人口 API](https://api.worldbank.org/v2/country/HRV;IRN;SYR/indicator/SP.POP.TOTL?date=2025&format=json&source=2&per_page=100) · [世界银行再用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 工作簿](https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx) · [WHR 数据许可](https://www.worldhappiness.report/data-sharing/) · [地图使用条款](https://www.naturalearthdata.com/about/terms-of-use/) · [叙利亚入境公告](https://sana.sy/en/politics/2358517/)
+- 复查此前暂缓目的地的适用条款和开放数据目录。马来西亚目录已公布抵达人数等统计，但未找到可覆盖普通护照签证规则的同类开放数据集。[新加坡 ICA 使用条款](https://www.ica.gov.sg/terms-of-use) · [新加坡开放数据许可](https://data.gov.sg/open-data-licence) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets) · [文莱开放数据使用条款](https://www.data.gov.bn/data-policy-terms-of-use/)
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |

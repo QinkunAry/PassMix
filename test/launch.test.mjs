@@ -28,14 +28,16 @@ const saudiArabiaOmanSlovakiaConfig = fileURLToPath(new URL('../sources/saudi-ar
 const kuwaitBahrainHungaryConfig = fileURLToPath(new URL('../sources/kuwait-bahrain-hungary/config.json', import.meta.url));
 const jordanIsraelRomaniaConfig = fileURLToPath(new URL('../sources/jordan-israel-romania/config.json', import.meta.url));
 const lebanonIraqBulgariaConfig = fileURLToPath(new URL('../sources/lebanon-iraq-bulgaria/config.json', import.meta.url));
+const iranCroatiaConfig = fileURLToPath(new URL('../sources/iran-croatia/config.json', import.meta.url));
 const now = new Date('2026-12-27T12:00:00Z');
 const worldBankValues = {
   'NY.GDP.MKTP.CD': { ARE: 614398363861.427, ARM: 29308526136.2756, AUS: 1804898443663.63, AUT: 585552838971.49, AZE: 75937647058.8235,
     BEL: 725466462859.646, BGD: 456319229255.578, BGR: 131374927524.045, BHR: 48965725531.9149, CAN: 2321181506741.59,
     CHE: 1043529899250.92, CZE: 391026962800.475, DEU: 5118495916654.89, DNK: 470948359667.358,
     ESP: 1909685061758.43, FIN: 318410038365.098, FRA: 3379842729586.78, GBR: 4008819486936.78,
-    GEO: 39536648803.585, GRC: 280635521324.441, HKG: 427062659202.166, HUN: 246490213513.054,
-    IDN: 1445642584144.51, IND: 3908963178796.46, IRL: 680748080792.328, IRQ: 229225210891.748, ISL: 38470520937.5694,
+    GEO: 39536648803.585, GRC: 280635521324.441, HKG: 427062659202.166, HRV: 106247911303.786, HUN: 246490213513.054,
+    IDN: 1445642584144.51, IND: 3908963178796.46, IRL: 680748080792.328, IRN: 443227989277.014,
+    IRQ: 229225210891.748, ISL: 38470520937.5694,
     ISR: 616594871568.678, ITA: 2559414630840.19, JOR: 61610052535.2113,
     JPN: 4435162999976.94, KAZ: 306329810665.31, KGZ: 22623752095.4613, KHM: 51267065842.9641,
     KOR: 1881747723984.24, KWT: 157209026926.418, LAO: 18302970218.2848,
@@ -49,8 +51,8 @@ const worldBankValues = {
     BEL: 11919402, BGD: 175686899, BGR: 6430284, BHR: 1603260,
     CAN: 41651653, CHE: 9087659, CZE: 10912670, DEU: 83522129,
     DNK: 6009169, ESP: 49359198, FIN: 5644426, FRA: 68997455,
-    GBR: 69502000, GEO: 3935766, GRC: 10369461, HKG: 7498900, HUN: 9513965,
-    IDN: 285721236, IND: 1463865525, IRL: 5475422, IRQ: 47020774, ISL: 391884,
+    GBR: 69502000, GEO: 3935766, GRC: 10369461, HKG: 7498900, HRV: 3874993, HUN: 9513965,
+    IDN: 285721236, IND: 1463865525, IRL: 5475422, IRN: 92417681, IRQ: 47020774, ISL: 391884,
     ISR: 10122800, ITA: 58943146, JOR: 11520684, JPN: 123366734, KAZ: 20843754, KGZ: 7343064, KHM: 17847982, KOR: 51684564, KWT: 4865298,
     LAO: 7873046, LBN: 5849421, LKA: 21756000, LUX: 686466, MNG: 3572835,
     NLD: 18087118, NOR: 5610870, NPL: 29618118, NZL: 5324700,
@@ -985,6 +987,49 @@ test('adds Lebanon, federal Iraq, Bulgaria and the Lebanese and Belarusian passp
   assert.equal(entry('ISR', 'BGR').category, 'visa-free');
   assert.equal(entry('BLR', 'OMN').original.stay.amount, 30);
   assert.equal(entry('BLR', 'THA').category, 'visa-on-arrival');
+  assert.ok(ranking.rows.every(({ unknownCount, score }) => unknownCount === 0 && Number.isFinite(score)));
+  assert.ok(Object.values(ranking.coverage).every(({ available }) => available === destinations.length));
+});
+
+test('adds Iran and Croatia with Iranian and Russian passport coverage', async () => {
+  const options = { now: new Date('2026-12-30T13:00:00Z'), request: worldBank() };
+  const previous = await createSnapshot(lebanonIraqBulgariaConfig, options);
+  const expanded = await createSnapshot(iranCroatiaConfig, options);
+  const snapshot = prepareSnapshot(expanded);
+  const destinations = snapshot.destinations.map(({ code }) => code);
+  const issuers = new Set(snapshot.issuers.map(({ code }) => code));
+  assert.equal(issuers.size, 88);
+  assert.equal(destinations.length, 63);
+  assert.equal(expanded.access.length, 5484);
+  assert.equal(expanded.indicators.length, 189);
+  assert.equal(expanded.manifest.attributions.length, 65);
+  assert.deepEqual(expanded.map.features.map(({ properties }) => properties.code), destinations);
+  for (const [code, happiness] of [['HRV', 6.009], ['IRN', 5.151]]) {
+    assert.ok(issuers.has(code) && destinations.includes(code));
+    assert.equal(snapshot.indicatorsByName.get('happiness').get(code).value, happiness);
+    assert.equal(snapshot.indicatorsByName.get('gdp').get(code).value, worldBankValues['NY.GDP.MKTP.CD'][code]);
+    assert.equal(snapshot.indicatorsByName.get('population').get(code).value, worldBankValues['SP.POP.TOTL'][code]);
+  }
+  assert.ok(issuers.has('RUS') && !destinations.includes('RUS'));
+  for (const code of ['SYR', 'QAT', 'TKM', 'MDV', 'BTN', 'BRN', 'SGP', 'MYS']) assert.ok(!destinations.includes(code));
+  for (const row of previous.access) assert.deepEqual(snapshot.accessByIssuer.get(row.issuer).get(row.destination), row);
+
+  const ranking = rankPassports(snapshot, { weights: { gdp: 1, population: 1, happiness: 1 } });
+  const entry = (issuer, destination) => ranking.rows.find((row) => row.issuer.code === issuer).entries.get(destination);
+  for (const code of ['HRV', 'IRN']) assert.equal(entry(code, code).category, 'local');
+  assert.equal(entry('CHN', 'IRN').original.stay.amount, 21);
+  assert.equal(entry('HRV', 'IRN').original.stay.amount, 15);
+  assert.equal(entry('LBN', 'IRN').original.effectiveFrom, '2026-05-22');
+  assert.equal(entry('IND', 'IRN').category, 'prior-visa');
+  assert.equal(entry('USA', 'IRN').category, 'conditional');
+  assert.equal(entry('RUS', 'IRN').category, 'visa-on-arrival');
+  assert.equal(entry('IRN', 'HRV').category, 'prior-visa');
+  assert.equal(entry('ISR', 'HRV').category, 'visa-free');
+  assert.equal(entry('IRN', 'USA').category, 'conditional');
+  assert.equal(entry('IRN', 'DNK').category, 'conditional');
+  assert.equal(entry('RUS', 'JOR').original.effectiveFrom, '2025-12-13');
+  assert.equal(entry('RUS', 'SAU').original.effectiveFrom, '2026-05-11');
+  assert.equal(entry('RUS', 'FIN').category, 'conditional');
   assert.ok(ranking.rows.every(({ unknownCount, score }) => unknownCount === 0 && Number.isFinite(score)));
   assert.ok(Object.values(ranking.coverage).every(({ available }) => available === destinations.length));
 });
