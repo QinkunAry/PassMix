@@ -90,7 +90,7 @@ function sortRecords(snapshot) {
 }
 
 export async function createSnapshot(configPath, { now = new Date(), ...sourceOptions } = {}) {
-  const { metadata, requireComplete, ...data } = await collectSources(configPath, sourceOptions);
+  const { metadata, requireComplete, allowMissingIndicators = [], ...data } = await collectSources(configPath, sourceOptions);
   if (typeof metadata.fictional !== 'boolean') throw new Error('source configuration must declare whether the data is fictional');
   const publishedOn = dateString(now);
   const version = now.toISOString().replace(/[-:]/g, '').replace('.', '-');
@@ -105,6 +105,11 @@ export async function createSnapshot(configPath, { now = new Date(), ...sourceOp
     if (!requiredSources.every((kind) => credited.has(kind))) throw new Error('real snapshots require attribution and licence details for each published data category');
   }
   if (requireComplete === true) {
+    const indicatorKeys = new Set(prepared.destinations.flatMap(({ code }) => INDICATORS.map((indicator) => `${code}:${indicator}`)));
+    if (!Array.isArray(allowMissingIndicators) || !allowMissingIndicators.every((key) => indicatorKeys.has(key))) {
+      throw new Error('invalid allowMissingIndicators entries');
+    }
+    const allowedMissing = new Set(allowMissingIndicators);
     for (const { code, localDestination } of prepared.issuers) {
       const records = prepared.accessByIssuer.get(code);
       if (prepared.destinations.some((destination) => destination.code !== localDestination && !records.has(destination.code))) {
@@ -113,8 +118,11 @@ export async function createSnapshot(configPath, { now = new Date(), ...sourceOp
     }
     for (const indicator of INDICATORS) {
       const records = prepared.indicatorsByName.get(indicator);
-      if (prepared.destinations.some(({ code }) => records.get(code)?.value == null)) {
-        throw new Error(`incomplete ${indicator} coverage`);
+      for (const { code } of prepared.destinations) {
+        const record = records.get(code);
+        if (record?.value == null && !(record?.source && allowedMissing.has(`${code}:${indicator}`))) {
+          throw new Error(`incomplete ${indicator} coverage for ${code}`);
+        }
       }
     }
   }

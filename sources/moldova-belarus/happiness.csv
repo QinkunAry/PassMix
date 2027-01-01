@@ -1,0 +1,3 @@
+destination,indicator,value,unit,period,source,reason
+BLR,happiness,,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,The World Happiness Report 2026 figure has no published Belarus value for 2023–2025.
+MDA,happiness,5.851,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,

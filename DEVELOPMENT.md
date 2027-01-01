@@ -596,6 +596,17 @@ node scripts/build-site.js
 - 波黑、北马其顿和科索沃的 GDP 和人口采用世界发展指标 2025 年数据。三地幸福评分分别为 6.381、5.719 和 6.910，采用 WHR 2026 的 2023–2025 年平均生活评价。指标依据适用的 CC BY 4.0 条款署名，地图使用 Natural Earth v5.1.2 公共领域地图。[GDP API](https://api.worldbank.org/v2/country/BIH;MKD;XKX/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100) · [人口 API](https://api.worldbank.org/v2/country/BIH;MKD;XKX/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100) · [世界银行使用条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 数据许可](https://www.worldhappiness.report/data-sharing/) · [Natural Earth 条款](https://www.naturalearthdata.com/about/terms-of-use/)
 - 阿尔巴尼亚对卡塔尔和沙特阿拉伯普通护照的 2026 年旅游免签已到期。新快照自 2027 年 1 月 1 日显示常规电子签证，历史分享仍按相应快照日期显示。马来西亚签证名单仍未查到明确再发布许可，暂缓作为旅行目的地。[阿尔巴尼亚外交部](https://punetejashtme.gov.al/en/regjimi-i-vizave-per-te-huajt/) · [马来西亚移民局](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets)
 
+### 摩尔多瓦、白俄罗斯和土库曼斯坦护照
+
+2027-01-01 快照覆盖 **94 个普通护照签发地、78 个旅行目的地、7,255 条跨境入境关系**，比上版新增 262 条入境关系。榜单继续采用商业航班短期观光入境口径。
+
+- 摩尔多瓦以第 257/2013 号法律现行版和外交部官方签证说明为依据。纳入政府管理的机场入境规则，土库曼斯坦普通护照的短期电子签证需要符合邀请函要求。官方法规的再用依据为第 230/2022 号版权法第 8 条。[签证法律](https://www.legis.md/cautare/downloadpdf/151197) · [外交部签证规则](https://mfa.gov.md/en/content/visa-regime-foreigners) · [电子签证](https://www.evisa.gov.md/) · [版权法](https://agepi.gov.md/sites/default/files/law/national/l_230-2022_en.pdf#page=13)
+- 白俄罗斯分别核对双边免签、指定机场免签及电子签证。欧洲部分签发地的陆路和铁路免签延长至 2027 年底，机场入境按各自适用规则计算。明斯克机场签证的邀请文件须提前提交。政策依据第 262-Z 号版权法第 7 条独立整理。[机场免签](https://mfa.gov.by/en/visa/freemove/airport/) · [双边免签](https://mfa.gov.by/en/visa/freemove/general/) · [陆路和铁路免签](https://mfa.gov.by/en/visa/freemove/europe/) · [电子签证](https://mfa.gov.by/en/visa/general/evisa/) · [明斯克机场签证](https://mfa.gov.by/en/visa/NationalAirportMinsk/) · [版权法](https://www.wipo.int/wipolex/ru/legislation/details/22302)
+- 新增土库曼斯坦普通生物识别护照，覆盖 78 个旅行目的地。赴格鲁吉亚可免签一年，赴菲律宾短期访问可免签 30 天，赴阿塞拜疆可申请电子签证。签证条件依据目的地主管部门发布的规则整理。[土库曼斯坦移民局](https://migration.gov.tm/services/dasarky-biometriki-passport-tm-16847397726372478) · [格鲁吉亚领事服务](https://geoconsul.gov.ge/en/HtmlPage/html/View?id=25) · [菲律宾领事馆](https://newyorkpcg.org/pcgny/consular-services/visa/) · [阿塞拜疆电子签证](https://evisa.gov.az/en/countries)
+- 核对了乌克兰外交部的入境签证规则、世界银行 2025 年 GDP 和人口，以及 WHR 2026 幸福评分 4.658。乌方航空通告 A0021/26 仍规定民航空域关闭，暂缓加入旅行目的地，保留乌克兰护照签发地。[乌克兰外交部](https://mfa.gov.ua/en/consular-affairs/entry-and-stay-foreigners-ukraine/entry-regime-ukraine-foreign-citizens) · [乌克兰版权法](https://zakon.rada.gov.ua/laws/show/2811-20#Text) · [EASA 航空通告](https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2022-01r14) · [世界银行乌克兰指标](https://data.worldbank.org/country/ukraine)
+- 摩尔多瓦和白俄罗斯的 GDP 与人口均采用世界银行 WDI 2025 年数据。摩尔多瓦幸福评分采用 WHR 2026 的 2023–2025 年平均值 5.851，白俄罗斯同周期没有发布值。快照以 `BLR:happiness` 明确记录缺失值及出处，幸福度加权覆盖 77 个有值的目的地。其余指标仍校验完整性。指标依适用 CC BY 4.0 条款署名，地图使用 Natural Earth v5.1.2 公共领域地图。[摩尔多瓦 WDI](https://data.worldbank.org/country/moldova) · [白俄罗斯 WDI](https://data.worldbank.org/country/belarus) · [世界银行条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 数据许可](https://www.worldhappiness.report/data-sharing/) · [Natural Earth 条款](https://www.naturalearthdata.com/about/terms-of-use/)
+- 马来西亚开放目录的入境人数数据标有 CC BY 4.0。签证资格名单仍未查到明确的再发布许可，因此暂缓作为旅行目的地。[移民局签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [开放目录入境统计](https://data.gov.my/data-catalogue/arrivals)
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |

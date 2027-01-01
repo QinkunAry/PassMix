@@ -2,7 +2,7 @@ import { resolve } from 'node:path';
 import { refreshSnapshots } from './snapshots.js';
 
 try {
-  const config = resolve(process.argv[2] || 'sources/bosnia-north-macedonia-kosovo/config.json');
+  const config = resolve(process.argv[2] || 'sources/moldova-belarus/config.json');
   const data = resolve(process.argv[3] || 'data');
   const result = await refreshSnapshots(config, data);
   console.log(`${result.updated ? 'Published' : 'Kept'} snapshot ${result.version}.`);
