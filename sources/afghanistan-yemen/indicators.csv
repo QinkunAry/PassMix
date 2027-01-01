@@ -1,0 +1,3 @@
+destination,indicator,value,unit,period,source,reason
+AFG,gdp,,USD,2025,https://api.worldbank.org/v2/country/AFG/indicator/NY.GDP.MKTP.CD?date=2025&format=json&source=2,World Development Indicators has no published Afghanistan GDP value for 2025.
+AFG,happiness,1.446,Cantril Ladder (0–10),2023–2025,https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx,

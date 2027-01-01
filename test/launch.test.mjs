@@ -36,6 +36,7 @@ const westernBalkansConfig = fileURLToPath(new URL('../sources/western-balkans/c
 const bosniaNorthMacedoniaKosovoConfig = fileURLToPath(new URL('../sources/bosnia-north-macedonia-kosovo/config.json', import.meta.url));
 const moldovaBelarusConfig = fileURLToPath(new URL('../sources/moldova-belarus/config.json', import.meta.url));
 const russiaTurkmenistanMyanmarConfig = fileURLToPath(new URL('../sources/russia-turkmenistan-myanmar/config.json', import.meta.url));
+const afghanistanYemenConfig = fileURLToPath(new URL('../sources/afghanistan-yemen/config.json', import.meta.url));
 const now = new Date('2026-12-27T12:00:00Z');
 const worldBankValues = {
   'NY.GDP.MKTP.CD': { ALB: 30511562038.7526, ARE: 614398363861.427, ARM: 29308526136.2756, AUS: 1804898443663.63, AUT: 585552838971.49, AZE: 75937647058.8235,
@@ -54,7 +55,7 @@ const worldBankValues = {
     OMN: 109726984321.35, ROU: 431700170005.307, RUS: 2561310169359.34, SAU: 1273554666666.67, SRB: 101547466035.235, SVK: 154530066506.895, SVN: 80421666006.9983, SWE: 676540484618.291,
     THA: 576949980155.284, TJK: 17660626562.4832, TKM: 49828621355.6516, TUR: 1602859554620.12, USA: 30769700000000, UZB: 169071621507.608,
     VNM: 514697215171.937, XKX: 12481308383.7605 },
-  'SP.POP.TOTL': { ALB: 2349622, ARE: 11513149, ARM: 3086600, AUS: 27611026, AUT: 9206585, AZE: 10243620,
+  'SP.POP.TOTL': { AFG: 43844111, ALB: 2349622, ARE: 11513149, ARM: 3086600, AUS: 27611026, AUT: 9206585, AZE: 10243620,
     BEL: 11919402, BGD: 175686899, BGR: 6430284, BHR: 1603260, BIH: 3140095, BLR: 9082690,
     CAN: 41651653, CHE: 9087659, CHN: 1406585000, CYP: 1370754, CZE: 10912670, DEU: 83522129,
     DNK: 6009169, ESP: 49359198, EST: 1365370, FIN: 5644426, FRA: 68997455,
@@ -1362,6 +1363,47 @@ test('adds Russian, Turkmen and Myanmar destinations and Syrian ordinary passpor
   assert.equal(entry('SYR', 'VNM').category, 'evisa');
   assert.equal(ranking.coverage.happiness.available, 79);
   assert.ok(ranking.rows.every(({ unknownCount, score }) => unknownCount === 0 && Number.isFinite(score)));
+  for (const row of previous.access) assert.deepEqual(entry(row.issuer, row.destination).original, row);
+});
+
+test('adds the Afghan airport destination and Yemeni ordinary passport with sourced data gaps', async () => {
+  const now = new Date('2027-01-01T21:00:00Z');
+  const previous = await createSnapshot(russiaTurkmenistanMyanmarConfig, { now, request: worldBank() });
+  const expanded = await createSnapshot(afghanistanYemenConfig, { now, request: worldBank() });
+  const snapshot = prepareSnapshot(expanded);
+  const destinations = snapshot.destinations.map(({ code }) => code);
+  assert.equal(snapshot.issuers.length, 96);
+  assert.equal(destinations.length, 82);
+  assert.equal(expanded.access.length, 7792);
+  assert.equal(expanded.indicators.length, 246);
+  assert.deepEqual(expanded.map.features.map(({ properties }) => properties.code), destinations);
+  assert.ok(snapshot.issuers.some(({ code, region }) => code === 'YEM' && region === 'asia'));
+  for (const code of ['MYS', 'SYR', 'UKR', 'YEM']) assert.ok(!destinations.includes(code));
+  assert.equal(snapshot.indicatorsByName.get('happiness').get('AFG').value, 1.446);
+  assert.equal(snapshot.indicatorsByName.get('population').get('AFG').value, 43844111);
+  const missingGdp = snapshot.indicatorsByName.get('gdp').get('AFG');
+  assert.equal(missingGdp.value, null);
+  assert.match(missingGdp.reason, /no published Afghanistan GDP value for 2025/);
+  assert.match(missingGdp.source, /api\.worldbank\.org/);
+
+  const ranking = rankPassports(snapshot, { weights: { gdp: 1, population: 1, happiness: 1 } });
+  const entry = (issuer, destination) => ranking.rows.find((row) => row.issuer.code === issuer).entries.get(destination);
+  assert.equal(entry('YEM', 'AFG').category, 'prior-visa');
+  assert.deepEqual(entry('YEM', 'AFG').original.stay, { amount: 1, unit: 'months' });
+  assert.equal(entry('YEM', 'GEO').category, 'evisa');
+  assert.equal(entry('YEM', 'NPL').category, 'visa-on-arrival');
+  assert.equal(entry('YEM', 'HKG').category, 'prior-visa');
+  assert.equal(entry('YEM', 'USA').category, 'conditional');
+  assert.equal(entry('YEM', 'DEU').category, 'prior-visa');
+  for (const [issuer, destination] of [['ISR', 'AFG'], ['YEM', 'KHM'], ['YEM', 'LAO']]) {
+    const record = entry(issuer, destination).original;
+    assert.equal(record.category, 'unknown');
+    assert.ok(record.source && record.reason);
+  }
+  assert.equal(ranking.coverage.gdp.available, 81);
+  assert.equal(ranking.coverage.happiness.available, 80);
+  assert.equal(ranking.coverage.population.available, 82);
+  assert.ok(ranking.rows.every(({ score }) => Number.isFinite(score)));
   for (const row of previous.access) assert.deepEqual(entry(row.issuer, row.destination).original, row);
 });
 
