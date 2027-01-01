@@ -29,7 +29,7 @@ jobs:
       - run: node --test
       - name: Collect, validate and prepare the snapshot
         env:
-          PASSMIX_SOURCE_CONFIG: ${{ vars.PASSMIX_SOURCE_CONFIG || 'sources/moldova-belarus/config.json' }}
+          PASSMIX_SOURCE_CONFIG: ${{ vars.PASSMIX_SOURCE_CONFIG || 'sources/russia-turkmenistan-myanmar/config.json' }}
           PASSMIX_API_TOKEN: ${{ secrets.PASSMIX_API_TOKEN }}
         run: node scripts/update-data.js "$PASSMIX_SOURCE_CONFIG"
       - name: Verify the updated site artifact

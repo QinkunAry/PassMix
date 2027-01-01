@@ -1,0 +1,1762 @@
+{
+  "asOf": "2027-01-01",
+  "fictional": false,
+  "comparison": "air-tourism",
+  "requireComplete": true,
+  "scope": "Asia and Europe pilot for 95 ordinary passport issuers and eighty-one destinations. The benchmark is travellers aged 18–64 visiting for short independent tourism by commercial air, using one ordinary passport (electronic where required), without prior-visa-history qualification or third-country permits. Residence and normal departure are assumed to be in the passport-issuing country or territory where relevant. Austria, Belgium, Bulgaria, Croatia, Czechia, European Denmark, Estonia, Finland including Åland, Germany, European France, Greece, Hungary, Iceland, Italy, Latvia, Lithuania, Luxembourg, Malta, the European Netherlands, mainland Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden and Switzerland are separate destinations with a shared Schengen short-stay allowance. Cyprus covers entry at Larnaca and Paphos under Republic of Cyprus rules, with a separate national short-stay allowance. The Baltic destinations use their published airport rules for ordinary tourism, including national exceptions and any applicable Latvian travel declaration. Greenland and the Faroe Islands have separate entry arrangements and are outside European Denmark. Svalbard has a separate entry regime and is outside the mainland Norway destination. Portugal includes mainland Portugal, the Azores and Madeira. The Netherlands uses the European Schengen rules and the map excludes the Caribbean parts of the Kingdom. Armenia, Azerbaijan, Bahrain, Bangladesh, Cambodia, Georgia, India, Iran, Iraq, Israel, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Laos, Lebanon, Mongolia, Nepal, Oman, Pakistan, the Philippines, Saudi Arabia, Sri Lanka, Tajikistan, Türkiye, the United Arab Emirates, Uzbekistan and Vietnam use their national tourism rules. Iran uses ordinary tourist admission at mainland international airports. Separate free-zone and organised-tour arrangements are outside the comparison. The Iraq destination uses federal entry at Baghdad, Basra and Najaf international airports. Kurdistan Region-only entry arrangements are outside the comparison. The Israel and Jordan destinations use the rules for commercial airport arrivals. Land entries and separate regional permit procedures are outside this comparison. The Georgia destination covers entry via Georgian-controlled international airports. Regional entry arrangements are outside the benchmark. The separate permit for travel to the Gorno-Badakhshan Autonomous Region is outside the Tajikistan comparison. Mainland China covers mainland-issued ordinary passports and general airport admission under mainland rules. Hong Kong SAR, Macao SAR and Taiwan use separate entry arrangements. Excludes special regional admission, land-border schemes, transit and organised-tour schemes. Albania, Montenegro and Serbia apply separate national short-stay rules. The Serbia destination covers airports under Serbia’s entry controls. Bosnia and Herzegovina, North Macedonia and Kosovo are separate airport entry areas. The Kosovo identifier XKX matches the World Bank data series. Map units follow the entry regimes used in the comparison. Moldova uses the airport entry regime administered by its government. Belarus uses its short-stay airport admission routes, with its separate European road and rail visa waiver outside the comparison. Ukraine is represented as a passport issuer. Its civil airspace is closed to ordinary commercial arrivals. Russia covers the applicable airport routes, with Crimea outside the destination shape. Myanmar uses designated international airports. Turkmenistan records tourist electronic visa sponsorship conditions. Belarus and Turkmenistan have no published 2023–2025 happiness scores.",
+  "usage": "PassMix classifies and abridges the cited official rules. The snapshot is an independent comparison. Check the authority for the rules that apply to a particular trip.",
+  "attributions": [
+    {
+      "kind": "access",
+      "name": "Justice Laws Website · Canada",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/FullText.html",
+      "license": "Reproduction of Federal Law Order",
+      "licenseUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SI-97-5/FullText.html",
+      "credit": "Government of Canada, Immigration and Refugee Protection Regulations, sections 7, 7.01, 7.1, 183 and 190 and Schedule 1.1. PassMix supplies the classification and summary. IRCC operational guidance corroborates the entry requirements."
+    },
+    {
+      "kind": "access",
+      "name": "Ministry of Foreign Affairs of Japan",
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+      "license": "Public Data License 1.0",
+      "licenseUrl": "https://www.mofa.go.jp/about/legalmatters.html",
+      "credit": "Ministry of Foreign Affairs of Japan, short-term visa exemptions and JAPAN eVISA. Adapted into PassMix entry categories."
+    },
+    {
+      "kind": "access",
+      "name": "Immigration New Zealand",
+      "url": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+      "license": "CC BY 3.0 NZ",
+      "licenseUrl": "https://www.immigration.govt.nz/about-us/about-this-site/copyright/",
+      "credit": "New Zealand Crown and Ministry of Business, Innovation and Employment, Immigration New Zealand. Adapted from visa waiver and visitor visa guidance."
+    },
+    {
+      "kind": "access",
+      "name": "GOV.UK · Home Office",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+      "license": "Open Government Licence v3.0",
+      "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "credit": "Contains public sector information licensed under the Open Government Licence v3.0. UK Crown copyright, Home Office. Adapted from the Immigration Rules and Common Travel Area guidance."
+    },
+    {
+      "kind": "access",
+      "name": "U.S. Department of State · Bureau of Consular Affairs",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+      "license": "U.S. public-domain information",
+      "licenseUrl": "https://travel.state.gov/content/travel/en/copyright-disclaimer.html",
+      "credit": "U.S. Department of State, Bureau of Consular Affairs. Adapted from the Visa Waiver Program, visitor visa and Canadian citizen guidance."
+    },
+    {
+      "kind": "access",
+      "name": "Australian Government · Department of Home Affairs",
+      "url": "https://immi.homeaffairs.gov.au/entering-and-leaving-australia/entering-australia/can-i-go-to-australia",
+      "license": "CC BY 3.0 Australia",
+      "licenseUrl": "https://www.homeaffairs.gov.au/access-and-accountability/using-our-website/copyright-and-disclaimer",
+      "credit": "Commonwealth of Australia, Department of Home Affairs. PassMix classified the published eVisitor, Electronic Travel Authority, Visitor visa and Special Category visa routes."
+    },
+    {
+      "kind": "access",
+      "name": "Ireland · electronic Irish Statute Book",
+      "url": "https://www.irishstatutebook.ie/eli/2024/si/335/made/en/print",
+      "license": "Oireachtas Open Data PSI Licence · CC BY 4.0",
+      "licenseUrl": "https://www.irishstatutebook.ie/eli/open-data.html",
+      "credit": "Office of the Attorney General, electronic Irish Statute Book. PassMix adapted Schedule 1 of the Immigration Act 2004 (Visas) Order as amended. Immigration Service Delivery guidance corroborates the visitor category and stay period."
+    },
+    {
+      "kind": "access",
+      "name": "Ireland · Immigration Service Delivery",
+      "url": "https://www.irishimmigration.ie/extension-of-visitor-permission/",
+      "license": "Public-sector information reuse terms",
+      "licenseUrl": "https://www.irishimmigration.ie/immigration-service-delivery-isd-online-terms-and-conditions/",
+      "credit": "Copyright Department of Justice, Home Affairs and Migration, Immigration Service Delivery. PassMix summarises the short-stay visitor permission period."
+    },
+    {
+      "kind": "access",
+      "name": "European Union · EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+      "license": "CC BY 4.0 · EUR-Lex consolidated texts",
+      "licenseUrl": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en",
+      "credit": "European Union, consolidated Regulation (EU) 2018/1806, Directive 2004/38/EC, the EEA free-movement decision and EU–Switzerland agreement. PassMix classified entry to Austria, Belgium, Bulgaria, Croatia, Czechia, European Denmark, Estonia, Finland, Germany, European France, Greece, Hungary, Iceland, Italy, Latvia, Lithuania, Luxembourg, Malta, the European Netherlands, mainland Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden and Switzerland. The destination authorities helped verify the scope and the shared Schengen allowance. The common visa nationality lists also apply in Cyprus, which uses its national short-stay entry process."
+    },
+    {
+      "kind": "access",
+      "name": "Republic of Korea · Ministry of Foreign Affairs",
+      "url": "https://overseas.mofa.go.kr/at-en/wpge/m_8372/contents.do",
+      "license": "Korea Open Government Licence · Type 1",
+      "licenseUrl": "https://www.mofa.go.kr/www/wpge/m_4190/contents.do",
+      "credit": "Ministry of Foreign Affairs of the Republic of Korea, Visa-Free Entry and diplomatic mission entry notices. PassMix summarises visa-waiver terms and confirms temporary K-ETA exemptions with official Korean and consular announcements."
+    },
+    {
+      "kind": "access",
+      "name": "Hong Kong SAR · Immigration Department via DATA.GOV.HK",
+      "url": "https://data.gov.hk/en-data/dataset/hk-immd-set4-visit-visa-entry-permit-requirements-hksar",
+      "license": "DATA.GOV.HK Terms of Use v1.2",
+      "licenseUrl": "https://data.gov.hk/en/terms-and-conditions",
+      "credit": "Source: Hong Kong Special Administrative Region Government, Immigration Department, via DATA.GOV.HK. Intellectual property in the source dataset is owned by the Hong Kong SAR Government. PassMix classified the published visit rules and cross-checked pre-arrival registration requirements for Indian passport holders and eligible Taiwan residents. The Immigration Department’s entry arrangements for Macao residents were used to verify the visit route with a permanent identity card."
+    },
+    {
+      "kind": "access",
+      "name": "Thailand · Ministry of Interior and Ministry of Foreign Affairs",
+      "url": "https://ratchakitcha.soc.go.th/documents/128703.pdf",
+      "license": "Official measures · Thai Copyright Act, section 7",
+      "licenseUrl": "https://www.ipthailand.go.th/images/26669/2566/laws/COPYRIGHT%20ACT%20B.E.%202537%20%281994%29.pdf#page=5",
+      "credit": "Royal Gazette, 31 August 2026: Ministry of Interior tourism exemption, repeal and arrival-visa measures. PassMix classified the requirements and checked official consular notices on bilateral waivers, electronic tourist visas and the arrival card."
+    },
+    {
+      "kind": "access",
+      "name": "Indonesia · Directorate General of Immigration and JDIH BPK",
+      "url": "https://kanwilsultra.imigrasi.go.id/wna/daftar-subjek-voa-bvk-calling-visa",
+      "license": "Official rules · Indonesian Copyright Law No. 28/2014, art. 42–43",
+      "licenseUrl": "https://peraturan.bpk.go.id/Download/28018/UU%20Nomor%2028%20Tahun%202014.pdf#page=20",
+      "credit": "Republic of Indonesia, Presidential Regulation 95/2024, Minister of Law and Human Rights Decision M.HH-02.GR.01.06 of 2024 and subsequent visa-exemption amendments. PassMix classified eligibility and cross-checked the current Directorate General of Immigration listings for tourist visas."
+    },
+    {
+      "kind": "access",
+      "name": "Vietnam · Government and Ministry of Foreign Affairs",
+      "url": "https://mofa.gov.vn/vi/tin-chi-tiet/chi-tiet/danh-muc-mien-thi-thuc-cua-viet-nam-voi-cac-nuoc-cap-nhat-den-thang-112026--63578-596.html",
+      "license": "Official texts · Vietnam Intellectual Property Law, article 15",
+      "licenseUrl": "https://vanban.chinhphu.vn/?classid=0&docid=220779&pageid=27160",
+      "credit": "Government of Vietnam, Resolutions 44/NQ-CP, 229/NQ-CP and 127/NQ-CP and ordinary-passport visa waiver arrangements. PassMix classified these measures using the Ministry’s November 2026 summary and the Vietnam Immigration e-visa guidance."
+    },
+    {
+      "kind": "access",
+      "name": "Taiwan · Bureau of Consular Affairs",
+      "url": "https://data.gov.tw/en/datasets/30753",
+      "license": "Open Government Data License 1.0",
+      "licenseUrl": "https://www.boca.gov.tw/cp-341-630-2b11c-1.html",
+      "credit": "Taiwan Bureau of Consular Affairs. PassMix classified the published visa waivers, the trial program and the general visitor visa baseline."
+    },
+    {
+      "kind": "access",
+      "name": "Taiwan · National Immigration Agency",
+      "url": "https://www.immigration.gov.tw/5385/7244/7250/7296/%E5%81%9C%E7%95%99/30156/",
+      "license": "Open Government Data License 1.0",
+      "licenseUrl": "https://www.immigration.gov.tw/5475/141185/141274/180757/",
+      "credit": "Taiwan National Immigration Agency. PassMix summarises the temporary entry permit for eligible Hong Kong SAR passport holders."
+    },
+    {
+      "kind": "access",
+      "name": "Cambodia · Ministry of Foreign Affairs and International Cooperation",
+      "url": "https://www.cambodiaembassyuk.org/visa-exemption/",
+      "license": "Official measures and factual data · Cambodian Copyright Law, article 10",
+      "licenseUrl": "https://www.cdc.gov.kh/wp-content/uploads/2022/05/LAW-ON-THE-COPYRIGHT-AND-RELATED-RIGHTS_030213-.pdf#page=6",
+      "credit": "Royal Government of Cambodia, ordinary-passport visa waiver arrangements and official tourist visa guidance. PassMix independently classified the eligibility and stay periods, cross-checked with the Royal Cambodian Embassy, UK travel guidance and the official e-Arrival portal. The embassy’s February 2025 matrix supersedes its older FAQ for ordinary Hong Kong SAR and Hungarian passports."
+    },
+    {
+      "kind": "access",
+      "name": "Laos · Ministry of Foreign Affairs and Department of Immigration",
+      "url": "https://www.mofa.gov.la/gweb/gweb/backend/web/index.php?file=_J372876QbPE3GhiLGXCOH%2F46f49ea89aaddb9e6ad50303373070a4.pdf&r=site%2Fdownloadfile",
+      "license": "Official texts · Lao Intellectual Property Law, article 93",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/22624",
+      "credit": "Lao PDR Ministry of Foreign Affairs, ordinary-passport visa waiver measures, and Department of Immigration tourist visa guidance. PassMix classified the airport tourist routes using these official measures and the Lao eVisa service."
+    },
+    {
+      "kind": "access",
+      "name": "Philippines · Department of Foreign Affairs and Bureau of Immigration",
+      "url": "https://evisa.gov.ph/page/policy?l1=Non-Immigrant+Visas&l2=Free+to+enter+the+Philippines+without+Visa",
+      "license": "Official measures and factual data · Philippine Intellectual Property Code, sections 175 and 176",
+      "licenseUrl": "https://www.ecommerce.dti.gov.ph/wp-content/uploads/2020/11/RA-8293-Intellectual-Property-Code-of-the-Philippines.pdf#page=62",
+      "credit": "Executive Order No. 408 as amended, Bureau of Immigration Circulars 2025-003 and 2025-005, and the extension of the short-tourism waiver for Taiwan ordinary passport holders. PassMix independently classified the published eligibility, stay periods and documentary requirements using the eVisaPH lists and consular notices."
+    },
+    {
+      "kind": "access",
+      "name": "India · Ministry of Home Affairs and Bureau of Immigration",
+      "url": "https://www.indianvisaonline.gov.in/evisa/",
+      "license": "Official Gazette and factual eligibility · Indian Copyright Act, section 52(1)(q)",
+      "licenseUrl": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35",
+      "credit": "Government of India, Immigration and Foreigners (Exemption) Order, 2025, and official e-Tourist Visa, Visa on Arrival and consular guidance. PassMix independently classified the policy facts and uses the standard 30-day e-Tourist Visa for short visits. The Press Information Bureau’s reusable material corroborates the entry rules."
+    },
+    {
+      "kind": "access",
+      "name": "Switzerland · State Secretariat for Migration",
+      "url": "https://www.sem.admin.ch/en/entry-requirements-by-nationality",
+      "license": "Official measures · Swiss Copyright Act, article 5; EUR-Lex reuse terms",
+      "licenseUrl": "https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en#art_5",
+      "credit": "Swiss State Secretariat for Migration and the published Schengen, EU–Switzerland and EFTA free-movement rules. PassMix summarises the relevant short-stay eligibility."
+    },
+    {
+      "kind": "access",
+      "name": "Netherlands · NetherlandsWorldwide",
+      "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/types-of-visa",
+      "license": "CC0 · NetherlandsWorldwide website content",
+      "licenseUrl": "https://www.netherlandsworldwide.nl/about-the-website#anker-copyright",
+      "credit": "Ministry of Foreign Affairs of the Netherlands. PassMix uses the published European Netherlands visa scope and Schengen short-stay rules."
+    },
+    {
+      "kind": "access",
+      "name": "Nepal · Department of Immigration",
+      "url": "https://immigration.gov.np/eta-visa-nepal",
+      "license": "Administrative decisions and general data · Nepal Copyright Act, section 4",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/7230",
+      "credit": "Nepal Department of Immigration tourist visa rules and guidance for air passengers. PassMix classified the standard 30-day visa on arrival, SAARC fee waiver and Indian visa exemption."
+    },
+    {
+      "kind": "access",
+      "name": "Sweden · Swedish Migration Agency",
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html",
+      "license": "Official measures · Swedish Copyright Act, section 9; EUR-Lex reuse terms",
+      "licenseUrl": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1960729-om-upphovsratt-till-litterara-och_sfs-1960-729/",
+      "credit": "Swedish Migration Agency and European Union Schengen visa regulations. PassMix classified short visits using the published entry rules and the applicable free-movement agreements."
+    },
+    {
+      "kind": "access",
+      "name": "Sri Lanka · Department of Immigration and Emigration",
+      "url": "https://immigration.gov.lk/pages_e.php?id=60",
+      "license": "Official measures · Sri Lanka Intellectual Property Act No. 36 of 2003, section 8",
+      "licenseUrl": "https://documents.gov.lk/view/acts/2003/11/36-2003_E.pdf#page=10",
+      "credit": "Sri Lanka Department of Immigration and Emigration. PassMix classified published tourist ETA requirements, reciprocal arrangements and the sponsored procedure."
+    },
+    {
+      "kind": "access",
+      "name": "Norway · Norwegian Directorate of Immigration",
+      "url": "https://www.udi.no/en/want-to-apply/visit-and-holiday/to-visit-norway-without-a-visa/",
+      "license": "Official measures · Norwegian Copyright Act, section 14; EUR-Lex reuse terms",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/18686",
+      "credit": "Norwegian Directorate of Immigration and the published Schengen, EEA and EFTA rules. PassMix classified short tourism to mainland Norway and used UDI’s Svalbard notice to verify the scope."
+    },
+    {
+      "kind": "access",
+      "name": "Bangladesh · Ministry of Home Affairs",
+      "url": "https://immi.specialbranch.gov.bd/docs/visa_policy.pdf#page=36",
+      "license": "Independent classification of official policy facts · Bangladesh Copyright Act, 2023",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/23028",
+      "credit": "Bangladesh Ministry of Home Affairs and diplomatic missions. PassMix recorded short-stay tourism categories, policy exceptions and visa requirements as independently written facts."
+    },
+    {
+      "kind": "access",
+      "name": "Pakistan · Directorate General of Immigration & Passports",
+      "url": "https://dgip.gov.pk/visa/categories.php",
+      "license": "Independent classification of official policy facts · Pakistan Copyright Ordinance, 1962, section 10",
+      "licenseUrl": "https://www.tipp.gov.pk/ur-pk/site/display/611",
+      "credit": "Pakistan Directorate General of Immigration & Passports and Ministry of Foreign Affairs. PassMix classified visa waivers and predeparture visa channels without republishing the underlying lists."
+    },
+    {
+      "kind": "access",
+      "name": "Denmark · Danish Immigration Service",
+      "url": "https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Visum/Countries-with-a-visa-requirement-and-visa-free-countries",
+      "license": "Official measures · Danish Copyright Act, section 9; EUR-Lex reuse terms",
+      "licenseUrl": "https://www.retsinformation.dk/eli/lta/2023/1093/pdf#page=2",
+      "credit": "Danish Immigration Service and the published Schengen and free-movement rules. Coverage and geometry are limited to European Denmark."
+    },
+    {
+      "kind": "access",
+      "name": "Mongolia · Immigration Agency and Ministry of Foreign Affairs",
+      "url": "https://legalinfo.mn/mn/detail?lawId=17977881221482",
+      "license": "Official measures and factual data · Mongolia Copyright Law, Article 7",
+      "licenseUrl": "https://legalinfo.mn/en/edtl/16531489964191",
+      "credit": "Immigration Agency of Mongolia, consular directorate and the official legal database. PassMix classified ordinary passport agreements, temporary tourism waivers and K2 tourist visas. The December 2026 amendment extends the 34-issuer waiver through 2028. The Korean Embassy announced a separate extension for its nationals through 2027."
+    },
+    {
+      "kind": "access",
+      "name": "Kazakhstan · Ministry of Foreign Affairs",
+      "url": "https://www.gov.kz/org/mfa/press/article/details/6764?lang=en",
+      "license": "Official measures and factual data · Kazakhstan Copyright Law, Article 8",
+      "licenseUrl": "https://adilet.zan.kz/eng/docs/Z960000006_",
+      "credit": "Ministry of Foreign Affairs of Kazakhstan and the published entry and visa rules, independently classified. The ordinary passport rules use the terms in force on the verification date."
+    },
+    {
+      "kind": "access",
+      "name": "Finland · Ministry for Foreign Affairs",
+      "url": "https://um.fi/visa-to-visit-finland",
+      "license": "Official measures · Finnish Copyright Act, section 9; EUR-Lex reuse terms",
+      "licenseUrl": "https://www.finlex.fi/fi/lainsaadanto/1961/404",
+      "credit": "Ministry for Foreign Affairs of Finland and the published Schengen and free-movement rules. The geographic coverage includes Finland and Åland."
+    },
+    {
+      "kind": "access",
+      "name": "Uzbekistan · Ministry of Foreign Affairs",
+      "url": "https://gov.uz/en/mfa/pages/o-zbekiston-respublikasi-vizasi",
+      "license": "Official documents and factual information · Uzbekistan Copyright Law, Article 8",
+      "licenseUrl": "https://lex.uz/acts/1023494",
+      "credit": "Ministry of Foreign Affairs of Uzbekistan and published presidential measures. PassMix independently classified the ordinary-passport waivers, durations and advance visa routes."
+    },
+    {
+      "kind": "access",
+      "name": "Kyrgyzstan · Cabinet of Ministers and Ministry of Foreign Affairs",
+      "url": "https://cbd.minjust.gov.kg/160476/edition/2095/ru",
+      "license": "Official documents and factual information · Kyrgyz Copyright Law, Article 8",
+      "licenseUrl": "https://ip.ilim.gov.kg/media/documents/e1/e1ffd03f73be449bcedf16533b51609ccb3f78dd9339963d0ae257ee72ad5c04_document.pdf#page=10",
+      "credit": "Kyrgyz Cabinet regulations and consular visa guidance, independently classified. The December 2025, March 2026 and September 2026 amendments were checked against the current ordinary passport regime."
+    },
+    {
+      "kind": "access",
+      "name": "Iceland · Directorate of Immigration",
+      "url": "https://island.is/en/do-you-need-a-visa",
+      "license": "Official measures · Icelandic Copyright Act, Article 9; EUR-Lex reuse terms",
+      "licenseUrl": "https://www.althingi.is/lagas/nuna/1972073.html",
+      "credit": "Directorate of Immigration of Iceland and the published Schengen, EEA and EFTA arrangements. PassMix independently classified ordinary passport short visits."
+    },
+    {
+      "kind": "access",
+      "name": "Tajikistan · Ministry of Foreign Affairs and official legal database",
+      "url": "https://mmih.adlia.tj/SEARCH/DocumentView?DocumentId=140458",
+      "license": "Official documents and factual information · Tajik Copyright Law, Article 7",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/23537",
+      "credit": "Government Resolutions Nos. 31, 188, 190 and 464, bilateral arrangements and consular publications. PassMix independently classified the ordinary-passport rules and excluded the Gorno-Badakhshan permit from the benchmark."
+    },
+    {
+      "kind": "access",
+      "name": "Belgium · Immigration Office",
+      "url": "https://dofi.ibz.be/en/themes/third-country-nationals/short-stay",
+      "license": "Official acts · Belgian Code of Economic Law, Art. XI.172(2); EUR-Lex reuse terms",
+      "licenseUrl": "https://patrimoineculturel.cfwb.be/fileadmin/sites/colpat/uploads/GRAPHISME/Transmettre_et_proteger/Peps/Guide_explicatif_des_droits_d_auteur_et_droits_voisins.pdf#page=10",
+      "credit": "Belgian Immigration Office and European Union. PassMix independently classified short-stay entry under the official Schengen and free-movement measures."
+    },
+    {
+      "kind": "access",
+      "name": "Georgia · Legislative Herald and Consular Department",
+      "url": "https://matsne.gov.ge/en/document/view/2867361",
+      "license": "Official documents and facts · Georgia Copyright Law, Article 8",
+      "licenseUrl": "https://www.matsne.gov.ge/en/document/view/16198",
+      "credit": "Government Ordinance No. 255 as amended, legal provisions on the C visa categories and published consular entry requirements. PassMix independently classified the ordinary-passport tourism paths."
+    },
+    {
+      "kind": "access",
+      "name": "Armenia · Ministry of Foreign Affairs and International Trade",
+      "url": "https://www.mfa.am/en/visa/",
+      "license": "Official documents and factual reports · Armenia Civil Code, Article 1114",
+      "licenseUrl": "https://arlis.am/en/acts/216420",
+      "credit": "PassMix classified published unilateral and bilateral visa exemptions and independently checked the Ministry’s ordinary-passport lookup and invitation rules."
+    },
+    {
+      "kind": "access",
+      "name": "Luxembourg · Guichet.lu",
+      "url": "https://guichet.public.lu/en/citoyens/immigration/visite/travail/pays-tiers/sejour.html",
+      "license": "CC BY 4.0 · EUR-Lex official texts",
+      "licenseUrl": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en",
+      "credit": "PassMix used the EU’s published Schengen short-stay and free-movement rules. Guichet.lu corroborates Luxembourg’s entry scope."
+    },
+    {
+      "kind": "access",
+      "name": "Azerbaijan · Ministry of Foreign Affairs and ASAN Visa",
+      "url": "https://mfa.gov.az/en/category/visa/visa-free-countries",
+      "license": "Official documents and factual information · Azerbaijan Copyright Law, Article 7",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/5436",
+      "credit": "Azerbaijan Ministry of Foreign Affairs, published bilateral and temporary waivers, airport entry rules and ASAN eligibility. PassMix independently classified ordinary-passport entry for short visits by air."
+    },
+    {
+      "kind": "access",
+      "name": "Türkiye · Ministry of Foreign Affairs",
+      "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+      "license": "Official measures · Türkiye Law No. 5846, Article 31",
+      "licenseUrl": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=5846&mevzuatTertip=3&mevzuatTur=Kanun#page=6",
+      "credit": "Turkish Ministry of Foreign Affairs, published ordinary-passport requirements and eVisa eligibility. PassMix independently classified available short-tourism entry routes."
+    },
+    {
+      "kind": "access",
+      "name": "Poland · Office for Foreigners",
+      "url": "https://www.gov.pl/web/udsc-en/visas",
+      "license": "Official documents · Poland Copyright Act, Article 4; EUR-Lex reuse terms; Gov.pl CC BY 3.0 PL",
+      "licenseUrl": "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20250000024/T/D20250024L.pdf#page=3",
+      "credit": "Polish Office for Foreigners and European Union. PassMix independently classified ordinary-passport travel under Schengen short-stay and free-movement law."
+    },
+    {
+      "kind": "access",
+      "name": "United Arab Emirates · Ministry of Foreign Affairs and ICP",
+      "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen/",
+      "license": "Official documents and facts · UAE Federal Decree-Law No. 38 of 2021, Article 3",
+      "licenseUrl": "https://uaelegislation.gov.ae/en/legislations/1534",
+      "credit": "Published travel arrangements, the visa-exemption registry and government entry-visa rules. PassMix independently classified ordinary-passport waivers, visas issued on arrival and prearranged tourist visas. Published airline procedures corroborate visa-on-arrival periods."
+    },
+    {
+      "kind": "access",
+      "name": "Czechia · Ministry of Foreign Affairs",
+      "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/short_stay_visa/x90_180_rule/index.html",
+      "license": "Official works · Czech Copyright Act No. 121/2000, Section 3; EUR-Lex reuse terms",
+      "licenseUrl": "https://www.e-sbirka.cz/sb/2000/121",
+      "credit": "PassMix independently classified ordinary-passport entry under published Schengen and free-movement rules. The Czech Ministry of Foreign Affairs confirms the applicable short-stay scope."
+    },
+    {
+      "kind": "access",
+      "name": "Saudi Arabia · Official Gazette and Ministry of Tourism",
+      "url": "https://www.uqn.gov.sa/decisions-and-regulations/rules-and-regulations/4002689",
+      "license": "Official documents · Saudi Copyright Law, Article 4",
+      "licenseUrl": "https://externalportal-backend-production.saip.gov.sa/sites/default/files/2022-06/copyright%20law%201.pdf#page=4",
+      "credit": "PassMix classified entry from the December 2026 gazetted tourist visa regulations, the current Saudi tourism eligibility list, the national tourism portal and official entries for special passport documents."
+    },
+    {
+      "kind": "access",
+      "name": "Oman · Foreign Ministry and Royal Oman Police",
+      "url": "https://www.fm.gov.om/en/visitors/entry-visas/",
+      "license": "Official documents · Royal Decree No. 65/2008, Article 4",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/text/589897",
+      "credit": "PassMix classified the published short-visit rules and verified Royal Oman Police eligibility routes. A 14-day waiver that requires extra visa or residence documents is outside the single-passport comparison."
+    },
+    {
+      "kind": "access",
+      "name": "Slovakia · Ministry of Foreign and European Affairs",
+      "url": "https://www.mzv.sk/en/web/ottawa-en/visa-and-services/citizens-from-visa-required-countries-schengen-visa",
+      "license": "Official texts and facts · Slovak Copyright Act No. 185/2015, Section 5; EUR-Lex reuse terms",
+      "licenseUrl": "https://static.slov-lex.sk/pdf/SK/ZZ/2015/185/ZZ_2015_185_20260901.pdf#page=3",
+      "credit": "PassMix independently classified ordinary-passport entry under published Schengen and free-movement rules. The Slovak Ministry of Foreign and European Affairs confirms the applicable short-stay scope."
+    },
+    {
+      "kind": "access",
+      "name": "Kuwait · Ministry of Interior",
+      "url": "https://kuwaitvisa.moi.gov.kw/tourist-visa-instructions",
+      "license": "Official documents and facts · Kuwait Copyright Law No. 75 of 2019, Article 4",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/19908",
+      "credit": "PassMix independently classified the published tourist visa instructions, entry via eligible Gulf travel documents and sponsored visit procedures. The nationality list is used for ordinary passport arrival eligibility."
+    },
+    {
+      "kind": "access",
+      "name": "Bahrain · Nationality, Passports and Residence Affairs",
+      "url": "https://www.npra.gov.bh/en/services/port-services/",
+      "license": "Official documents and data · Bahrain Law No. 22 of 2006, Article 4",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/text/569763",
+      "credit": "PassMix independently classified the published port-entry and electronic visa procedures. The entry categories reflect the documents required for the ordinary passport comparison."
+    },
+    {
+      "kind": "access",
+      "name": "Hungary · Ministry of Foreign Affairs and Trade",
+      "url": "https://losangeles.mfa.gov.hu/en/visa-for-stays-up-to-90-days",
+      "license": "Official texts · Act LXXVI of 1999, Section 1(4); EUR-Lex reuse terms",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/24101",
+      "credit": "PassMix independently classified ordinary passport entry under the published Schengen and free-movement rules. Hungarian consular guidance confirms the applicable short-stay scope."
+    },
+    {
+      "kind": "access",
+      "name": "Jordan · Ministry of Interior and Jordan Tourism Board",
+      "url": "https://moi.gov.jo/en/pages/restricted_and_non_restricted_countries_nationalities",
+      "license": "Official documents and factual rules · Jordan Copyright Law No. 22 of 1992, Article 7",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/text/495545",
+      "credit": "PassMix independently classified short tourist entry using the Jordanian authorities’ priority-approval rules, policy updates, ordinary passport visa routes and airport guidance."
+    },
+    {
+      "kind": "access",
+      "name": "Israel · Population and Immigration Authority and Ministry of Foreign Affairs",
+      "url": "https://www.gov.il/en/departments/dynamiccollectors/ashrotzarim?skip=0",
+      "license": "Facts, data and official legal texts · Israel Copyright Law, Sections 5 and 6",
+      "licenseUrl": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawPrimary.aspx?lawitemid=2000641&t=lawlaws",
+      "credit": "PassMix independently classified ordinary passport entry, including ETA-IL for eligible passports and the electronic or consular B/2 visitor visa routes, from official published requirements."
+    },
+    {
+      "kind": "access",
+      "name": "Romania · Ministry of Foreign Affairs",
+      "url": "https://eviza.mae.ro/FAQ",
+      "license": "Official texts and facts · Romanian Law No. 8/1996, Article 9; EUR-Lex reuse terms",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/law/neighboring_rights_romania",
+      "credit": "PassMix independently classified short-stay tourist entry under the published Schengen rules and applicable European free-movement agreements."
+    },
+    {
+      "kind": "access",
+      "name": "Lebanon · General Directorate of General Security",
+      "url": "https://www.general-security.gov.lb/en/posts/38",
+      "license": "Official administrative decisions and factual data · Lebanon Law No. 75/1999, Article 4",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/2786",
+      "credit": "PassMix independently classified ordinary-passport visits using the General Security rules, Lebanese consular notices and applicable bilateral waivers."
+    },
+    {
+      "kind": "access",
+      "name": "Iraq · Ministry of Interior and Ministry of Justice",
+      "url": "https://evisa.iq/en/Instructions",
+      "license": "Official documents · Iraq Copyright Law No. 3 of 1971, Article 6",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/text/591148",
+      "credit": "PassMix independently classified published rules using the federal eVisa portal, consular guidance and operational notices for federal international airports."
+    },
+    {
+      "kind": "access",
+      "name": "Bulgaria · Ministry of Foreign Affairs",
+      "url": "https://mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria",
+      "license": "Official texts and facts · Bulgarian Copyright and Neighbouring Rights Act, Article 4; EUR-Lex reuse terms",
+      "licenseUrl": "https://www.cem.bg/files/1707898572_copyright_and_neighbouring_rights_act_01122023.pdf",
+      "credit": "PassMix classified short-stay admission by applying the EU short-stay and free-movement rules to Bulgaria."
+    },
+    {
+      "kind": "access",
+      "name": "Iran · Ministry of Foreign Affairs",
+      "url": "https://evisa.mfa.ir/en/visa-arrival/",
+      "license": "Independently classified policy facts · Iran Act on Protection of Authors, Composers and Artists Rights, Arts. 1–2",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/text/495363",
+      "credit": "PassMix independently classified eligibility and limits using the published consular rules, applicable bilateral measures and official travel guidance."
+    },
+    {
+      "kind": "access",
+      "name": "Croatia · Ministry of Foreign and European Affairs",
+      "url": "https://mvep.gov.hr/sub-page/180451?big=1",
+      "license": "Official acts and facts · Croatian Copyright and Related Rights Act; EUR-Lex CC BY 4.0",
+      "licenseUrl": "https://www.dziv.hr/en/intellectual-property-protection/copyright/copyright-work/protected-by-copyright/",
+      "credit": "PassMix applied the published EU short-stay and free-movement rules to Croatia under Council Decision (EU) 2022/2451."
+    },
+    {
+      "kind": "access",
+      "name": "Mainland China · National Immigration Administration and Ministry of Foreign Affairs",
+      "url": "https://www.nia.gov.cn/n741440/n741577/c1829939/content.html",
+      "license": "Independently classified policy facts · Copyright Law of the PRC, Art. 5",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/21065",
+      "credit": "PassMix independently classified general short-stay tourism rules from published government measures and bilateral agreements."
+    },
+    {
+      "kind": "access",
+      "name": "Slovenia · Government of Slovenia",
+      "url": "https://www.gov.si/en/topics/entry-and-residence/",
+      "license": "Official texts · Copyright and Related Rights Act, Art. 9; EUR-Lex CC BY 4.0",
+      "licenseUrl": "https://pisrs.si/pregledPredpisa?id=ZAKO403",
+      "credit": "PassMix applied the common Schengen short-stay limits and European free-movement rules to Slovenia."
+    },
+    {
+      "kind": "access",
+      "name": "Estonia · Ministry of Foreign Affairs and Riigi Teataja",
+      "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/who-does-not-need-visa-visit-estonia",
+      "license": "Official acts · Copyright Act, § 5; EUR-Lex CC BY 4.0",
+      "licenseUrl": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/520102025003/blob-html",
+      "credit": "PassMix applied the common Schengen rules and the published Estonian external-border and consular rules."
+    },
+    {
+      "kind": "access",
+      "name": "Latvia · Ministry of Foreign Affairs and Likumi.lv",
+      "url": "https://www.mfa.gov.lv/en/electronic-travel-declaration",
+      "license": "Official acts · Copyright Law, § 6; EUR-Lex CC BY 4.0",
+      "licenseUrl": "https://likumi.lv/ta/en/en/id/5138-copyright-law",
+      "credit": "PassMix applied the Schengen rules, Cabinet Regulation No. 669 and the Immigration Law travel declaration."
+    },
+    {
+      "kind": "access",
+      "name": "Lithuania · Ministry of Foreign Affairs and Seimas",
+      "url": "https://globalilietuva.urm.lt/griztu.lt/grizimas-su-seimos-nariais-uzsienieciais/vizos/87",
+      "license": "Official acts · Law on Copyright and Related Rights, Art. 5; EUR-Lex CC BY 4.0",
+      "licenseUrl": "https://e-seimas.lrs.lt/rs/legalact/TAD/TAIS.87985/",
+      "credit": "PassMix applied the common Schengen rules and the Lithuanian visa and arrival restrictions."
+    },
+    {
+      "kind": "access",
+      "name": "Republic of Cyprus · Ministry of Foreign Affairs",
+      "url": "https://www.gov.cy/en/information/theoriseis-eisodou/",
+      "license": "EUR-Lex CC BY 4.0 · independently classified national policy facts",
+      "licenseUrl": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en",
+      "credit": "PassMix independently summarised the national short-stay process and recognised commercial airports. The visa nationality rules are from Regulation (EU) 2018/1806."
+    },
+    {
+      "kind": "access",
+      "name": "Malta · Identità Central Visa Unit",
+      "url": "https://identita.gov.mt/central-visa-unit-visa-application-requirements-for-a-visa/",
+      "license": "EUR-Lex CC BY 4.0 · independently classified national policy facts",
+      "licenseUrl": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en",
+      "credit": "PassMix applied the EU short-stay and free-movement rules to Malta and checked administrative requirements against the Maltese authorities."
+    },
+    {
+      "kind": "access",
+      "name": "Albania · Ministry for Europe and Foreign Affairs and Official Publications Centre",
+      "url": "https://punetejashtme.gov.al/en/regjimi-i-vizave-per-te-huajt/",
+      "license": "Official texts and policy facts · Copyright and Related Rights Law No. 35/2016, Art. 12",
+      "licenseUrl": "https://qbz.gov.al/akt/62751",
+      "credit": "PassMix independently classified the public visa regime under Council of Ministers Decision No. 858 as amended, including the published seasonal tourist measures."
+    },
+    {
+      "kind": "access",
+      "name": "Montenegro · Official Gazette and Ministry of Foreign Affairs",
+      "url": "https://www.sluzbenilist.me/propisi/399550",
+      "license": "Official texts and policy facts · Montenegro Copyright and Related Rights Act",
+      "licenseUrl": "https://www.gov.me/en/article/copyright-and-related-rights-2",
+      "credit": "PassMix independently classified ordinary passports under the visa regime decree published in Official Gazette No. 158/2026 and applicable from 1 November 2026."
+    },
+    {
+      "kind": "access",
+      "name": "Serbia · Ministry of Foreign Affairs",
+      "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-requirements",
+      "license": "Official materials and policy facts · Law on Copyright and Related Rights, Art. 6",
+      "licenseUrl": "https://slgl.pravno-informacioni-sistem.rs/api/Prins/viewAct/763955#page=125",
+      "credit": "PassMix independently classified the published passport entry facts and distinguishes the standard advance C visa from nationality-specific electronic issuance."
+    },
+    {
+      "kind": "access",
+      "name": "Bosnia and Herzegovina · Council of Ministers and Ministry of Security",
+      "url": "https://msb.gov.ba/en/information-for-foreigners",
+      "license": "Official texts and policy facts · Copyright and Related Rights Law, Art. 8",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/5932",
+      "credit": "PassMix independently classified ordinary passports under the Decision on Visas, subsequent gazette amendments and applicable bilateral agreements. Gazette No. 37/26 provides the 2026 seasonal dates."
+    },
+    {
+      "kind": "access",
+      "name": "North Macedonia · Ministry of Foreign Affairs and Foreign Trade",
+      "url": "https://mfa.gov.mk/en-GB/konzularni-uslugi/dali-ti-e-potrebna-viza",
+      "license": "Official texts and policy facts · Copyright and Related Rights Law, Art. 16",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/10641",
+      "credit": "PassMix independently classified the published ordinary-passport requirements, using the 2026 European Commission alignment report and official travel-document guidance for applicable exceptions."
+    },
+    {
+      "kind": "access",
+      "name": "Kosovo · Government visa decision and consular services",
+      "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Vendimi-Nr-16-11-dt-16.11.2026.pdf",
+      "license": "Official texts and policy facts · Law No. 08/L-205, Art. 6",
+      "licenseUrl": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=83132&langid=2",
+      "credit": "PassMix independently classified the 2026 consolidated Annex I to Decision No. 15/158, the applicable travel-document exceptions and the biometric identity card exemption under Decision No. 02/237."
+    },
+    {
+      "kind": "access",
+      "name": "Myanmar · Ministry of Foreign Affairs",
+      "url": "https://www.mofa.gov.mm/wp-content/uploads/2026/01/Visa-Extension-Update.pdf#page=1",
+      "license": "Public policy facts · Copyright Law No. 15/2019, Sec. 16",
+      "licenseUrl": "https://commerce.gov.mm/sites/default/files/documents/2022/09/15-2019%20Copyright%20Law.pdf#page=14",
+      "credit": "PassMix independently classified reciprocal ordinary-passport exemptions using the Ministry’s bilateral policy facts and destination-specific government requirements."
+    },
+    {
+      "kind": "access",
+      "name": "Moldova · Legislative register and Ministry of Foreign Affairs",
+      "url": "https://www.legis.md/cautare/downloadpdf/151197",
+      "license": "Official texts and policy facts · Law No. 230/2022, Art. 8",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/21987",
+      "credit": "PassMix independently classified ordinary-passport tourism under Law No. 257/2013, its current appendices, applicable bilateral agreements and the published invitation and visa application requirements."
+    },
+    {
+      "kind": "access",
+      "name": "Belarus · Ministry of Foreign Affairs",
+      "url": "https://mfa.gov.by/en/visa/freemove/airport/",
+      "license": "Official texts and policy facts · Copyright and Related Rights Law No. 262-Z, Art. 7",
+      "licenseUrl": "https://www.wipo.int/wipolex/ru/legislation/details/22302",
+      "credit": "PassMix independently classified the ordinary-passport airport rules from Presidential Decree No. 8 as amended, the official list of bilateral waivers and the Ministry’s current eVisa guidance. The 2027 road and rail waiver is distinct from airport entry."
+    },
+    {
+      "kind": "access",
+      "name": "Russia · Ministry of Foreign Affairs and Consular Department",
+      "url": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/?from=immigrationservice.ru",
+      "license": "Official texts and policy facts · Civil Code Art. 1259(6)",
+      "licenseUrl": "https://rospatent.gov.ru/ru/documents/grazhdanskiy-kodeks-rossiyskoy-federacii-chast-chetvertaya/download#page=33",
+      "credit": "PassMix classified the ordinary-passport consular schedule and unified electronic visa policy, including temporary waiver dates and designated airport requirements."
+    },
+    {
+      "kind": "access",
+      "name": "Turkmenistan · Migration law and State Migration Service",
+      "url": "https://www.turkmenistan.gov.tm/ru/post/94051/zakon-turkmenistana-o-vnesenii-dopolnenij-i-izmenenij-v-zakon-turkmenistana-o-migracii",
+      "license": "Official texts and policy facts · Copyright and Related Rights Law, Art. 7",
+      "licenseUrl": "https://www.wipo.int/wipolex/en/legislation/details/20204",
+      "credit": "PassMix classified tourist electronic visas as conditional airport entry while current official guidance identifies a sponsor for the tourist application."
+    },
+    {
+      "kind": "access",
+      "name": "Myanmar · Ministry of Immigration and Population and Permanent Mission",
+      "url": "https://evisa.moip.gov.mm/notice/tourist",
+      "license": "Official texts and policy facts · Copyright Law No. 15/2019, Sec. 16",
+      "licenseUrl": "https://commerce.gov.mm/sites/default/files/documents/2022/09/15-2019%20Copyright%20Law.pdf#page=14",
+      "credit": "PassMix classified the published ordinary-passport exemptions, tourist electronic visa eligibility and the dated tourist visa-on-arrival pilots."
+    },
+    {
+      "kind": "gdp",
+      "name": "World Bank · GDP (current US$)",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "license": "CC BY 4.0 · World Bank additional terms",
+      "licenseUrl": "https://data.worldbank.org/summary-terms-of-use",
+      "credit": "The World Bank: World Development Indicators: national official statistics, OECD national accounts and World Bank staff estimates. Selected 2025 values are expressed in current US dollars. The French value uses this publisher’s France series; the entry map covers European France."
+    },
+    {
+      "kind": "population",
+      "name": "World Bank · Population, total",
+      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "license": "CC BY 4.0 · World Bank additional terms",
+      "licenseUrl": "https://data.worldbank.org/summary-terms-of-use",
+      "credit": "The World Bank: World Development Indicators: United Nations Population Division and Statistics Division, national statistical offices and Eurostat. Selected 2025 totals. The French value uses this publisher’s France series; the entry map covers European France."
+    },
+    {
+      "kind": "happiness",
+      "name": "World Happiness Report 2026 · Figure 2.1",
+      "url": "https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://www.worldhappiness.report/data-sharing/",
+      "credit": "Helliwell, Layard, Sachs, De Neve, Aknin and Wang (eds.), World Happiness Report 2026, Wellbeing Research Centre, University of Oxford. Gallup World Poll life evaluations, 2023–2025 average. Seventy-nine published scores selected without rescaling. The French value uses this publisher’s France series; the entry map covers European France. Belarus and Turkmenistan have no published 2023–2025 scores in Figure 2.1 and are excluded from the happiness component."
+    },
+    {
+      "kind": "map",
+      "name": "Natural Earth · Admin 0 Countries and Map Units",
+      "url": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "credit": "Made with Natural Earth v5.1.2. Geometry filtered to eighty-one destinations and rounded to five decimal places. Albania, Armenia, Azerbaijan, Bahrain, Bangladesh, Belarus, Bulgaria, mainland China, Croatia, Cyprus, Czechia, European Denmark, Estonia, European France, Finland, Georgia, Greece, Hong Kong SAR, Hungary, Iceland, India, Iran, Iraq, Israel, Jordan, Kazakhstan, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lithuania, Luxembourg, Malta, Moldova, Mongolia, Montenegro, Myanmar, Nepal, North Macedonia, the European Netherlands, mainland Norway, Oman, Pakistan, the Philippines, Poland, Portugal, Romania, Russia, Saudi Arabia, Serbia, Slovakia, Slovenia, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tajikistan, Türkiye, Turkmenistan, the United Arab Emirates and Uzbekistan use 1:50m Admin 0 Map Units. Finland combines Finland and Åland. Portugal combines the mainland, Azores and Madeira units. Georgia uses the Georgia map unit. Belgium and Bosnia and Herzegovina use 1:50m Admin 0 Countries. The remaining destinations use 1:110m Admin 0 Countries. The Russia map unit excludes its separate Crimea polygon for the airport scope."
+    },
+    {
+      "kind": "gdp",
+      "name": "Taiwan · Statistical Abstract of National Accounts",
+      "url": "https://eng.stat.gov.tw/News_Content.aspx?n=2336&s=236902",
+      "license": "Open Government Data License 1.0",
+      "licenseUrl": "https://www.stat.gov.tw/cp.aspx?n=3164",
+      "credit": "Taiwan Directorate-General of Budget, Accounting and Statistics, November 2026 national accounts, table 1-1. The revised 2025 current GDP was converted from millions of US dollars to US dollars."
+    },
+    {
+      "kind": "population",
+      "name": "Taiwan · Department of Household Registration",
+      "url": "https://www.ris.gov.tw/info-liferay/app/channel/newsDetail/26007114?p=2",
+      "license": "Open Government Data License 1.0",
+      "licenseUrl": "https://www.ris.gov.tw/app/en/133",
+      "credit": "Taiwan Ministry of the Interior, Department of Household Registration. Population is the registered total at the end of December 2025. Other destinations use the World Bank series."
+    }
+  ],
+  "sources": {
+    "destinations": {
+      "type": "csv",
+      "path": "destinations.csv"
+    },
+    "access": [
+      {
+        "type": "csv",
+        "path": "../launch/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../expanded/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../asia-europe/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../hong-kong-austria/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../thailand-france/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../sri-lanka-norway/indonesia-spain-access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../vietnam-taiwan-italy/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../cambodia-laos-portugal/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../philippines-greece/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../india-switzerland-netherlands/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../nepal-sweden/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../sri-lanka-norway/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../mongolia-kazakhstan-finland/bangladesh-pakistan-denmark-access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../kuwait-bahrain-hungary/reviewed-mongolia-source.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../uzbekistan-kyrgyzstan-iceland/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../tajikistan-belgium/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../georgia-armenia-luxembourg/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../azerbaijan-turkiye-poland/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../uae-czechia/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../saudi-arabia-oman-slovakia/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../kuwait-bahrain-hungary/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../jordan-israel-romania/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../lebanon-iraq-bulgaria/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../iran-croatia/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../china-slovenia/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../baltics/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../cyprus-malta/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../western-balkans/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../bosnia-north-macedonia-kosovo/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../moldova-belarus/access.csv"
+      },
+      {
+        "type": "csv",
+        "path": "access.csv"
+      }
+    ],
+    "indicators": [
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/AUS;AUT;CAN;DEU;ESP;FRA;GBR;HKG;IDN;IRL;ITA;JPN;KHM;KOR;LAO;NZL;PRT;THA;USA;VNM/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/AUS;AUT;CAN;DEU;ESP;FRA;GBR;HKG;IDN;IRL;ITA;JPN;KHM;KOR;LAO;NZL;PRT;THA;USA;VNM/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/GRC;PHL/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/GRC;PHL/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/CHE;IND;NLD/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/CHE;IND;NLD/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/NPL;SWE/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/NPL;SWE/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/LKA;NOR/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/LKA;NOR/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/BGD;DNK;PAK/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/BGD;DNK;PAK/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/FIN;KAZ;MNG/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/FIN;KAZ;MNG/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/ISL;KGZ;UZB/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/ISL;KGZ;UZB/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/BEL;TJK/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/BEL;TJK/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/ARM;GEO;LUX/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/ARM;GEO;LUX/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/AZE;POL;TUR/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/AZE;POL;TUR/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/ARE;CZE/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/ARE;CZE/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/OMN;SAU;SVK/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/OMN;SAU;SVK/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/BHR;HUN;KWT/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/BHR;HUN;KWT/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/ISR;JOR;ROU/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/ISR;JOR;ROU/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/BGR;IRQ;LBN/indicator/NY.GDP.MKTP.CD?date=2025&format=json&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/BGR;IRQ;LBN/indicator/SP.POP.TOTL?date=2025&format=json&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/HRV;IRN/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/HRV;IRN/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/CHN;SVN/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/CHN;SVN/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/EST;LTU;LVA/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/EST;LTU;LVA/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/CYP;MLT/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/CYP;MLT/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/ALB;MNE;SRB/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/ALB;MNE;SRB/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/BIH;MKD;XKX/indicator/NY.GDP.MKTP.CD?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/BIH;MKD;XKX/indicator/SP.POP.TOTL?format=json&date=2025&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/BLR/indicator/NY.GDP.MKTP.CD?date=2025&format=json&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/MDA/indicator/NY.GDP.MKTP.CD?date=2025&format=json&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/BLR/indicator/SP.POP.TOTL?date=2025&format=json&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/MDA/indicator/SP.POP.TOTL?date=2025&format=json&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/MMR/indicator/NY.GDP.MKTP.CD?date=2025&format=json&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.MKTP.CD?date=2025&format=json&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/TKM/indicator/NY.GDP.MKTP.CD?date=2025&format=json&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "gdp",
+          "unit": "USD",
+          "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/MMR/indicator/SP.POP.TOTL?date=2025&format=json&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/RUS/indicator/SP.POP.TOTL?date=2025&format=json&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "api",
+        "url": "https://api.worldbank.org/v2/country/TKM/indicator/SP.POP.TOTL?date=2025&format=json&source=2&per_page=100",
+        "select": "1",
+        "columns": {
+          "destination": "countryiso3code",
+          "value": "value",
+          "period": "date"
+        },
+        "defaults": {
+          "indicator": "population",
+          "unit": "people",
+          "source": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+        }
+      },
+      {
+        "type": "csv",
+        "path": "../launch/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../expanded/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../asia-europe/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../hong-kong-austria/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../thailand-france/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../indonesia-spain/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../vietnam-taiwan-italy/indicators.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../cambodia-laos-portugal/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../philippines-greece/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../india-switzerland-netherlands/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../nepal-sweden/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../sri-lanka-norway/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../bangladesh-pakistan-denmark/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../mongolia-kazakhstan-finland/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../uzbekistan-kyrgyzstan-iceland/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../tajikistan-belgium/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../georgia-armenia-luxembourg/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../azerbaijan-turkiye-poland/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../uae-czechia/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../saudi-arabia-oman-slovakia/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../kuwait-bahrain-hungary/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../jordan-israel-romania/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../lebanon-iraq-bulgaria/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../iran-croatia/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../china-slovenia/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../baltics/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../cyprus-malta/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../western-balkans/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../bosnia-north-macedonia-kosovo/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "../moldova-belarus/happiness.csv"
+      },
+      {
+        "type": "csv",
+        "path": "happiness.csv"
+      }
+    ],
+    "map": {
+      "type": "json",
+      "path": "map.json"
+    }
+  },
+  "ageRange": [
+    18,
+    64
+  ],
+  "allowMissingIndicators": [
+    "BLR:happiness",
+    "TKM:happiness"
+  ]
+}
