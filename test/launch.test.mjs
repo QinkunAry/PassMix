@@ -38,9 +38,11 @@ const moldovaBelarusConfig = fileURLToPath(new URL('../sources/moldova-belarus/c
 const russiaTurkmenistanMyanmarConfig = fileURLToPath(new URL('../sources/russia-turkmenistan-myanmar/config.json', import.meta.url));
 const afghanistanYemenConfig = fileURLToPath(new URL('../sources/afghanistan-yemen/config.json', import.meta.url));
 const timorLesteMacaoConfig = fileURLToPath(new URL('../sources/timor-leste-macao/config.json', import.meta.url));
+const qatarMaldivesBhutanConfig = fileURLToPath(new URL('../sources/qatar-maldives-bhutan/config.json', import.meta.url));
 const now = new Date('2026-12-27T12:00:00Z');
 const worldBankValues = {
-  'NY.GDP.MKTP.CD': { MAC: 51640823381.8733, TLS: 2000599600, ALB: 30511562038.7526, ARE: 614398363861.427, ARM: 29308526136.2756, AUS: 1804898443663.63, AUT: 585552838971.49, AZE: 75937647058.8235,
+  'NY.GDP.MKTP.CD': { BTN: 3654054510.01147, MDV: 7742275184.53776, QAT: 215559590919.661,
+    MAC: 51640823381.8733, TLS: 2000599600, ALB: 30511562038.7526, ARE: 614398363861.427, ARM: 29308526136.2756, AUS: 1804898443663.63, AUT: 585552838971.49, AZE: 75937647058.8235,
     BEL: 725466462859.646, BGD: 456319229255.578, BGR: 131374927524.045, BHR: 48965725531.9149, BIH: 33509972470.0722, BLR: 93397215864.198, CAN: 2321181506741.59,
     CHE: 1043529899250.92, CHN: 19498039388042.6, CYP: 43294241719.7725, CZE: 391026962800.475, DEU: 5118495916654.89, DNK: 470948359667.358,
     ESP: 1909685061758.43, EST: 47317799796.1913, FIN: 318410038365.098, FRA: 3379842729586.78, GBR: 4008819486936.78,
@@ -56,7 +58,8 @@ const worldBankValues = {
     OMN: 109726984321.35, ROU: 431700170005.307, RUS: 2561310169359.34, SAU: 1273554666666.67, SRB: 101547466035.235, SVK: 154530066506.895, SVN: 80421666006.9983, SWE: 676540484618.291,
     THA: 576949980155.284, TJK: 17660626562.4832, TKM: 49828621355.6516, TUR: 1602859554620.12, USA: 30769700000000, UZB: 169071621507.608,
     VNM: 514697215171.937, XKX: 12481308383.7605 },
-  'SP.POP.TOTL': { MAC: 685900, TLS: 1418517, AFG: 43844111, ALB: 2349622, ARE: 11513149, ARM: 3086600, AUS: 27611026, AUT: 9206585, AZE: 10243620,
+  'SP.POP.TOTL': { BTN: 796682, MDV: 529676, QAT: 2873401,
+    MAC: 685900, TLS: 1418517, AFG: 43844111, ALB: 2349622, ARE: 11513149, ARM: 3086600, AUS: 27611026, AUT: 9206585, AZE: 10243620,
     BEL: 11919402, BGD: 175686899, BGR: 6430284, BHR: 1603260, BIH: 3140095, BLR: 9082690,
     CAN: 41651653, CHE: 9087659, CHN: 1406585000, CYP: 1370754, CZE: 10912670, DEU: 83522129,
     DNK: 6009169, ESP: 49359198, EST: 1365370, FIN: 5644426, FRA: 68997455,
@@ -1451,6 +1454,54 @@ test('adds Timor-Leste and Macao airport rules and the Afghan ordinary passport'
   assert.equal(ranking.coverage.gdp.available, 83);
   assert.equal(ranking.coverage.happiness.available, 80);
   assert.equal(ranking.coverage.population.available, 84);
+  for (const row of previous.access) assert.deepEqual(entry(row.issuer, row.destination).original, row);
+});
+
+test('adds Qatar, Maldives and Bhutan airport rules and Palestinian ordinary passport coverage', async () => {
+  const now = new Date('2027-01-02T12:00:00Z');
+  const previous = await createSnapshot(timorLesteMacaoConfig, { now, request: worldBank() });
+  const expanded = await createSnapshot(qatarMaldivesBhutanConfig, { now, request: worldBank() });
+  const snapshot = prepareSnapshot(expanded);
+  const destinations = snapshot.destinations.map(({ code }) => code);
+  assert.equal(snapshot.issuers.length, 98);
+  assert.equal(destinations.length, 87);
+  assert.equal(expanded.access.length, 8440);
+  assert.equal(expanded.indicators.length, 261);
+  assert.deepEqual(expanded.map.features.map(({ properties }) => properties.code), destinations);
+  assert.ok(snapshot.issuers.some(({ code, region }) => code === 'PSE' && region === 'asia'));
+  assert.ok(['MYS', 'PSE'].every((code) => !destinations.includes(code)));
+  for (const code of ['BTN', 'MDV', 'QAT']) {
+    const happiness = snapshot.indicatorsByName.get('happiness').get(code);
+    assert.equal(happiness.value, null);
+    assert.match(happiness.reason, /2023–2025/);
+    assert.equal(snapshot.indicatorsByName.get('gdp').get(code).value, worldBankValues['NY.GDP.MKTP.CD'][code]);
+    assert.equal(snapshot.indicatorsByName.get('population').get(code).value, worldBankValues['SP.POP.TOTL'][code]);
+  }
+
+  const ranking = rankPassports(snapshot, { weights: { gdp: 1, population: 1, happiness: 1 } });
+  const entry = (issuer, destination) => ranking.rows.find((row) => row.issuer.code === issuer).entries.get(destination);
+  for (const code of ['BTN', 'MDV', 'QAT']) assert.equal(entry(code, code).category, 'local');
+  assert.equal(entry('ARE', 'QAT').category, 'visa-free');
+  assert.equal(entry('CHN', 'QAT').category, 'visa-free');
+  assert.equal(entry('FRA', 'QAT').category, 'visa-on-arrival');
+  assert.equal(entry('FRA', 'QAT').original.stay.amount, 90);
+  assert.match(entry('IND', 'QAT').original.conditions, /Discover Qatar/);
+  assert.equal(entry('PSE', 'QAT').category, 'evisa');
+  assert.match(entry('PSE', 'QAT').original.conditions, /Hayya A1/);
+  assert.equal(entry('PSE', 'MDV').category, 'visa-on-arrival');
+  assert.equal(entry('IND', 'MDV').category, 'visa-free');
+  assert.equal(entry('ISR', 'MDV').category, 'conditional');
+  assert.match(entry('ISR', 'MDV').original.conditions, /bars entry/);
+  assert.equal(entry('IND', 'BTN').category, 'conditional');
+  assert.match(entry('IND', 'BTN').original.conditions, /tourist entry permit/);
+  assert.match(entry('MDV', 'BTN').original.conditions, /visa can be obtained on arrival/);
+  assert.match(entry('PSE', 'BTN').original.conditions, /licensed guide/);
+  assert.equal(entry('PSE', 'HKG').category, 'prior-visa');
+  assert.equal(entry('PSE', 'USA').category, 'conditional');
+  assert.equal(ranking.rows.find((row) => row.issuer.code === 'PSE').unknownCount, 6);
+  assert.equal(ranking.coverage.gdp.available, 86);
+  assert.equal(ranking.coverage.happiness.available, 80);
+  assert.equal(ranking.coverage.population.available, 87);
   for (const row of previous.access) assert.deepEqual(entry(row.issuer, row.destination).original, row);
 });
 

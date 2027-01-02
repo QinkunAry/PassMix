@@ -638,6 +638,17 @@ node scripts/build-site.js
 - 两地 GDP 和人口使用世界银行 WDI 2025 年数据，WHR 2026 图 2.1 缺少同周期幸福评分，分别以 `MAC:happiness` 和 `TLS:happiness` 登记来源和原因。GDP、人口、幸福度分别覆盖 83、84、80 个有值的目的地。指标按适用的 CC BY 4.0 条款署名，地图使用 Natural Earth 公共领域数据。[世界银行 GDP](https://api.worldbank.org/v2/country/MAC;TLS/indicator/NY.GDP.MKTP.CD?date=2025&format=json&source=2) · [世界银行人口](https://api.worldbank.org/v2/country/MAC;TLS/indicator/SP.POP.TOTL?date=2025&format=json&source=2) · [WDI 条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 数据许可](https://www.worldhappiness.report/data-sharing/) · [Natural Earth 条款](https://www.naturalearthdata.com/about/terms-of-use/)
 - 乌克兰民航空域仍受有效通告限制，复查马来西亚签证名单后仍无明确再发布许可，两地暂缓加入目的地。马来西亚普通护照赴东帝汶的规则来自东帝汶移民局。[EASA 空域通告](https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2022-01r14) · [马来西亚签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [马来西亚开放数据目录](https://data.gov.my/data-catalogue/datasets)
 
+### 卡塔尔、马尔代夫、不丹和巴勒斯坦护照
+
+以 2027-01-02 为有效日期，新增 375 条跨境入境关系。快照覆盖 **98 个普通护照签发地、87 个旅行目的地、8,440 条入境关系**。
+
+- 卡塔尔按海合会和已核实的双边免签、机场落地签及 Hayya A1 电子签分别归类。查询使用普通护照、无海合会居留和无第三地签证资格条件。卡塔尔旅游局在部分页面将落地签称为免签入境，快照按官方查询器返回的机场发签流程归类。印度等普通护照的落地签须通过 Discover Qatar 预订住宿。政策事实独立整理，官方文件再用依据为卡塔尔第 7/2002 号著作权法第 4 条。[卡塔尔签证查询](https://visitqatar.com/intl-en/plan-your-trip/visas#visa-check) · [Hayya 指引](https://hayya.qa/en/faq) · [卡塔尔著作权法](https://www.almeezan.qa/LawArticles.aspx?LawArticleID=40401&LawID=2637&language=en)
+- 马尔代夫采用机场旅游落地签和已生效的双边免签规则。中国内地、哈萨克斯坦、蒙古、印度、俄罗斯和阿塞拜疆的条目附各自依据。以色列普通护照的入境禁令自 2025-04-15 生效，按有条件类别保留禁令说明，该条目不计入免签或落地签。政策事实按《版权及相关权利法》第 6 条独立整理。[马尔代夫移民局](https://www.immigration.gov.mv/visa/tourist-visa) · [入境限制公告](https://www.immigration.gov.mv/press-announcements/7693) · [马尔代夫版权法](https://trade.gov.mv/wp-content/uploads/2023/05/copyrights-related-rights-act-23-2010-en.pdf#page=3)
+- 不丹允许游客自行安排行程和申办签证，旅行仍须持证导游陪同，因此归为有条件入境。条目区分常规行前电子签、孟加拉国及马尔代夫普通护照的落地签，以及印度普通护照的旅游入境许可。官方文本和政策事实按不丹《著作权法》第 7 条独立整理。[不丹旅游签证](https://bhutan.travel/visa) · [不丹移民局](https://immi.gov.bt/faq/) · [导游要求](https://bhutan.travel/faqs) · [不丹著作权法](https://www.judiciary.gov.bt/storage/files/1/Copyright-Act-of-Bhutan-2001.pdf#page=7)
+- 新增巴勒斯坦普通护照签发地，依据巴勒斯坦政府服务和各目的地主管部门规则。赴卡塔尔可申请 Hayya A1，赴马尔代夫适用机场旅游落地签，赴香港需事先办理签证。伊朗、伊拉克、吉尔吉斯斯坦、柬埔寨、老挝和台湾的普通护照机场旅游路径保留待核实。[巴勒斯坦护照服务](https://eportal.gov.ps/index.php/serviceDetails/2853) · [护照签发说明](https://travel.state.gov/content/travel/en/us-visas/Visa-Reciprocity-and-Civil-Documents-by-Country/Israel.html) · [香港入境事务处](https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html)
+- 三地采用 WDI 2025 年 GDP 和人口。WHR 2026 图 2.1 缺少三地的 2023–2025 年评分，以空值标明出处和缺失原因。GDP、人口和幸福评分分别覆盖 86、87 和 80 个有值的目的地。指标按适用 CC BY 4.0 条款署名，三地采用 Natural Earth 公共领域地图单元。[GDP 数据](https://api.worldbank.org/v2/country/BTN;MDV;QAT/indicator/NY.GDP.MKTP.CD?date=2025&format=json&source=2) · [人口数据](https://api.worldbank.org/v2/country/BTN;MDV;QAT/indicator/SP.POP.TOTL?date=2025&format=json&source=2) · [WDI 条款](https://data.worldbank.org/summary-terms-of-use) · [WHR 数据许可](https://www.worldhappiness.report/data-sharing/) · [Natural Earth 条款](https://www.naturalearthdata.com/about/terms-of-use/)
+- 马来西亚移民局签证名单和电子签证资格表仍未查到明确再发布许可。马来西亚开放目录的入境人数数据有 CC BY 4.0 许可，目的地仍暂缓。[移民局签证名单](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) · [电子签证资格](https://malaysiavisa.imi.gov.my/assets/faq/nationalities-allowed.html) · [开放入境统计](https://data.gov.my/data-catalogue/arrivals)
+
 ## 6. 开发步骤与验收
 
 | 顺序 | 开发任务 | 交付检查 |

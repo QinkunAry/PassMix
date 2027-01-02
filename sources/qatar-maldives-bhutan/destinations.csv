@@ -1,0 +1,100 @@
+code,region,kind,issuer,destination,localDestination,name_en,name_zh-Hans,name_zh-Hant,name_ja,name_ko,name_es,name_fr,name_de,name_it,aliases
+AFG,asia,country,true,true,AFG,Afghanistan,阿富汗,阿富汗,アフガニスタン,아프가니스탄,Afganistán,Afghanistan,Afghanistan,Afghanistan,"[""افغانستان""]"
+ALB,europe,country,true,true,ALB,Albania,阿尔巴尼亚,阿爾巴尼亞,アルバニア,알바니아,Albania,Albanie,Albanien,Albania,
+AND,europe,country,true,false,AND,Andorra,安道尔,安道爾,アンドラ,안도라,Andorra,Andorre,Andorra,Andorra,
+ARE,asia,country,true,true,ARE,United Arab Emirates,阿联酋,阿拉伯聯合大公國,アラブ首長国連邦,아랍에미리트,Emiratos Árabes Unidos,Émirats arabes unis,Vereinigte Arabische Emirate,Emirati Arabi Uniti,"[""UAE"", ""阿聯酋"", ""阿聯""]"
+ARM,asia,country,true,true,ARM,Armenia,亚美尼亚,亞美尼亞,アルメニア,아르메니아,Armenia,Arménie,Armenien,Armenia,
+AUS,oceania,country,true,true,AUS,Australia,澳大利亚,澳洲,オーストラリア,호주,Australia,Australie,Australien,Australia,
+AUT,europe,country,true,true,AUT,Austria,奥地利,奧地利,オーストリア,오스트리아,Austria,Autriche,Österreich,Austria,
+AZE,asia,country,true,true,AZE,Azerbaijan,阿塞拜疆,亞塞拜然,アゼルバイジャン,아제르바이잔,Azerbaiyán,Azerbaïdjan,Aserbaidschan,Azerbaigian,"[""Azərbaycan"", ""Republic of Azerbaijan""]"
+BEL,europe,country,true,true,BEL,Belgium,比利时,比利時,ベルギー,벨기에,Bélgica,Belgique,Belgien,Belgio,
+BGD,asia,country,true,true,BGD,Bangladesh,孟加拉国,孟加拉,バングラデシュ,방글라데시,Bangladés,Bangladesh,Bangladesch,Bangladesh,
+BGR,europe,country,true,true,BGR,Bulgaria,保加利亚,保加利亞,ブルガリア,불가리아,Bulgaria,Bulgarie,Bulgarien,Bulgaria,
+BHR,asia,country,true,true,BHR,Bahrain,巴林,巴林,バーレーン,바레인,Baréin,Bahreïn,Bahrain,Bahrein,
+BIH,europe,country,true,true,BIH,Bosnia and Herzegovina,波斯尼亚和黑塞哥维那,波士尼亞與赫塞哥維納,ボスニア・ヘルツェゴビナ,보스니아 헤르체고비나,Bosnia y Herzegovina,Bosnie-Herzégovine,Bosnien und Herzegowina,Bosnia ed Erzegovina,"[""Bosnia"", ""BiH"", ""波黑""]"
+BLR,europe,country,true,true,BLR,Belarus,白俄罗斯,白俄羅斯,ベラルーシ,벨라루스,Bielorrusia,Biélorussie,Belarus,Bielorussia,"[""Republic of Belarus""]"
+BRN,asia,country,true,false,BRN,Brunei,文莱,汶萊,ブルネイ,브루나이,Brunéi,Brunei,Brunei,Brunei,"[""Brunei Darussalam""]"
+BTN,asia,country,true,true,BTN,Bhutan,不丹,不丹,ブータン,부탄,Bután,Bhoutan,Bhutan,Bhutan,
+CAN,north-america,country,true,true,CAN,Canada,加拿大,加拿大,カナダ,캐나다,Canadá,Canada,Kanada,Canada,
+CHE,europe,country,true,true,CHE,Switzerland,瑞士,瑞士,スイス,스위스,Suiza,Suisse,Schweiz,Svizzera,"[""Swiss Confederation""]"
+CHN,asia,country,true,true,CHN,Mainland China,中国内地,中國內地,中国本土,중국 본토,China continental,Chine continentale,Chinesisches Festland,Cina continentale,"[""People’s Republic of China"", ""中国大陆"", ""中國大陸"", ""China"", ""中国"", ""中國""]"
+CYP,europe,country,true,true,CYP,Cyprus,塞浦路斯,賽普勒斯,キプロス,키프로스,Chipre,Chypre,Zypern,Cipro,"[""Republic of Cyprus""]"
+CZE,europe,country,true,true,CZE,Czechia,捷克,捷克,チェコ,체코,Chequia,Tchéquie,Tschechien,Cechia,"[""Czech Republic""]"
+DEU,europe,country,true,true,DEU,Germany,德国,德國,ドイツ,독일,Alemania,Allemagne,Deutschland,Germania,
+DNK,europe,country,true,true,DNK,Denmark,丹麦,丹麥,デンマーク,덴마크,Dinamarca,Danemark,Dänemark,Danimarca,
+ESP,europe,country,true,true,ESP,Spain,西班牙,西班牙,スペイン,스페인,España,Espagne,Spanien,Spagna,
+EST,europe,country,true,true,EST,Estonia,爱沙尼亚,愛沙尼亞,エストニア,에스토니아,Estonia,Estonie,Estland,Estonia,
+FIN,europe,country,true,true,FIN,Finland,芬兰,芬蘭,フィンランド,핀란드,Finlandia,Finlande,Finnland,Finlandia,
+FRA,europe,country,true,true,FRA,France,法国,法國,フランス,프랑스,Francia,France,Frankreich,Francia,
+GBR,europe,country,true,true,GBR,United Kingdom,英国,英國,イギリス,영국,Reino Unido,Royaume-Uni,Vereinigtes Königreich,Regno Unito,"[""UK"",""British citizen""]"
+GEO,asia,country,true,true,GEO,Georgia,格鲁吉亚,喬治亞,ジョージア,조지아,Georgia,Géorgie,Georgien,Georgia,"[""格魯吉亞"", ""Sakartvelo""]"
+GRC,europe,country,true,true,GRC,Greece,希腊,希臘,ギリシャ,그리스,Grecia,Grèce,Griechenland,Grecia,"[""Hellenic Republic""]"
+HKG,asia,territory,true,true,HKG,Hong Kong SAR,香港特别行政区,香港特別行政區,香港特別行政区,홍콩 특별행정구,Hong Kong (RAE),Hong Kong (RAS),Hongkong (SVR),Hong Kong (RAS),"[""Hong Kong"", ""Hong Kong SAR, China"", ""HKSAR"", ""香港""]"
+HRV,europe,country,true,true,HRV,Croatia,克罗地亚,克羅埃西亞,クロアチア,크로아티아,Croacia,Croatie,Kroatien,Croazia,"[""克羅地亞""]"
+HUN,europe,country,true,true,HUN,Hungary,匈牙利,匈牙利,ハンガリー,헝가리,Hungría,Hongrie,Ungarn,Ungheria,
+IDN,asia,country,true,true,IDN,Indonesia,印度尼西亚,印度尼西亞,インドネシア,인도네시아,Indonesia,Indonésie,Indonesien,Indonesia,"[""印尼""]"
+IND,asia,country,true,true,IND,India,印度,印度,インド,인도,India,Inde,Indien,India,
+IRL,europe,country,true,true,IRL,Ireland,爱尔兰,愛爾蘭,アイルランド,아일랜드,Irlanda,Irlande,Irland,Irlanda,
+IRN,asia,country,true,true,IRN,Iran,伊朗,伊朗,イラン,이란,Irán,Iran,Iran,Iran,"[""Islamic Republic of Iran""]"
+IRQ,asia,country,true,true,IRQ,Iraq,伊拉克,伊拉克,イラク,이라크,Irak,Irak,Irak,Iraq,"[""Republic of Iraq"", ""Federal Iraq""]"
+ISL,europe,country,true,true,ISL,Iceland,冰岛,冰島,アイスランド,아이슬란드,Islandia,Islande,Island,Islanda,
+ISR,asia,country,true,true,ISR,Israel,以色列,以色列,イスラエル,이스라엘,Israel,Israël,Israel,Israele,"[""State of Israel""]"
+ITA,europe,country,true,true,ITA,Italy,意大利,義大利,イタリア,이탈리아,Italia,Italie,Italien,Italia,
+JOR,asia,country,true,true,JOR,Jordan,约旦,約旦,ヨルダン,요르단,Jordania,Jordanie,Jordanien,Giordania,"[""Hashemite Kingdom of Jordan""]"
+JPN,asia,country,true,true,JPN,Japan,日本,日本,日本,일본,Japón,Japon,Japan,Giappone,
+KAZ,asia,country,true,true,KAZ,Kazakhstan,哈萨克斯坦,哈薩克,カザフスタン,카자흐스탄,Kazajistán,Kazakhstan,Kasachstan,Kazakistan,"[""哈薩克斯坦""]"
+KGZ,asia,country,true,true,KGZ,Kyrgyzstan,吉尔吉斯斯坦,吉爾吉斯,キルギス,키르기스스탄,Kirguistán,Kirghizistan,Kirgisistan,Kirghizistan,"[""Kyrgyz Republic""]"
+KHM,asia,country,true,true,KHM,Cambodia,柬埔寨,柬埔寨,カンボジア,캄보디아,Camboya,Cambodge,Kambodscha,Cambogia,
+KOR,asia,country,true,true,KOR,South Korea,韩国,韓國,韓国,대한민국,Corea del Sur,Corée du Sud,Südkorea,Corea del Sud,"[""Republic of Korea""]"
+KWT,asia,country,true,true,KWT,Kuwait,科威特,科威特,クウェート,쿠웨이트,Kuwait,Koweït,Kuwait,Kuwait,
+LAO,asia,country,true,true,LAO,Laos,老挝,寮國,ラオス,라오스,Laos,Laos,Laos,Laos,"[""Lao PDR"", ""Lao People’s Democratic Republic"", ""老撾""]"
+LBN,asia,country,true,true,LBN,Lebanon,黎巴嫩,黎巴嫩,レバノン,레바논,Líbano,Liban,Libanon,Libano,"[""Lebanese Republic""]"
+LIE,europe,country,true,false,LIE,Liechtenstein,列支敦士登,列支敦斯登,リヒテンシュタイン,리히텐슈타인,Liechtenstein,Liechtenstein,Liechtenstein,Liechtenstein,
+LKA,asia,country,true,true,LKA,Sri Lanka,斯里兰卡,斯里蘭卡,スリランカ,스리랑카,Sri Lanka,Sri Lanka,Sri Lanka,Sri Lanka,"[""Ceylon""]"
+LTU,europe,country,true,true,LTU,Lithuania,立陶宛,立陶宛,リトアニア,리투아니아,Lituania,Lituanie,Litauen,Lituania,
+LUX,europe,country,true,true,LUX,Luxembourg,卢森堡,盧森堡,ルクセンブルク,룩셈부르크,Luxemburgo,Luxembourg,Luxemburg,Lussemburgo,
+LVA,europe,country,true,true,LVA,Latvia,拉脱维亚,拉脫維亞,ラトビア,라트비아,Letonia,Lettonie,Lettland,Lettonia,
+MAC,asia,territory,true,true,MAC,Macao SAR,澳门特别行政区,澳門特別行政區,マカオ特別行政区,마카오 특별행정구,Macao (RAE),Macao (RAS),Macau (SVR),Macao (RAS),"[""Macao"", ""Macau"", ""Macau SAR"", ""澳门"", ""澳門""]"
+MCO,europe,country,true,false,MCO,Monaco,摩纳哥,摩納哥,モナコ,모나코,Mónaco,Monaco,Monaco,Monaco,
+MDA,europe,country,true,true,MDA,Moldova,摩尔多瓦,摩爾多瓦,モルドバ,몰도바,Moldavia,Moldavie,Moldau,Moldavia,"[""Republic of Moldova"", ""Moldavia"", ""Republik Moldau""]"
+MDV,asia,country,true,true,MDV,Maldives,马尔代夫,馬爾地夫,モルディブ,몰디브,Maldivas,Maldives,Malediven,Maldive,"[""馬爾代夫""]"
+MEX,north-america,country,true,false,MEX,Mexico,墨西哥,墨西哥,メキシコ,멕시코,México,Mexique,Mexiko,Messico,
+MKD,europe,country,true,true,MKD,North Macedonia,北马其顿,北馬其頓,北マケドニア,북마케도니아,Macedonia del Norte,Macédoine du Nord,Nordmazedonien,Macedonia del Nord,"[""Republic of North Macedonia""]"
+MLT,europe,country,true,true,MLT,Malta,马耳他,馬爾他,マルタ,몰타,Malta,Malte,Malta,Malta,
+MMR,asia,country,true,true,MMR,Myanmar,缅甸,緬甸,ミャンマー,미얀마,Myanmar,Birmanie,Myanmar,Myanmar,"[""Burma"", ""Republic of the Union of Myanmar""]"
+MNE,europe,country,true,true,MNE,Montenegro,黑山,蒙特內哥羅,モンテネグロ,몬테네그로,Montenegro,Monténégro,Montenegro,Montenegro,"[""黑山共和國""]"
+MNG,asia,country,true,true,MNG,Mongolia,蒙古,蒙古,モンゴル,몽골,Mongolia,Mongolie,Mongolei,Mongolia,"[""蒙古国"", ""蒙古國""]"
+MYS,asia,country,true,false,MYS,Malaysia,马来西亚,馬來西亞,マレーシア,말레이시아,Malasia,Malaisie,Malaysia,Malaysia,
+NLD,europe,country,true,true,NLD,Netherlands,荷兰,荷蘭,オランダ,네덜란드,Países Bajos,Pays-Bas,Niederlande,Paesi Bassi,"[""The Netherlands""]"
+NOR,europe,country,true,true,NOR,Norway,挪威,挪威,ノルウェー,노르웨이,Noruega,Norvège,Norwegen,Norvegia,
+NPL,asia,country,true,true,NPL,Nepal,尼泊尔,尼泊爾,ネパール,네팔,Nepal,Népal,Nepal,Nepal,
+NZL,oceania,country,true,true,NZL,New Zealand,新西兰,紐西蘭,ニュージーランド,뉴질랜드,Nueva Zelanda,Nouvelle-Zélande,Neuseeland,Nuova Zelanda,
+OMN,asia,country,true,true,OMN,Oman,阿曼,阿曼,オマーン,오만,Omán,Oman,Oman,Oman,
+PAK,asia,country,true,true,PAK,Pakistan,巴基斯坦,巴基斯坦,パキスタン,파키스탄,Pakistán,Pakistan,Pakistan,Pakistan,
+PHL,asia,country,true,true,PHL,Philippines,菲律宾,菲律賓,フィリピン,필리핀,Filipinas,Philippines,Philippinen,Filippine,
+POL,europe,country,true,true,POL,Poland,波兰,波蘭,ポーランド,폴란드,Polonia,Pologne,Polen,Polonia,
+PRT,europe,country,true,true,PRT,Portugal,葡萄牙,葡萄牙,ポルトガル,포르투갈,Portugal,Portugal,Portugal,Portogallo,
+PSE,asia,territory,true,false,PSE,Palestine,巴勒斯坦,巴勒斯坦,パレスチナ,팔레스타인,Palestina,Palestine,Palästina,Palestina,"[""Palestinian Authority"", ""Palestinian ordinary passport"", ""State of Palestine"", ""فلسطين""]"
+QAT,asia,country,true,true,QAT,Qatar,卡塔尔,卡達,カタール,카타르,Catar,Qatar,Katar,Qatar,"[""卡塔爾""]"
+ROU,europe,country,true,true,ROU,Romania,罗马尼亚,羅馬尼亞,ルーマニア,루마니아,Rumanía,Roumanie,Rumänien,Romania,
+RUS,europe,country,true,true,RUS,Russia,俄罗斯,俄羅斯,ロシア,러시아,Rusia,Russie,Russland,Russia,"[""Russian Federation""]"
+SAU,asia,country,true,true,SAU,Saudi Arabia,沙特阿拉伯,沙烏地阿拉伯,サウジアラビア,사우디아라비아,Arabia Saudí,Arabie saoudite,Saudi-Arabien,Arabia Saudita,
+SGP,asia,country,true,false,SGP,Singapore,新加坡,新加坡,シンガポール,싱가포르,Singapur,Singapour,Singapur,Singapore,
+SMR,europe,country,true,false,SMR,San Marino,圣马力诺,聖馬利諾,サンマリノ,산마리노,San Marino,Saint-Marin,San Marino,San Marino,"[""Republic of San Marino""]"
+SRB,europe,country,true,true,SRB,Serbia,塞尔维亚,塞爾維亞,セルビア,세르비아,Serbia,Serbie,Serbien,Serbia,"[""Republic of Serbia""]"
+SVK,europe,country,true,true,SVK,Slovakia,斯洛伐克,斯洛伐克,スロバキア,슬로바키아,Eslovaquia,Slovaquie,Slowakei,Slovacchia,"[""Slovak Republic""]"
+SVN,europe,country,true,true,SVN,Slovenia,斯洛文尼亚,斯洛維尼亞,スロベニア,슬로베니아,Eslovenia,Slovénie,Slowenien,Slovenia,
+SWE,europe,country,true,true,SWE,Sweden,瑞典,瑞典,スウェーデン,스웨덴,Suecia,Suède,Schweden,Svezia,
+SYR,asia,country,true,false,SYR,Syria,叙利亚,敘利亞,シリア,시리아,Siria,Syrie,Syrien,Siria,"[""Syrian Arab Republic"", ""سوريا"", ""الجمهورية العربية السورية""]"
+THA,asia,country,true,true,THA,Thailand,泰国,泰國,タイ,태국,Tailandia,Thaïlande,Thailand,Thailandia,
+TJK,asia,country,true,true,TJK,Tajikistan,塔吉克斯坦,塔吉克,タジキスタン,타지키스탄,Tayikistán,Tadjikistan,Tadschikistan,Tagikistan,
+TKM,asia,country,true,true,TKM,Turkmenistan,土库曼斯坦,土庫曼,トルクメニスタン,투르크메니스탄,Turkmenistán,Turkménistan,Turkmenistan,Turkmenistan,"[""Türkmenistan"", ""土庫曼斯坦""]"
+TLS,asia,country,true,true,TLS,Timor-Leste,东帝汶,東帝汶,東ティモール,동티모르,Timor Oriental,Timor oriental,Timor-Leste,Timor Est,"[""East Timor"", ""Democratic Republic of Timor-Leste"", ""东帝汶民主共和国""]"
+TUR,asia,country,true,true,TUR,Türkiye,土耳其,土耳其,トルコ,튀르키예,Turquía,Turquie,Türkei,Turchia,"[""Turkey"", ""Republic of Türkiye""]"
+TWN,asia,territory,true,true,TWN,Taiwan,台湾,臺灣,台湾,대만,Taiwán,Taïwan,Taiwan,Taiwan,"[""台灣""]"
+UKR,europe,country,true,false,UKR,Ukraine,乌克兰,烏克蘭,ウクライナ,우크라이나,Ucrania,Ukraine,Ukraine,Ucraina,"[""Україна"", ""Ukraina""]"
+USA,north-america,country,true,true,USA,United States,美国,美國,アメリカ合衆国,미국,Estados Unidos,États-Unis,Vereinigte Staaten,Stati Uniti,"[""US"",""United States of America""]"
+UZB,asia,country,true,true,UZB,Uzbekistan,乌兹别克斯坦,烏茲別克,ウズベキスタン,우즈베키스탄,Uzbekistán,Ouzbékistan,Usbekistan,Uzbekistan,
+VNM,asia,country,true,true,VNM,Vietnam,越南,越南,ベトナム,베트남,Vietnam,Viêt Nam,Vietnam,Vietnam,"[""Viet Nam"", ""Việt Nam""]"
+XKX,europe,territory,false,true,,Kosovo,科索沃,科索沃,コソボ,코소보,Kosovo,Kosovo,Kosovo,Kosovo,"[""XK"", ""Kosova""]"
+YEM,asia,country,true,false,YEM,Yemen,也门,葉門,イエメン,예멘,Yemen,Yémen,Jemen,Yemen,"[""Republic of Yemen"", ""اليمن"", ""الجمهورية اليمنية""]"
